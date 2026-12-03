@@ -1,0 +1,578 @@
+film,tahun,nama,ada_link,peran,urutan,studio
+1000 Balon,2013,Ardy Octaviand,False,sutradara,1,Biskuat
+1000 Balon,2013,Shafa Azahra Siregar,True,pemeran,1,Biskuat
+1000 Balon,2013,Ihsan Wibisana Nasution,True,pemeran,2,Biskuat
+1000 Balon,2013,Aisyah Aqilah,True,pemeran,3,Biskuat
+1000 Balon,2013,Veadora,True,pemeran,4,Biskuat
+1000 Balon,2013,Baharudin,True,pemeran,5,Biskuat
+21 Short Film,2013,Yandy Laurens,True,sutradara,1,
+21 Short Film,2013,Amelia Hapsari,True,sutradara,2,
+21 Short Film,2013,Chandra Tanzil,True,sutradara,3,
+21 Short Film,2013,Dosy Omar,True,sutradara,4,
+21 Short Film,2013,Abdul Razzaq,True,sutradara,5,
+21 Short Film,2013,Sahree Ramadhan,True,sutradara,6,
+21 Short Film,2013,Heri Kurniawan,True,sutradara,7,
+21 Short Film,2013,Andrey Pratama,True,sutradara,8,
+3 Cewek Petualang,2013,Chiska Doppert,True,sutradara,1,
+3 Cewek Petualang,2013,Julia Perez,True,pemeran,1,
+3 Cewek Petualang,2013,Aura Kasih,True,pemeran,2,
+3 Cewek Petualang,2013,Imaz Fitria,True,pemeran,3,
+3 Cewek Petualang,2013,Guntur Triyoga,True,pemeran,4,
+3 Cewek Petualang,2013,Dion Chow,True,pemeran,5,
+3 Playboy Galau,2013,Dede Ferdinand,False,sutradara,1,Tobali Putra Production & Studio Sembilan
+3 Playboy Galau,2013,Okan Kornelius,True,pemeran,1,Tobali Putra Production & Studio Sembilan
+3 Playboy Galau,2013,Ricky Perdana,True,pemeran,2,Tobali Putra Production & Studio Sembilan
+3 Playboy Galau,2013,Aditya Rino,True,pemeran,3,Tobali Putra Production & Studio Sembilan
+3 Playboy Galau,2013,Febriyanie Ferdzilla,True,pemeran,4,Tobali Putra Production & Studio Sembilan
+3 Playboy Galau,2013,Rony Dozer,True,pemeran,5,Tobali Putra Production & Studio Sembilan
+308 (film),2013,Jose Poernomo,False,sutradara,1,Hitmaker Studios
+308 (film),2013,Shandy Aulia,True,pemeran,1,Hitmaker Studios
+308 (film),2013,Denny Sumargo,True,pemeran,2,Hitmaker Studios
+308 (film),2013,Kimberly Ryder,True,pemeran,3,Hitmaker Studios
+308 (film),2013,Kartika Putri,True,pemeran,4,Hitmaker Studios
+308 (film),2013,Ki Kusumo,True,pemeran,5,Hitmaker Studios
+3Sum,2013,William Chandra,True,sutradara,1,Graha Visual Nusantara
+3Sum,2013,Witra Asliga,True,sutradara,2,Graha Visual Nusantara
+3Sum,2013,Andri Cung,True,sutradara,3,Graha Visual Nusantara
+3Sum,2013,Winky Wiryawan,True,pemeran,1,Graha Visual Nusantara
+3Sum,2013,Aline Adita,True,pemeran,2,Graha Visual Nusantara
+3Sum,2013,Hannah Al Rasyid,True,pemeran,3,Graha Visual Nusantara
+3Sum,2013,Joko Anwar,True,pemeran,4,Graha Visual Nusantara
+3Sum,2013,Dimas Argoebie,True,pemeran,5,Graha Visual Nusantara
+9 Summers 10 Autumns,2013,Ifa Isfansyah,True,sutradara,1,Angka Fortuna Sinema
+9 Summers 10 Autumns,2013,Ihsan Tarore,True,pemeran,1,Angka Fortuna Sinema
+9 Summers 10 Autumns,2013,Alex Komang,True,pemeran,2,Angka Fortuna Sinema
+9 Summers 10 Autumns,2013,Dewi Irawan,True,pemeran,3,Angka Fortuna Sinema
+9 Summers 10 Autumns,2013,Dira Sugandi,True,pemeran,4,Angka Fortuna Sinema
+9 Summers 10 Autumns,2013,Hayria Lontoh,True,pemeran,5,Angka Fortuna Sinema
+99 Cahaya di Langit Eropa (film),2013,Guntur Soeharjanto,True,sutradara,1,Maxima Pictures
+99 Cahaya di Langit Eropa (film),2013,Acha Septriasa,True,pemeran,1,Maxima Pictures
+99 Cahaya di Langit Eropa (film),2013,Abimana Aryasatya,True,pemeran,2,Maxima Pictures
+99 Cahaya di Langit Eropa (film),2013,Raline Shah,True,pemeran,3,Maxima Pictures
+99 Cahaya di Langit Eropa (film),2013,Nino Fernandez,True,pemeran,4,Maxima Pictures
+99 Cahaya di Langit Eropa (film),2013,Dewi Sandra,True,pemeran,5,Maxima Pictures
+Adriana,2013,Fajar Nugros,True,sutradara,1,Visi Lintas Films
+Adriana,2013,Eva Celia,True,pemeran,1,Visi Lintas Films
+Adriana,2013,Adipati Dolken,True,pemeran,2,Visi Lintas Films
+Adriana,2013,Kevin Julio,True,pemeran,3,Visi Lintas Films
+Adriana,2013,Agus Kuncoro,True,pemeran,4,Visi Lintas Films
+Adriana,2013,Soleh Solihun,True,pemeran,5,Visi Lintas Films
+Air Mata Terakhir Bunda,2013,Endri Pelita,True,sutradara,1,
+Air Mata Terakhir Bunda,2013,Vino G. Bastian,True,pemeran,1,
+Air Mata Terakhir Bunda,2013,Happy Salma,True,pemeran,2,
+Air Mata Terakhir Bunda,2013,Rizky Hanggono,True,pemeran,3,
+Air Mata Terakhir Bunda,2013,Endy Arfian,True,pemeran,4,
+Air Mata Terakhir Bunda,2013,Mamiek Prakoso,True,pemeran,5,
+Air Terjun Pengantin Phuket,2013,Rizal Mantovani,True,sutradara,1,Dreamscape Pictures
+Air Terjun Pengantin Phuket,2013,Tamara Bleszynski,True,pemeran,1,Dreamscape Pictures
+Air Terjun Pengantin Phuket,2013,Darius Sinathrya,True,pemeran,2,Dreamscape Pictures
+Air Terjun Pengantin Phuket,2013,Kimberly Ryder,True,pemeran,3,Dreamscape Pictures
+Air Terjun Pengantin Phuket,2013,Putri Una,True,pemeran,4,Dreamscape Pictures
+Air Terjun Pengantin Phuket,2013,Laras Monca,True,pemeran,5,Dreamscape Pictures
+"Azrax, Melawan Sindikat Perdagangan Wanita",2013,Dedi Setiadi,True,sutradara,1,PT Gatot Brajamusti Film
+"Azrax, Melawan Sindikat Perdagangan Wanita",2013,Gatot Brajamusti,True,pemeran,1,PT Gatot Brajamusti Film
+"Azrax, Melawan Sindikat Perdagangan Wanita",2013,Nadine Chandrawinata,True,pemeran,2,PT Gatot Brajamusti Film
+"Azrax, Melawan Sindikat Perdagangan Wanita",2013,Mario Irwinsyah,True,pemeran,3,PT Gatot Brajamusti Film
+"Azrax, Melawan Sindikat Perdagangan Wanita",2013,Yama Carlos,True,pemeran,4,PT Gatot Brajamusti Film
+"Azrax, Melawan Sindikat Perdagangan Wanita",2013,Tamara Tyasmara,True,pemeran,5,PT Gatot Brajamusti Film
+Bangkit dari Lumpur,2013,Irwan Ibon,True,sutradara,1,
+Bangkit dari Lumpur,2013,Robby Shine,True,pemeran,1,
+Bangkit dari Lumpur,2013,Dewi Perssik,True,pemeran,2,
+Bangkit dari Lumpur,2013,Awang Sogie,True,pemeran,3,
+Bangkit dari Lumpur,2013,Herichan,True,pemeran,4,
+Bangkit dari Lumpur,2013,Joe Rizky,True,pemeran,5,
+Bangun Lagi Dong Lupus,2013,Benni Setiawan,False,sutradara,1,Komando Pictures
+Bangun Lagi Dong Lupus,2013,Miqdad Addausy,True,pemeran,1,Komando Pictures
+Bangun Lagi Dong Lupus,2013,Acha Septriasa,True,pemeran,2,Komando Pictures
+Bangun Lagi Dong Lupus,2013,Alfie Alfandy,True,pemeran,3,Komando Pictures
+Bangun Lagi Dong Lupus,2013,Jeremy Christian,False,pemeran,4,Komando Pictures
+Bangun Lagi Dong Lupus,2013,Eko Patrio,True,pemeran,5,Komando Pictures
+Belenggu (film),2013,Upi Avianto,True,sutradara,1,Falcon Pictures
+Belenggu (film),2013,Laudya Cynthia Bella,True,pemeran,1,Falcon Pictures
+Belenggu (film),2013,Abimana Aryasatya,True,pemeran,2,Falcon Pictures
+Belenggu (film),2013,Imelda Therinne,True,pemeran,3,Falcon Pictures
+Belenggu (film),2013,Verdi Solaiman,True,pemeran,4,Falcon Pictures
+Belenggu (film),2013,Bella Esperance,True,pemeran,5,Falcon Pictures
+Berlian Si Etty,2013,Dimas Adipratama,True,sutradara,1,Mottekar Image
+Berlian Si Etty,2013,Fitri Tropica,True,pemeran,1,Mottekar Image
+Berlian Si Etty,2013,Yogi Finanda,True,pemeran,2,Mottekar Image
+Berlian Si Etty,2013,Denny Sumargo,True,pemeran,3,Mottekar Image
+Berlian Si Etty,2013,Echie Dwi Asih,True,pemeran,4,Mottekar Image
+Berlian Si Etty,2013,Donna Harun,True,pemeran,5,Mottekar Image
+Bismillah Aku Mencintaimu,2013,Asep Kusnidar,True,sutradara,1,RK23 Pictures
+Bismillah Aku Mencintaimu,2013,Gilbert Marciano,True,pemeran,1,RK23 Pictures
+Bismillah Aku Mencintaimu,2013,Ghea D'Syawal,True,pemeran,2,RK23 Pictures
+Bismillah Aku Mencintaimu,2013,Sam Moses,True,pemeran,3,RK23 Pictures
+Bismillah Aku Mencintaimu,2013,Aditya Darmawan,True,pemeran,4,RK23 Pictures
+Bukan Hanya Mata Ketiga,2013,Handre Sastrosoegito,False,sutradara,1,
+Bukan Hanya Mata Ketiga,2013,Marsha Aruan,True,pemeran,1,
+Bukan Hanya Mata Ketiga,2013,Dahlia Poland,True,pemeran,2,
+Bukan Hanya Mata Ketiga,2013,Teuku Rifnu Wikana,True,pemeran,3,
+Bukan Hanya Mata Ketiga,2013,Sally Marcellina,True,pemeran,4,
+Bukan Hanya Mata Ketiga,2013,Rahael Ketsia,True,pemeran,5,
+Cahaya Kecil,2013,Benni Setiawan,False,sutradara,1,
+Cahaya Kecil,2013,Andy /rif,True,pemeran,1,
+Cahaya Kecil,2013,Petra Sihombing,True,pemeran,2,
+Cahaya Kecil,2013,Verdi Solaiman,True,pemeran,3,
+Cahaya Kecil,2013,Taskya Namya,True,pemeran,4,
+Cahaya Kecil,2013,Ferry Salim,True,pemeran,5,
+Chocolate Comedy,2013,Chairun Nissa,True,sutradara,1,
+Cinta Brontosaurus (film),2013,Fajar Nugros,True,sutradara,1,Starvision Plus
+Cinta Brontosaurus (film),2013,Raditya Dika,True,pemeran,1,Starvision Plus
+Cinta Brontosaurus (film),2013,Eriska Reinisa,True,pemeran,2,Starvision Plus
+Cinta Brontosaurus (film),2013,Soleh Solihun,True,pemeran,3,Starvision Plus
+Cinta Brontosaurus (film),2013,Pamela Bowie,True,pemeran,4,Starvision Plus
+Cinta Brontosaurus (film),2013,Tyas Mirasih,True,pemeran,5,Starvision Plus
+Cinta dalam Kardus,2013,Salman Aristo,True,sutradara,1,KG STUDIO
+Cinta dalam Kardus,2013,Raditya Dika,True,pemeran,1,KG STUDIO
+Cinta dalam Kardus,2013,Ryan Adriandhy,True,pemeran,2,KG STUDIO
+Cinta dalam Kardus,2013,Hadian Saputra,True,pemeran,3,KG STUDIO
+Cinta dalam Kardus,2013,Dahlia Poland,True,pemeran,4,KG STUDIO
+Cinta dalam Kardus,2013,Fauzan Nasrul,True,pemeran,5,KG STUDIO
+Cinta dari Wamena,2013,Lasja Fauzia Susatyo,True,sutradara,1,Tanakhir Films
+Cinta dari Wamena,2013,Maximus Itlay,True,pemeran,1,Tanakhir Films
+Cinta dari Wamena,2013,Benyamin Lagowan,True,pemeran,2,Tanakhir Films
+Cinta dari Wamena,2013,Madonna Marrey,True,pemeran,3,Tanakhir Films
+Cinta dari Wamena,2013,Nicholas Saputra,True,pemeran,4,Tanakhir Films
+Cinta dari Wamena,2013,Amyra Jessica,True,pemeran,5,Tanakhir Films
+Cinta/Mati,2013,Ody Harahap,True,sutradara,1,Shooting Star
+Cinta/Mati,2013,Vino G Bastian,True,pemeran,1,Shooting Star
+Cinta/Mati,2013,Astrid Tiar,True,pemeran,2,Shooting Star
+Cinta/Mati,2013,Dion Wiyoko,True,pemeran,3,Shooting Star
+Coboy Junior the Movie,2013,Anggy Umbara,True,sutradara,1,Falcon Pictures
+Coboy Junior the Movie,2013,Coboy Junior,True,pemeran,1,Falcon Pictures
+Coboy Junior the Movie,2013,Astri Nurdin,True,pemeran,2,Falcon Pictures
+Coboy Junior the Movie,2013,Joe P Project,True,pemeran,3,Falcon Pictures
+Coboy Junior the Movie,2013,Iwa K,True,pemeran,4,Falcon Pictures
+Coboy Junior the Movie,2013,Irgi Ahmad Fahrezi,True,pemeran,5,Falcon Pictures
+Crazy Love (film 2013),2013,Guntur Soeharjanto,True,sutradara,1,Maxima Pictures
+Crazy Love (film 2013),2013,Adipati Dolken,True,pemeran,1,Maxima Pictures
+Crazy Love (film 2013),2013,Tatjana Saphira,True,pemeran,2,Maxima Pictures
+Crazy Love (film 2013),2013,Kemal Palevi,True,pemeran,3,Maxima Pictures
+Crazy Love (film 2013),2013,Herichan,True,pemeran,4,Maxima Pictures
+Crazy Love (film 2013),2013,Zidni Adam,True,pemeran,5,Maxima Pictures
+Dead Mine,2013,Steven Sheil,True,sutradara,1,Infinite Frameworks
+Dead Mine,2013,Ario Bayu,True,pemeran,1,Infinite Frameworks
+Dead Mine,2013,Joe Taslim,True,pemeran,2,Infinite Frameworks
+Dead Mine,2013,Mike Lewis,True,pemeran,3,Infinite Frameworks
+Dead Mine,2013,Sumaisy Djaitov Yanda,True,pemeran,4,Infinite Frameworks
+Dead Mine,2013,Miki Mizuno,True,pemeran,5,Infinite Frameworks
+Demi Ucok,2013,Sammaria Simanjuntak,True,sutradara,1,Rapi Films
+Demi Ucok,2013,Geraldine Sianturi,True,pemeran,1,Rapi Films
+Demi Ucok,2013,Saira Jihan,True,pemeran,2,Rapi Films
+Demi Ucok,2013,Sunny Soon,True,pemeran,3,Rapi Films
+Demi Ucok,2013,Lina Marpaung,True,pemeran,4,Rapi Films
+Demi Ucok,2013,Richard Siahaan,True,pemeran,5,Rapi Films
+Dendam Arwah Rel Bintaro,2013,Wishnu Kuncoro,True,sutradara,1,
+Dendam Arwah Rel Bintaro,2013,Adjie Pangestu,True,pemeran,1,
+Dendam Arwah Rel Bintaro,2013,Bella Shofie,True,pemeran,2,
+Dendam Arwah Rel Bintaro,2013,Yeyen Lidya,True,pemeran,3,
+Dendam Arwah Rel Bintaro,2013,Pak Tarno,True,pemeran,4,
+Dendam Arwah Rel Bintaro,2013,Ade Juwita,True,pemeran,5,
+Di Sini Ada yang Mati,2013,Koya Pagayo,True,sutradara,1,MD Pictures
+Di Sini Ada yang Mati,2013,Donita,True,pemeran,1,MD Pictures
+Di Sini Ada yang Mati,2013,Stuart Collin,True,pemeran,2,MD Pictures
+Di Sini Ada yang Mati,2013,Garneta Haruni,True,pemeran,3,MD Pictures
+Di Sini Ada yang Mati,2013,Tatiana Sivek,True,pemeran,4,MD Pictures
+Eyang Kubur,2013,Findo Purwono HW,True,sutradara,1,
+Eyang Kubur,2013,Ray Sahetapy,True,pemeran,1,
+Eyang Kubur,2013,Yadi Sembako,True,pemeran,2,
+Eyang Kubur,2013,Baby Margaretha,True,pemeran,3,
+Eyang Kubur,2013,Ervan Naro,True,pemeran,4,
+Eyang Kubur,2013,Yurike Prastika,True,pemeran,5,
+Finding Srimulat,2013,Charles Gozali,False,sutradara,1,Magma Entertainment
+Finding Srimulat,2013,Reza Rahadian,True,pemeran,1,Magma Entertainment
+Finding Srimulat,2013,Rianti Cartwright,True,pemeran,2,Magma Entertainment
+Finding Srimulat,2013,Fauzi Baadilla,True,pemeran,3,Magma Entertainment
+Finding Srimulat,2013,Nadila Ernesta,True,pemeran,4,Magma Entertainment
+Finding Srimulat,2013,Tessy,True,pemeran,5,Magma Entertainment
+Gending Sriwijaya (film),2013,Hanung Bramantyo,True,sutradara,1,
+Gending Sriwijaya (film),2013,Agus Kuncoro,True,pemeran,1,
+Gending Sriwijaya (film),2013,Sahrul Gunawan,True,pemeran,2,
+Gending Sriwijaya (film),2013,Julia Perez,True,pemeran,3,
+Gending Sriwijaya (film),2013,Mathias Muchus,True,pemeran,4,
+Gending Sriwijaya (film),2013,Slamet Rahardjo,True,pemeran,5,
+Get M4rried,2013,Monty Tiwa,True,sutradara,1,Kharisma Starvision Plus
+Get M4rried,2013,Nirina Zubir,True,pemeran,1,Kharisma Starvision Plus
+Get M4rried,2013,Tatjana Saphira,True,pemeran,2,Kharisma Starvision Plus
+Get M4rried,2013,Nino Fernandez,True,pemeran,3,Kharisma Starvision Plus
+Get M4rried,2013,Aming,True,pemeran,4,Kharisma Starvision Plus
+Get M4rried,2013,Ringgo Agus Rahman,True,pemeran,5,Kharisma Starvision Plus
+Hari Ini Pasti Menang,2013,Andibachtiar Yusuf,True,sutradara,1,Bogalakon Pictures
+Hari Ini Pasti Menang,2013,Zendhy Zain,False,pemeran,1,Bogalakon Pictures
+Hari Ini Pasti Menang,2013,Ario Prabowo,False,pemeran,2,Bogalakon Pictures
+Hari Ini Pasti Menang,2013,Ibnu Jamil,True,pemeran,3,Bogalakon Pictures
+Hari Ini Pasti Menang,2013,Tika Putri,True,pemeran,4,Bogalakon Pictures
+Hari Ini Pasti Menang,2013,Mathias Muchus,True,pemeran,5,Bogalakon Pictures
+Hasduk Berpola,2013,Harris Nizam,True,sutradara,1,
+Hasduk Berpola,2013,Bangkit Presetyo,False,pemeran,1,
+Hasduk Berpola,2013,Idris Sardi,True,pemeran,2,
+Hasduk Berpola,2013,Iga Mawarni,True,pemeran,3,
+Hasduk Berpola,2013,Fay Nabila,True,pemeran,4,
+Hasduk Berpola,2013,Petra Sihombing,True,pemeran,5,
+Hati ke Hati,2013,Reka Wijaya,True,sutradara,1,
+Hati ke Hati,2013,Sausan Machari,True,pemeran,1,
+Hati ke Hati,2013,Dwi Sasono,True,pemeran,2,
+Hati ke Hati,2013,Intan Kieflie,True,pemeran,3,
+Hati ke Hati,2013,Mike Lucock,True,pemeran,4,
+Hati ke Hati,2013,Fiona Callaghan,True,pemeran,5,
+Honeymoon,2013,Findo Purwono HW,True,sutradara,1,Starvision Plus
+Honeymoon,2013,Shireen Sungkar,True,pemeran,1,Starvision Plus
+Honeymoon,2013,Nino Fernandez,True,pemeran,2,Starvision Plus
+Honeymoon,2013,Ardina Rasti,True,pemeran,3,Starvision Plus
+Honeymoon,2013,Wakid Khalid,True,pemeran,4,Starvision Plus
+Honeymoon,2013,Al Fathir Muchtar,True,pemeran,5,Starvision Plus
+Honeymoon (film),2013,Findo Purwono HW,True,sutradara,1,Starvision Plus
+Honeymoon (film),2013,Shireen Sungkar,True,pemeran,1,Starvision Plus
+Honeymoon (film),2013,Nino Fernandez,True,pemeran,2,Starvision Plus
+Honeymoon (film),2013,Ardina Rasti,True,pemeran,3,Starvision Plus
+Honeymoon (film),2013,Wakid Khalid,True,pemeran,4,Starvision Plus
+Honeymoon (film),2013,Al Fathir Muchtar,True,pemeran,5,Starvision Plus
+Isyarat (film),2013,Adhyatmika,False,sutradara,1,
+Isyarat (film),2013,Donny Alamsyah,True,sutradara,2,
+Isyarat (film),2013,Asmirandah,True,sutradara,3,
+Isyarat (film),2013,Reza Rahadian,True,sutradara,4,
+Isyarat (film),2013,Monty Tiwa,True,sutradara,5,
+Isyarat (film),2013,Asmirandah,True,pemeran,1,
+Isyarat (film),2013,Dion Wiyoko,True,pemeran,2,
+Isyarat (film),2013,Prisia Nasution,True,pemeran,3,
+Isyarat (film),2013,Abimana Aryasatya,True,pemeran,4,
+Isyarat (film),2013,Revalina S Temat,True,pemeran,5,
+Jangan Menangis Sinar,2013,Yan Senjaya,True,sutradara,1,Demian Dematra Production
+Jangan Menangis Sinar,2013,Yulia Rachman,True,pemeran,1,Demian Dematra Production
+Jangan Menangis Sinar,2013,Terry Putri,True,pemeran,2,Demian Dematra Production
+Jangan Menangis Sinar,2013,Axel Putra Kusuma,True,pemeran,3,Demian Dematra Production
+Jangan Menangis Sinar,2013,Muhammad Charly van Houten,True,pemeran,4,Demian Dematra Production
+Jangan Menangis Sinar,2013,Anggita Anjani,True,pemeran,5,Demian Dematra Production
+Java Heat,2013,Conor Allyn,True,sutradara,1,
+Java Heat,2013,Kellan Lutz,True,pemeran,1,
+Java Heat,2013,Mickey Rourke,True,pemeran,2,
+Java Heat,2013,Ario Bayu,True,pemeran,3,
+Java Heat,2013,Atiqah Hasiholan,True,pemeran,4,
+Java Heat,2013,Mike Lucock,True,pemeran,5,
+Jeritan Danau Terlarang (Situ Gintung),2013,Wishnu Kuncoro,True,sutradara,1,K2K Production
+Jeritan Danau Terlarang (Situ Gintung),2013,Cinta Penelope,True,pemeran,1,K2K Production
+Jeritan Danau Terlarang (Situ Gintung),2013,Opie Kumis,True,pemeran,2,K2K Production
+Jeritan Danau Terlarang (Situ Gintung),2013,Natalie Sarah,True,pemeran,3,K2K Production
+Jeritan Danau Terlarang (Situ Gintung),2013,Mpok Nori,True,pemeran,4,K2K Production
+Jeritan Danau Terlarang (Situ Gintung),2013,Melda Nita,True,pemeran,5,K2K Production
+Jokowi (film),2013,Azhar Kinoi Lubis,True,sutradara,1,K2K Pictures
+Jokowi (film),2013,Teuku Rifnu Wikana,True,pemeran,1,K2K Pictures
+Jokowi (film),2013,Prisia Nasution,True,pemeran,2,K2K Pictures
+Jokowi (film),2013,Ratna Riantiarno,True,pemeran,3,K2K Pictures
+Jokowi (film),2013,Ayu Diah Pasha,True,pemeran,4,K2K Pictures
+Jokowi (film),2013,Susilo Badar,True,pemeran,5,K2K Pictures
+Kata Hati (film),2013,Iqbal Rais,True,sutradara,1,Rapi Films
+Kata Hati (film),2013,Boy Hamzah,True,pemeran,1,Rapi Films
+Kata Hati (film),2013,Kimberly Ryder,True,pemeran,2,Rapi Films
+Kata Hati (film),2013,Joanna Alexandra,True,pemeran,3,Rapi Films
+Kata Hati (film),2013,Dina Anjani,True,pemeran,4,Rapi Films
+Kata Hati (film),2013,Maxime Bouttier,True,pemeran,5,Rapi Films
+Kawin Kontrak 3,2013,Awi Suryadi,True,sutradara,1,MVP Pictures
+Kawin Kontrak 3,2013,Gary Iskak,True,pemeran,1,MVP Pictures
+Kawin Kontrak 3,2013,Ferry Ardiansyah,True,pemeran,2,MVP Pictures
+Kawin Kontrak 3,2013,Albert Halim,True,pemeran,3,MVP Pictures
+Kawin Kontrak 3,2013,Abdurrahman Arif,True,pemeran,4,MVP Pictures
+Kawin Kontrak 3,2013,Shinta Bachir,True,pemeran,5,MVP Pictures
+Kemasukan Setan (film 2013),2013,Muhammad Yusuf (sutradara),True,sutradara,1,Bali Bumerang Film
+Kemasukan Setan (film 2013),2013,Aldiansyah Taher,True,pemeran,1,Bali Bumerang Film
+Kemasukan Setan (film 2013),2013,Vivi Sofa,True,pemeran,2,Bali Bumerang Film
+Kemasukan Setan (film 2013),2013,Farah Diba,True,pemeran,3,Bali Bumerang Film
+Kembalinya Nenek Gayung,2013,Shakuntala,True,sutradara,1,Movie Eight
+Kembalinya Nenek Gayung,2013,Kevin Julio,True,pemeran,1,Movie Eight
+Kembalinya Nenek Gayung,2013,Yadi Sembako,True,pemeran,2,Movie Eight
+Kembalinya Nenek Gayung,2013,Joe Richard,True,pemeran,3,Movie Eight
+Kembalinya Nenek Gayung,2013,Jesyca Marlein,True,pemeran,4,Movie Eight
+Kembalinya Nenek Gayung,2013,Jesika Danies,True,pemeran,5,Movie Eight
+Kerasukan (film),2013,Chiska Doppert,True,sutradara,1,MD Pictures
+Kerasukan (film),2013,Arumi Bachsin,True,pemeran,1,MD Pictures
+Kerasukan (film),2013,Jesyca Marlein,True,pemeran,2,MD Pictures
+Kerasukan (film),2013,Kimmy Geovanni,True,pemeran,3,MD Pictures
+Kerasukan (film),2013,Angelica Simperler,True,pemeran,4,MD Pictures
+Kerasukan (film),2013,Yati Surachman,True,pemeran,5,MD Pictures
+Kisah 3 Titik,2013,Bobby Probowo,True,sutradara,1,Lola Amaria Production
+Kisah 3 Titik,2013,Lola Amaria,True,pemeran,1,Lola Amaria Production
+Kisah 3 Titik,2013,Ririn Ekawati,True,pemeran,2,Lola Amaria Production
+Kisah 3 Titik,2013,Maryam Supraba,True,pemeran,3,Lola Amaria Production
+Kisah 3 Titik,2013,Donny Alamsyah,True,pemeran,4,Lola Amaria Production
+Kisah 3 Titik,2013,Gary Iskak,True,pemeran,5,Lola Amaria Production
+KM 97,2013,Jose Poernomo,False,sutradara,1,Arcadia Pictures
+KM 97,2013,Restu Sinaga,True,pemeran,1,Arcadia Pictures
+KM 97,2013,Feby Febiola,True,pemeran,2,Arcadia Pictures
+KM 97,2013,August Melasz,True,pemeran,3,Arcadia Pictures
+La Tahzan (film 2013),2013,Danial Rifki,True,sutradara,1,Falcon Pictures
+La Tahzan (film 2013),2013,Ario Bayu,True,pemeran,1,Falcon Pictures
+La Tahzan (film 2013),2013,Atiqah Hasiholan,True,pemeran,2,Falcon Pictures
+La Tahzan (film 2013),2013,Joe Taslim,True,pemeran,3,Falcon Pictures
+Laskar Pelangi Sekuel 2: Edensor,2013,Benni Setiawan,True,sutradara,1,
+Laskar Pelangi Sekuel 2: Edensor,2013,Lukman Sardi,True,pemeran,1,
+Laskar Pelangi Sekuel 2: Edensor,2013,Abimana Aryasatya,True,pemeran,2,
+Laskar Pelangi Sekuel 2: Edensor,2013,Astrid Roos,False,pemeran,3,
+Laskar Pelangi Sekuel 2: Edensor,2013,Mathias Muchus,True,pemeran,4,
+Laskar Pelangi Sekuel 2: Edensor,2013,Rendy Akhmad,False,pemeran,5,
+Laura & Marsha,2013,Dinna Jasanti,False,sutradara,1,Inno Maleo Films
+Laura & Marsha,2013,Prisia Nasution,True,pemeran,1,Inno Maleo Films
+Laura & Marsha,2013,Adinia Wirasti,True,pemeran,2,Inno Maleo Films
+Leher Angsa,2013,Ari Sihasale,True,sutradara,1,Alenia Pictures
+Leher Angsa,2013,Lukman Sardi,True,pemeran,1,Alenia Pictures
+Leher Angsa,2013,Alexandra Gottardo,True,pemeran,2,Alenia Pictures
+Leher Angsa,2013,Bintang Panglima,True,pemeran,3,Alenia Pictures
+Leher Angsa,2013,Ringgo Agus Rahman,True,pemeran,4,Alenia Pictures
+Leher Angsa,2013,Teuku Rifnu Wikana,True,pemeran,5,Alenia Pictures
+Madre (film),2013,Benni Setiawan,True,sutradara,1,Mizan Productions
+Madre (film),2013,Vino G. Bastian,True,pemeran,1,Mizan Productions
+Madre (film),2013,Laura Basuki,True,pemeran,2,Mizan Productions
+Madre (film),2013,Didi Petet,True,pemeran,3,Mizan Productions
+Madre (film),2013,Titi Qadarsih,True,pemeran,4,Mizan Productions
+Madre (film),2013,Framly Nainggolan,True,pemeran,5,Mizan Productions
+Make Money,2013,Sean Monteiro,True,sutradara,1,
+Make Money,2013,Pandji Pragiwaksono,True,pemeran,1,
+Make Money,2013,Ray Sahetapy,True,pemeran,2,
+Make Money,2013,Ence Bagus,True,pemeran,3,
+Make Money,2013,David Saragih,True,pemeran,4,
+Make Money,2013,Tika Bravani,True,pemeran,5,
+Malam Seribu Bulan,2013,Wibi Aregawa,True,sutradara,1,786 Productions
+Malam Seribu Bulan,2013,Tora Sudiro,True,pemeran,1,786 Productions
+Malam Seribu Bulan,2013,Dhea Annisa,True,pemeran,2,786 Productions
+Malam Seribu Bulan,2013,Lucky Hakim,True,pemeran,3,786 Productions
+Malam Seribu Bulan,2013,Yati Surachman,True,pemeran,4,786 Productions
+Malam Seribu Bulan,2013,Ruli Ramadhani,True,pemeran,5,786 Productions
+Manusia Setengah Salmon (film),2013,Herdanius Larobu,True,sutradara,1,Starvision Plus
+Manusia Setengah Salmon (film),2013,Raditya Dika,True,pemeran,1,Starvision Plus
+Manusia Setengah Salmon (film),2013,Eriska Reinisa,True,pemeran,2,Starvision Plus
+Manusia Setengah Salmon (film),2013,Soleh Solihun,True,pemeran,3,Starvision Plus
+Manusia Setengah Salmon (film),2013,Kimberly Ryder,True,pemeran,4,Starvision Plus
+Manusia Setengah Salmon (film),2013,Tyas Mirasih,True,pemeran,5,Starvision Plus
+Masih Adakah Cinta Kita,2013,Emil G. Hampp,False,sutradara,1,Progresinema
+Masih Adakah Cinta Kita,2013,Nadia Vega,True,pemeran,1,Progresinema
+Masih Adakah Cinta Kita,2013,Frans Nickolas,True,pemeran,2,Progresinema
+Masih Adakah Cinta Kita,2013,Baby Margaretha,True,pemeran,3,Progresinema
+Masih Adakah Cinta Kita,2013,Tedy Yudistira,True,pemeran,4,Progresinema
+Masih Adakah Cinta Kita,2013,Bunga Elisabeth,False,pemeran,5,Progresinema
+Mengejar Setan,2013,Nayato Fio Nuala,True,sutradara,1,
+Mengejar Setan,2013,Evan Sanders,True,pemeran,1,
+Mengejar Setan,2013,Masayu Anastasia,True,pemeran,2,
+Mengejar Setan,2013,Cinta Dewi,True,pemeran,3,
+Mengejar Setan,2013,Munajat Raditya,True,pemeran,4,
+Mengejar Setan,2013,Yafi Tesa Zahara,True,pemeran,5,
+Merry Go Round,2013,Nanang Istiabudi,True,sutradara,1,
+Merry Go Round,2013,Tya Arifin,True,pemeran,1,
+Merry Go Round,2013,Guiliano Mathino Lio,True,pemeran,2,
+Merry Go Round,2013,Dwi AP,True,pemeran,3,
+Merry Go Round,2013,Reza 'The Groove',True,pemeran,4,
+Merry Go Round,2013,Poppy Sovia,True,pemeran,5,
+Mika (film),2013,Lasja Fauzia Susatyo,True,sutradara,1,
+Mika (film),2013,Vino G. Bastian,True,pemeran,1,
+Mika (film),2013,Velove Vexia,True,pemeran,2,
+Mika (film),2013,Donna Harun,True,pemeran,3,
+Mika (film),2013,Iszur Muchtar,True,pemeran,4,
+Mika (film),2013,Dallas Pratama,True,pemeran,5,
+Misteri Cipularang,2013,D. Ferdinand,False,sutradara,1,Studio Sembilan Production
+Misteri Cipularang,2013,Amel Alvi,True,pemeran,1,Studio Sembilan Production
+Misteri Cipularang,2013,Baby Margaretha,True,pemeran,2,Studio Sembilan Production
+Misteri Cipularang,2013,Fajar Rezky,True,pemeran,3,Studio Sembilan Production
+Moga Bunda Disayang Allah,2013,Jose Poernomo,True,sutradara,1,Soraya Intercine Films
+Moga Bunda Disayang Allah,2013,Fedi Nuril,True,pemeran,1,Soraya Intercine Films
+Moga Bunda Disayang Allah,2013,Shandy Aulia,True,pemeran,2,Soraya Intercine Films
+Moga Bunda Disayang Allah,2013,Alya Rohali,True,pemeran,3,Soraya Intercine Films
+Moga Bunda Disayang Allah,2013,Donny Damara,True,pemeran,4,Soraya Intercine Films
+Moga Bunda Disayang Allah,2013,Chantika Zahra,False,pemeran,5,Soraya Intercine Films
+Nightmare Side (film 2013),2013,Intan Rizky Mutiaz,True,sutradara,1,Movie Eight
+Nightmare Side (film 2013),2013,Sarwendah Tan,True,pemeran,1,Movie Eight
+Nightmare Side (film 2013),2013,Devi Noviaty,True,pemeran,2,Movie Eight
+Nightmare Side (film 2013),2013,Ario Astungkoro,True,pemeran,3,Movie Eight
+Nightmare Side (film 2013),2013,Rico Saron Sakina,True,pemeran,4,Movie Eight
+Nightmare Side (film 2013),2013,Suci Winata,True,pemeran,5,Movie Eight
+Noah: Awal Semula,2013,Putrama Tuta,True,sutradara,1,
+Noah: Awal Semula,2013,Nazril Irham,True,pemeran,1,
+Noah: Awal Semula,2013,Mohammad Kautsar Hikmat,True,pemeran,2,
+Noah: Awal Semula,2013,Loekman Hakim,True,pemeran,3,
+Noah: Awal Semula,2013,Ilsyah Ryan Reza,True,pemeran,4,
+Noah: Awal Semula,2013,David Kurnia Albert,True,pemeran,5,
+Nol Rupiah,2013,Chairun Nissa,True,sutradara,1,
+Nol Rupiah,2013,Verdi Solaiman,True,pemeran,1,
+Nol Rupiah,2013,Erly Ashy,True,pemeran,2,
+Nol Rupiah,2013,Krissno Bossa,True,pemeran,3,
+Nol Rupiah,2013,Rimbi Primadewi,False,pemeran,4,
+Operation Wedding,2013,Monty Tiwa,True,sutradara,1,Starvision Plus
+Operation Wedding,2013,Yuki Kato,True,pemeran,1,Starvision Plus
+Operation Wedding,2013,Bucek Depp,True,pemeran,2,Starvision Plus
+Operation Wedding,2013,Adipati Dolken,True,pemeran,3,Starvision Plus
+Operation Wedding,2013,Dahlia Poland,True,pemeran,4,Starvision Plus
+Operation Wedding,2013,Kimberly Ryder,True,pemeran,5,Starvision Plus
+Optatissimus,2013,Dirmawan Hatta,True,sutradara,1,Flix Pictures
+Optatissimus,2013,Rio Dewanto,True,pemeran,1,Flix Pictures
+Optatissimus,2013,Nadhira Ulya,True,pemeran,2,Flix Pictures
+Optatissimus,2013,Landung Simatupang,True,pemeran,3,Flix Pictures
+Optatissimus,2013,Gunawan Maryanto,True,pemeran,4,Flix Pictures
+Pantai Selatan,2013,Chiska Doppert,True,sutradara,1,
+Pantai Selatan,2013,Dewi Perssik,True,pemeran,1,
+Pantai Selatan,2013,Nikita Mirzani,True,pemeran,2,
+Pantai Selatan,2013,Fifie Buntaran,True,pemeran,3,
+Pantai Selatan,2013,Monique Henry,True,pemeran,4,
+Pantai Selatan,2013,Ricky Perdana,True,pemeran,5,
+Perawan Seberang,2013,Chiska Doppert,True,sutradara,1,Wasita Film
+Perawan Seberang,2013,Julia Perez,True,pemeran,1,Wasita Film
+Perawan Seberang,2013,Cinta Ratu,True,pemeran,2,Wasita Film
+Perawan Seberang,2013,Jerry Likumahwa,True,pemeran,3,Wasita Film
+Perawan Seberang,2013,Chand Kelvin,True,pemeran,4,Wasita Film
+Perawan Seberang,2013,Guntur Triyoga,True,pemeran,5,Wasita Film
+Petualangan Lollypop,2013,Dede Ferdinad,True,sutradara,1,Tobali Putra Productions
+Petualangan Lollypop,2013,Diego Robbana,True,pemeran,1,Tobali Putra Productions
+Petualangan Lollypop,2013,Fendy Pradana,True,pemeran,2,Tobali Putra Productions
+Petualangan Lollypop,2013,Rony Dozer,True,pemeran,3,Tobali Putra Productions
+Petualangan Si Adi,2013,Heri Kiswanto,True,sutradara,1,Batavia Pictures
+Petualangan Singa Pemberani 2,2013,Salvador Simo,True,sutradara,1,Batavia Pictures
+Petualangan Singa Pemberani 2,2013,Lee Croudy,True,sutradara,2,Batavia Pictures
+Pintu Harmonika,2013,Ilya Sigma,True,sutradara,1,Malka Pictures & 700 Pictures
+Pintu Harmonika,2013,Luna Maya,True,sutradara,2,Malka Pictures & 700 Pictures
+Pintu Harmonika,2013,Sigi Wimala,True,sutradara,3,Malka Pictures & 700 Pictures
+Pintu Harmonika,2013,Fauzan Nasrul,True,pemeran,1,Malka Pictures & 700 Pictures
+Pintu Harmonika,2013,Karina Salim,True,pemeran,2,Malka Pictures & 700 Pictures
+Pintu Harmonika,2013,Donny Damara,True,pemeran,3,Malka Pictures & 700 Pictures
+Pintu Harmonika,2013,Nasya Abigail,True,pemeran,4,Malka Pictures & 700 Pictures
+Pintu Harmonika,2013,Barry Prima,True,pemeran,5,Malka Pictures & 700 Pictures
+Pokun Roxy,2013,Boy Rano,False,sutradara,1,Sentra Mega Kreasi
+Pokun Roxy,2013,Nikita Mirzani,True,pemeran,1,Sentra Mega Kreasi
+Pokun Roxy,2013,Augie Fantinus,True,pemeran,2,Sentra Mega Kreasi
+Pokun Roxy,2013,Jenny Cortez,True,pemeran,3,Sentra Mega Kreasi
+Pokun Roxy,2013,Gary Iskak,True,pemeran,4,Sentra Mega Kreasi
+Pokun Roxy,2013,Bobby Maulana,True,pemeran,5,Sentra Mega Kreasi
+Rectoverso: Cinta yang Tak Terucap,2013,Olga Lydia,True,sutradara,1,Keana Production & Communication
+Rectoverso: Cinta yang Tak Terucap,2013,Rachel Maryam,True,sutradara,2,Keana Production & Communication
+Rectoverso: Cinta yang Tak Terucap,2013,Cathy Sharon,True,sutradara,3,Keana Production & Communication
+Rectoverso: Cinta yang Tak Terucap,2013,Happy Salma,True,sutradara,4,Keana Production & Communication
+Rectoverso: Cinta yang Tak Terucap,2013,Marcella Zalianty,True,sutradara,5,Keana Production & Communication
+Rectoverso: Cinta yang Tak Terucap,2013,Lukman Sardi,True,pemeran,1,Keana Production & Communication
+Rectoverso: Cinta yang Tak Terucap,2013,Prisia Nasution,True,pemeran,2,Keana Production & Communication
+Rectoverso: Cinta yang Tak Terucap,2013,Sophia Latjuba,True,pemeran,3,Keana Production & Communication
+Rectoverso: Cinta yang Tak Terucap,2013,Tio Pakusadewo,True,pemeran,4,Keana Production & Communication
+Rectoverso: Cinta yang Tak Terucap,2013,Yama Carlos,True,pemeran,5,Keana Production & Communication
+Refrain,2013,Fajar Nugros,True,sutradara,1,Maxima Pictures
+Refrain,2013,Afgansyah Reza,True,pemeran,1,Maxima Pictures
+Refrain,2013,Maudy Ayunda,True,pemeran,2,Maxima Pictures
+Refrain,2013,Maxime Bouttier,True,pemeran,3,Maxima Pictures
+Refrain,2013,Chelsea Islan,True,pemeran,4,Maxima Pictures
+Refrain,2013,Stevani Nepa,True,pemeran,5,Maxima Pictures
+Romantini,2013,Monty Tiwa,True,sutradara,1,E-Motion Entertainment
+Romantini,2013,Ashanty,True,pemeran,1,E-Motion Entertainment
+Romantini,2013,Aurel Hermansyah,True,pemeran,2,E-Motion Entertainment
+Romantini,2013,Dwi Sasono,True,pemeran,3,E-Motion Entertainment
+Romantini,2013,Mario Irwinsyah,True,pemeran,4,E-Motion Entertainment
+Romantini,2013,Ria Irawan,True,pemeran,5,E-Motion Entertainment
+Rumah Angker Pondok Indah,2013,Guntur Soeharjanto,True,sutradara,1,Studio Sembilan Production
+Rumah Angker Pondok Indah,2013,Bella Shofie,True,pemeran,1,Studio Sembilan Production
+Rumah Angker Pondok Indah,2013,Nabila Putri,True,pemeran,2,Studio Sembilan Production
+Rumah Angker Pondok Indah,2013,Ferly Putra,True,pemeran,3,Studio Sembilan Production
+Sagarmatha,2013,Emil Heradi,True,sutradara,1,
+Sagarmatha,2013,Nadine Chandrawinata,True,pemeran,1,
+Sagarmatha,2013,Ranggani Puspandya,True,pemeran,2,
+Sang Kiai,2013,Rako Prijanto,True,sutradara,1,Rapi Films
+Sang Kiai,2013,Ikranagara,True,pemeran,1,Rapi Films
+Sang Kiai,2013,Christine Hakim,True,pemeran,2,Rapi Films
+Sang Kiai,2013,Agus Kuncoro,True,pemeran,3,Rapi Films
+Sang Kiai,2013,Adipati Dolken,True,pemeran,4,Rapi Films
+Sang Pialang,2013,Asad Amar,True,sutradara,1,
+Sang Pialang,2013,Abimana Aryasatya,True,pemeran,1,
+Sang Pialang,2013,Christian Sugiono,True,pemeran,2,
+Sang Pialang,2013,Kamidia Radisti,True,pemeran,3,
+Sang Pialang,2013,Slamet Rahardjo,True,pemeran,4,
+Sang Pialang,2013,Tio Pakusadewo,True,pemeran,5,
+Satu Hati Sejuta Cinta (film),2013,Alyandra,True,sutradara,1,Empire Studio
+Satu Hati Sejuta Cinta (film),2013,Kriss Hatta,True,pemeran,1,Empire Studio
+Satu Hati Sejuta Cinta (film),2013,Meitha Thamrin,True,pemeran,2,Empire Studio
+Satu Hati Sejuta Cinta (film),2013,Airis Emiliana,True,pemeran,3,Empire Studio
+Satu Hati Sejuta Cinta (film),2013,Tarzan (pelawak),True,pemeran,4,Empire Studio
+Satu Hati Sejuta Cinta (film),2013,Ferry Salim,True,pemeran,5,Empire Studio
+Setelah 15 Tahun...,2013,Tino Saroengallo,True,sutradara,1,Jakarta Media Syndication
+Setelah 15 Tahun...,2013,Tora Sudiro,True,pemeran,1,Jakarta Media Syndication
+Slank Nggak Ada Matinya (film),2013,Fajar Bustomi,True,sutradara,1,Starvision Plus
+Slank Nggak Ada Matinya (film),2013,Slank,True,pemeran,1,Starvision Plus
+Slank Nggak Ada Matinya (film),2013,Adipati Dolken,True,pemeran,2,Starvision Plus
+Slank Nggak Ada Matinya (film),2013,Ricky Harun,True,pemeran,3,Starvision Plus
+Slank Nggak Ada Matinya (film),2013,Ringgo Agus Rahman,True,pemeran,4,Starvision Plus
+Slank Nggak Ada Matinya (film),2013,Ajun Perwira,True,pemeran,5,Starvision Plus
+Soekarno (film),2013,Hanung Bramantyo,True,sutradara,1,Dapur Film
+Soekarno (film),2013,Ario Bayu,True,pemeran,1,Dapur Film
+Soekarno (film),2013,Maudy Koesnaedi,True,pemeran,2,Dapur Film
+Soekarno (film),2013,Tika Bravani,True,pemeran,3,Dapur Film
+Soekarno (film),2013,Lukman Sardi,True,pemeran,4,Dapur Film
+Soekarno (film),2013,Ferry Salim,True,pemeran,5,Dapur Film
+Sokola Rimba,2013,Riri Riza,True,sutradara,1,
+Sokola Rimba,2013,Prisia Nasution,True,pemeran,1,
+Sokola Rimba,2013,Rukman Rosadi,True,pemeran,2,
+Sokola Rimba,2013,Nadhira Ulya,True,pemeran,3,
+Sokola Rimba,2013,Nyungsang Bungo,True,pemeran,4,
+Something in the Way,2013,Teddy Soeriaatmadja,True,sutradara,1,
+Something in the Way,2013,Reza Rahadian,True,pemeran,1,
+Something in the Way,2013,Ratu Felisha,True,pemeran,2,
+Something in the Way,2013,Rosnita Putri,True,pemeran,3,
+Something in the Way,2013,Wiwid Gunawan,True,pemeran,4,
+Something in the Way,2013,Verdi Solaiman,True,pemeran,5,
+Sule Detektif Tokek,2013,Reka Wijaya,False,sutradara,1,Rumah Kreatif 23
+Sule Detektif Tokek,2013,Sule,True,pemeran,1,Rumah Kreatif 23
+Sule Detektif Tokek,2013,Poppy Sovia,True,pemeran,2,Rumah Kreatif 23
+Sule Detektif Tokek,2013,Mpok Nori,True,pemeran,3,Rumah Kreatif 23
+Sule Detektif Tokek,2013,Rizky Febian,True,pemeran,4,Rumah Kreatif 23
+Sule Detektif Tokek,2013,Juhana Sutisna,True,pemeran,5,Rumah Kreatif 23
+Tak Sempurna,2013,Herman Kumala Panca,True,sutradara,1,Cineprime Pictures
+Tak Sempurna,2013,Iwa K,True,pemeran,1,Cineprime Pictures
+Tak Sempurna,2013,Sania,True,pemeran,2,Cineprime Pictures
+Tak Sempurna,2013,Indra Derryano,True,pemeran,3,Cineprime Pictures
+Tak Sempurna,2013,G-voiz,True,pemeran,4,Cineprime Pictures
+Tak Sempurna,2013,Dallas Pratama,True,pemeran,5,Cineprime Pictures
+Taman Lawang (film),2013,Aditya Gumay,True,sutradara,1,
+Taman Lawang (film),2013,Olga Syahputra,True,pemeran,1,
+Taman Lawang (film),2013,Nikita Mirzani,True,pemeran,2,
+Taman Lawang (film),2013,Ferry Irawan,True,pemeran,3,
+Taman Lawang (film),2013,Angie Virgin,True,pemeran,4,
+Taman Lawang (film),2013,Bobby Tince,False,pemeran,5,
+Tampan Tailor,2013,Guntur Soeharjanto,True,sutradara,1,Maxima Pictures
+Tampan Tailor,2013,Vino G. Bastian,True,pemeran,1,Maxima Pictures
+Tampan Tailor,2013,Marsha Timothy,True,pemeran,2,Maxima Pictures
+Tampan Tailor,2013,Ringgo Agus Rahman,True,pemeran,3,Maxima Pictures
+Tampan Tailor,2013,Jefan Nathanio,True,pemeran,4,Maxima Pictures
+Tampan Tailor,2013,Epy Kusnandar,True,pemeran,5,Maxima Pictures
+Tenggelamnya Kapal Van der Wijck (film),2013,Sunil Soraya,True,sutradara,1,Soraya Intercine Films
+Tenggelamnya Kapal Van der Wijck (film),2013,Herjunot Ali,True,pemeran,1,Soraya Intercine Films
+Tenggelamnya Kapal Van der Wijck (film),2013,Pevita Pearce,True,pemeran,2,Soraya Intercine Films
+Tenggelamnya Kapal Van der Wijck (film),2013,Reza Rahadian,True,pemeran,3,Soraya Intercine Films
+Tenggelamnya Kapal Van der Wijck (film),2013,Randy Danistha,True,pemeran,4,Soraya Intercine Films
+Tenggelamnya Kapal Van der Wijck (film),2013,Arzeti Bilbina,True,pemeran,5,Soraya Intercine Films
+The Legend of Trio Macan,2013,Billy Christian,True,sutradara,1,Radikal Films
+The Legend of Trio Macan,2013,Trio Macan,True,pemeran,1,Radikal Films
+The Legend of Trio Macan,2013,Rully Fiss,True,pemeran,2,Radikal Films
+The Legend of Trio Macan,2013,Neni Anggraeni,True,pemeran,3,Radikal Films
+The Legend of Trio Macan,2013,Udin Penyok,True,pemeran,4,Radikal Films
+The Legend of Trio Macan,2013,Sam Brodie,True,pemeran,5,Radikal Films
+Tiga Sekawan: Iiihhh... Hantu...???,2013,Ivan Alvameiz,True,sutradara,1,
+Tiga Sekawan: Iiihhh... Hantu...???,2013,Rizky Black,True,pemeran,1,
+Tiga Sekawan: Iiihhh... Hantu...???,2013,Steffi Zamora,True,pemeran,2,
+Tiga Sekawan: Iiihhh... Hantu...???,2013,Dandy Rainaldy,True,pemeran,3,
+Tiga Sekawan: Iiihhh... Hantu...???,2013,Rizky Hanggono,True,pemeran,4,
+Tiga Sekawan: Iiihhh... Hantu...???,2013,Virnie Ismail,True,pemeran,5,
+True Heart,2013,Ismail Sofyan Sani,True,sutradara,1,
+True Heart,2013,Ray Sahetapy,True,pemeran,1,
+True Heart,2013,Sri Nurhandayani,True,pemeran,2,
+True Heart,2013,Agung Saga,True,pemeran,3,
+True Heart,2013,Tri Novia Vantinasari,True,pemeran,4,
+True Heart,2013,Masayu Clara,True,pemeran,5,
+Vakansi yang Janggal dan Penyakit Lainnya,2013,Yosep Anggi Noen,True,sutradara,1,Limaenam Films
+Vakansi yang Janggal dan Penyakit Lainnya,2013,Christy Mahanani,False,pemeran,1,Limaenam Films
+Vakansi yang Janggal dan Penyakit Lainnya,2013,Muhammad Abe Baasyin,False,pemeran,2,Limaenam Films
+Vakansi yang Janggal dan Penyakit Lainnya,2013,Joned Suryatmoko,False,pemeran,3,Limaenam Films
+Wanita Tetap Wanita,2013,Irwansyah,True,sutradara,1,R1 Pictures
+Wanita Tetap Wanita,2013,Didi Riyadi,True,sutradara,2,R1 Pictures
+Wanita Tetap Wanita,2013,Reza Rahadian,True,sutradara,3,R1 Pictures
+Wanita Tetap Wanita,2013,Teuku Wisnu,True,sutradara,4,R1 Pictures
+Wanita Tetap Wanita,2013,Zaskia Sungkar,True,pemeran,1,R1 Pictures
+Wanita Tetap Wanita,2013,Shireen Sungkar,True,pemeran,2,R1 Pictures
+Wanita Tetap Wanita,2013,Renata Kusmanto,True,pemeran,3,R1 Pictures
+Wanita Tetap Wanita,2013,Fahrani,True,pemeran,4,R1 Pictures
+Wanita Tetap Wanita,2013,Revalina S. Temat,True,pemeran,5,R1 Pictures
+What They Don't Talk About When They Talk About Love,2013,Mouly Surya,True,sutradara,1,Cinesurya
+What They Don't Talk About When They Talk About Love,2013,Nicholas Saputra,True,pemeran,1,Cinesurya
+What They Don't Talk About When They Talk About Love,2013,Ayushita,True,pemeran,2,Cinesurya
+What They Don't Talk About When They Talk About Love,2013,Anggun Priambodo,True,pemeran,3,Cinesurya
+What They Don't Talk About When They Talk About Love,2013,Karina Salim,True,pemeran,4,Cinesurya
+What They Don't Talk About When They Talk About Love,2013,Lupita Jennifer,True,pemeran,5,Cinesurya
