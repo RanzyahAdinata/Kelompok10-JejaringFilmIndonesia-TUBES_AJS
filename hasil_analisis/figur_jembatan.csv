@@ -1,0 +1,11 @@
+id,label,peran,jumlah_film,derajat,rank_degree,rank_betweenness,rasio_rank,komunitas_tetangga,partisipasi
+wiki:baby_margaretha,Baby Margaretha,pemeran,8,37,184,29,6.344827586206897,5,0.5230094959824689
+wiki:julia_perez,Julia Perez,keduanya,13,64,59,12,4.916666666666667,9,0.6494140625
+wiki:ray_sahetapy,Ray Sahetapy,pemeran,22,96,18,5,3.6,12,0.8483072916666666
+wiki:nayato_fio_nuala,Nayato Fio Nuala,sutradara,41,111,7,2,3.5,15,0.35386738089440783
+wiki:roy_marten,Roy Marten,pemeran,13,63,63,27,2.3333333333333335,11,0.7649281934996222
+wiki:kimberly_ryder,Kimberly Ryder,pemeran,19,86,22,11,2.0,14,0.8453217955651704
+wiki:wulan_guritno,Wulan Guritno,pemeran,24,97,16,8,2.0,16,0.8821341268997768
+wiki:maxime_bouttier,Maxime Bouttier,keduanya,22,74,37,24,1.5416666666666667,12,0.701972242512783
+wiki:chiska_doppert,Chiska Doppert,sutradara,23,88,20,14,1.4285714285714286,5,0.1699380165289257
+wiki:cut_mini_theo,Cut Mini Theo,pemeran,22,83,29,22,1.3181818181818181,12,0.8413412686892147
