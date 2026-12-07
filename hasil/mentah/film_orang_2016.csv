@@ -6,6 +6,7 @@ film,tahun,nama,ada_link,peran,urutan,studio
 2 Batas Waktu: Amanah Isa Al-Masih,2016,Sandra Olga,True,pemeran,3,Tu7uh Rumah Produksi
 2 Batas Waktu: Amanah Isa Al-Masih,2016,Christopher Rizki,True,pemeran,4,Tu7uh Rumah Produksi
 2 Batas Waktu: Amanah Isa Al-Masih,2016,Cindy Christian,True,pemeran,5,Tu7uh Rumah Produksi
+2 Batas Waktu: Amanah Isa Al-Masih,2016,Artha Pratama,True,pemeran,6,Tu7uh Rumah Produksi
 3 Pilihan Hidup,2016,Irawan Tanu,False,sutradara,1,Plus Picture Production
 3 Pilihan Hidup,2016,Edy Lukman,False,sutradara,2,Plus Picture Production
 3 Pilihan Hidup,2016,Tessy,True,pemeran,1,Plus Picture Production
@@ -13,12 +14,21 @@ film,tahun,nama,ada_link,peran,urutan,studio
 3 Pilihan Hidup,2016,Cinta Penelope,True,pemeran,3,Plus Picture Production
 3 Pilihan Hidup,2016,Julia Perez,True,pemeran,4,Plus Picture Production
 3 Pilihan Hidup,2016,Cinta Laura,True,pemeran,5,Plus Picture Production
+3 Pilihan Hidup,2016,Della Puspita,True,pemeran,6,Plus Picture Production
+3 Pilihan Hidup,2016,Adjie Notonegoro,True,pemeran,7,Plus Picture Production
+3 Pilihan Hidup,2016,Ade Yunita,True,pemeran,8,Plus Picture Production
+3 Pilihan Hidup,2016,Mpok Atiek,True,pemeran,9,Plus Picture Production
+3 Pilihan Hidup,2016,Hengky Tornando,True,pemeran,10,Plus Picture Production
+3 Pilihan Hidup,2016,Roy Marten,True,pemeran,11,Plus Picture Production
 3 Srikandi,2016,Iman Brotoseno,True,sutradara,1,
 3 Srikandi,2016,Reza Rahadian,True,pemeran,1,
 3 Srikandi,2016,Bunga Citra Lestari,True,pemeran,2,
 3 Srikandi,2016,Chelsea Islan,True,pemeran,3,
 3 Srikandi,2016,Tara Basro,True,pemeran,4,
 3 Srikandi,2016,Donny Damara,True,pemeran,5,
+3 Srikandi,2016,Mario Irwinsyah,True,pemeran,6,
+3 Srikandi,2016,Indra Birowo,True,pemeran,7,
+3 Srikandi,2016,Detri Warmanto,True,pemeran,8,
 8 Hari Menaklukan Cowo,2016,Boy Rano,False,sutradara,1,Digital Film Media
 8 Hari Menaklukan Cowo,2016,Angelica Simperler,True,pemeran,1,Digital Film Media
 8 Hari Menaklukan Cowo,2016,Rangga Azof,True,pemeran,2,Digital Film Media
@@ -39,30 +49,47 @@ Abdullah & Takeshi,2016,Dion Wiyoko,True,pemeran,2,MVP Pictures
 Abdullah & Takeshi,2016,Nasya Marcella,True,pemeran,3,MVP Pictures
 Abdullah & Takeshi,2016,Mike Lucock,True,pemeran,4,MVP Pictures
 Abdullah & Takeshi,2016,Natalie Sarah,True,pemeran,5,MVP Pictures
+Abdullah & Takeshi,2016,Hiromitsu Harada,True,pemeran,6,MVP Pictures
+Abdullah & Takeshi,2016,Ayumi Harada,True,pemeran,7,MVP Pictures
 Ada Apa dengan Cinta? 2,2016,Riri Riza,True,sutradara,1,Miles Films
 Ada Apa dengan Cinta? 2,2016,Dian Sastrowardoyo,True,pemeran,1,Miles Films
 Ada Apa dengan Cinta? 2,2016,Nicholas Saputra,True,pemeran,2,Miles Films
 Ada Apa dengan Cinta? 2,2016,Titi Kamal,True,pemeran,3,Miles Films
 Ada Apa dengan Cinta? 2,2016,Sissy Priscillia,True,pemeran,4,Miles Films
 Ada Apa dengan Cinta? 2,2016,Adinia Wirasti,True,pemeran,5,Miles Films
+Ada Apa dengan Cinta? 2,2016,Dennis Adhiswara,True,pemeran,6,Miles Films
+Ada Apa dengan Cinta? 2,2016,Ario Bayu,True,pemeran,7,Miles Films
+Ada Apa dengan Cinta? 2,2016,Christian Sugiono,True,pemeran,8,Miles Films
 Ada Cinta di SMA,2016,Patrick Effendy,False,sutradara,1,Starvision Plus
 Ada Cinta di SMA,2016,Iqbaal Ramadhan,True,pemeran,1,Starvision Plus
 Ada Cinta di SMA,2016,Caitlin Halderman,True,pemeran,2,Starvision Plus
 Ada Cinta di SMA,2016,Teuku Ryzki,True,pemeran,3,Starvision Plus
 Ada Cinta di SMA,2016,Agatha Chelsea,True,pemeran,4,Starvision Plus
 Ada Cinta di SMA,2016,Aldy Maldini,True,pemeran,5,Starvision Plus
+Ada Cinta di SMA,2016,Gege Elisa,True,pemeran,6,Starvision Plus
+Ada Cinta di SMA,2016,Cassandra Lee,True,pemeran,7,Starvision Plus
 Adrenaline,2016,Dwi Ilalang,False,sutradara,1,Bejo Production
 Adrenaline,2016,Inzalna Balqis,True,pemeran,1,Bejo Production
 Adrenaline,2016,Yogie Tan,True,pemeran,2,Bejo Production
 Adrenaline,2016,Rozy Herdian,True,pemeran,3,Bejo Production
 Adrenaline,2016,Mike Lucock,True,pemeran,4,Bejo Production
 Adrenaline,2016,Elyzia Mulachela,True,pemeran,5,Bejo Production
+Adrenaline,2016,Swara Emil,True,pemeran,6,Bejo Production
+Adrenaline,2016,Agung Udijana,True,pemeran,7,Bejo Production
+Adrenaline,2016,Icha Anisa,True,pemeran,8,Bejo Production
+Adrenaline,2016,Christina Santika,True,pemeran,9,Bejo Production
+Adrenaline,2016,Putri Anne (aktris Indonesia),True,pemeran,10,Bejo Production
+Adrenaline,2016,Ryan Putri,True,pemeran,11,Bejo Production
+Adrenaline,2016,Binyo Rombot,True,pemeran,12,Bejo Production
 "Aisyah, Biarkan Kami Bersaudara",2016,Herwin Novianto,True,sutradara,1,Film One Production
 "Aisyah, Biarkan Kami Bersaudara",2016,Laudya Cynthia Bella,True,pemeran,1,Film One Production
 "Aisyah, Biarkan Kami Bersaudara",2016,Agung Isya Almasie Benu,False,pemeran,2,Film One Production
 "Aisyah, Biarkan Kami Bersaudara",2016,Dionisius Rivaldo Moruk,False,pemeran,3,Film One Production
 "Aisyah, Biarkan Kami Bersaudara",2016,Wilhelmina Seo Enok,False,pemeran,4,Film One Production
 "Aisyah, Biarkan Kami Bersaudara",2016,Lydia Kandou,True,pemeran,5,Film One Production
+"Aisyah, Biarkan Kami Bersaudara",2016,Arie Kriting,True,pemeran,6,Film One Production
+"Aisyah, Biarkan Kami Bersaudara",2016,Ge Pamungkas,True,pemeran,7,Film One Production
+"Aisyah, Biarkan Kami Bersaudara",2016,Surya Sahetapy,True,pemeran,8,Film One Production
 Aku Ingin Ibu Pulang,2016,Monty Tiwa,True,sutradara,1,Maxima Pictures
 Aku Ingin Ibu Pulang,2016,Nirina Zubir,True,pemeran,1,Maxima Pictures
 Aku Ingin Ibu Pulang,2016,Teuku Rifnu Wikana,True,pemeran,2,Maxima Pictures
@@ -91,48 +118,76 @@ Bombe' Dua : Dumba'-Dumba',2016,Alya Nurazizah Hendra,False,pemeran,2,
 Bombe' Dua : Dumba'-Dumba',2016,Muh. Dzaki Nurirfansyah,False,pemeran,3,
 Bombe' Dua : Dumba'-Dumba',2016,Andi Emir Wahyudi,False,pemeran,4,
 Bombe' Dua : Dumba'-Dumba',2016,Safanah Kayla Putri,False,pemeran,5,
+Bombe' Dua : Dumba'-Dumba',2016,Mahadewi Arsy Azzahra Putrizal,False,pemeran,6,
+Bombe' Dua : Dumba'-Dumba',2016,Ilham Arief Sirajuddin,True,pemeran,7,
 Cahaya Cinta Pesantren,2016,Raymond Handaya,False,sutradara,1,Fullframe Pictures
 Cahaya Cinta Pesantren,2016,Yuki Kato,True,pemeran,1,Fullframe Pictures
 Cahaya Cinta Pesantren,2016,Febby Rastanty,True,pemeran,2,Fullframe Pictures
 Cahaya Cinta Pesantren,2016,Sivia Azizah,True,pemeran,3,Fullframe Pictures
 Cahaya Cinta Pesantren,2016,Vebby Palwinta,True,pemeran,4,Fullframe Pictures
 Cahaya Cinta Pesantren,2016,Rizky Febian,True,pemeran,5,Fullframe Pictures
+Cahaya Cinta Pesantren,2016,Fachri Muhammad,True,pemeran,6,Fullframe Pictures
 Catatan Dodol Calon Dokter,2016,Ifa Isfansyah,True,sutradara,1,Radikal Films
 Catatan Dodol Calon Dokter,2016,Adipati Dolken,True,pemeran,1,Radikal Films
 Catatan Dodol Calon Dokter,2016,Tika Bravani,True,pemeran,2,Radikal Films
 Catatan Dodol Calon Dokter,2016,Aurélie Moeremans,True,pemeran,3,Radikal Films
 Catatan Dodol Calon Dokter,2016,Gito Gilas,True,pemeran,4,Radikal Films
 Catatan Dodol Calon Dokter,2016,Inggrid Widjanarko,True,pemeran,5,Radikal Films
+Catatan Dodol Calon Dokter,2016,Donna Harun,True,pemeran,6,Radikal Films
+Catatan Dodol Calon Dokter,2016,Cindy Valery,True,pemeran,7,Radikal Films
 Cek Toko Sebelah,2016,Ernest Prakasa,True,sutradara,1,Starvision Plus
 Cek Toko Sebelah,2016,Ernest Prakasa,True,pemeran,1,Starvision Plus
 Cek Toko Sebelah,2016,Dion Wiyoko,True,pemeran,2,Starvision Plus
 Cek Toko Sebelah,2016,Chew Kinwah,True,pemeran,3,Starvision Plus
 Cek Toko Sebelah,2016,Adinia Wirasti,True,pemeran,4,Starvision Plus
 Cek Toko Sebelah,2016,Gisella Anastasia,True,pemeran,5,Starvision Plus
+Cek Toko Sebelah,2016,Tora Sudiro,True,pemeran,6,Starvision Plus
+Cek Toko Sebelah,2016,Asri Welas,True,pemeran,7,Starvision Plus
+Cek Toko Sebelah,2016,Awwe,True,pemeran,8,Starvision Plus
+Cek Toko Sebelah,2016,Adjis Doa Ibu,True,pemeran,9,Starvision Plus
+Cek Toko Sebelah,2016,Arafah Rianti,True,pemeran,10,Starvision Plus
+Cek Toko Sebelah,2016,Kaesang Pangarep,True,pemeran,11,Starvision Plus
 Cinta Laki-Laki Biasa,2016,Guntur Soeharjanto,True,sutradara,1,Starvision Plus
 Cinta Laki-Laki Biasa,2016,Velove Vexia,True,pemeran,1,Starvision Plus
 Cinta Laki-Laki Biasa,2016,Deva Mahenra,True,pemeran,2,Starvision Plus
 Cinta Laki-Laki Biasa,2016,Nino Fernandez,True,pemeran,3,Starvision Plus
 Cinta Laki-Laki Biasa,2016,Ira Wibowo,True,pemeran,4,Starvision Plus
 Cinta Laki-Laki Biasa,2016,Cok Simbara,True,pemeran,5,Starvision Plus
+Cinta Laki-Laki Biasa,2016,Dhini Aminarti,True,pemeran,6,Starvision Plus
+Cinta Laki-Laki Biasa,2016,Dewi Yull,True,pemeran,7,Starvision Plus
+Cinta Laki-Laki Biasa,2016,Agus Kuncoro,True,pemeran,8,Starvision Plus
+Cinta Laki-Laki Biasa,2016,Dewi Rezer,True,pemeran,9,Starvision Plus
+Cinta Laki-Laki Biasa,2016,Donita,True,pemeran,10,Starvision Plus
+Cinta Laki-Laki Biasa,2016,Fanny Fabriana,True,pemeran,11,Starvision Plus
+Cinta Laki-Laki Biasa,2016,Adi Nugroho,True,pemeran,12,Starvision Plus
+Cinta Laki-Laki Biasa,2016,Uli Herdinansyah,True,pemeran,13,Starvision Plus
+Cinta Laki-Laki Biasa,2016,Yati Surachman,True,pemeran,14,Starvision Plus
+Cinta Laki-Laki Biasa,2016,Muhadkly Acho,True,pemeran,15,Starvision Plus
+Cinta Laki-Laki Biasa,2016,Messi Gusti,True,pemeran,16,Starvision Plus
 Cipali KM 182,2016,Eka Katili,True,sutradara,1,K2K Production
 Cipali KM 182,2016,Dodit Mulyanto,True,pemeran,1,K2K Production
 Cipali KM 182,2016,Anisa Rahma,True,pemeran,2,K2K Production
 Cipali KM 182,2016,Iqbal Perdana,True,pemeran,3,K2K Production
 Cipali KM 182,2016,Ricky Cuaca,True,pemeran,4,K2K Production
 Cipali KM 182,2016,Mbah Mijan,True,pemeran,5,K2K Production
+Cipali KM 182,2016,Tasya Carlla,True,pemeran,6,K2K Production
+Cipali KM 182,2016,Dudung Hayo,True,pemeran,7,K2K Production
 Comic 8: Casino Kings Part 2,2016,Anggy Umbara,True,sutradara,1,Falcon Pictures
 Comic 8: Casino Kings Part 2,2016,Arie Kriting,True,pemeran,1,Falcon Pictures
 Comic 8: Casino Kings Part 2,2016,Babe Cabita,True,pemeran,2,Falcon Pictures
 Comic 8: Casino Kings Part 2,2016,Bintang Bete,True,pemeran,3,Falcon Pictures
 Comic 8: Casino Kings Part 2,2016,Ernest Prakasa,True,pemeran,4,Falcon Pictures
 Comic 8: Casino Kings Part 2,2016,Fico Fachriza,True,pemeran,5,Falcon Pictures
+Comic 8: Casino Kings Part 2,2016,Ge Pamungkas,True,pemeran,6,Falcon Pictures
 Daerah Terlarang,2016,George Hutabarat,True,sutradara,1,Sentra Films
 Daerah Terlarang,2016,Reza Aditya,True,pemeran,1,Sentra Films
 Daerah Terlarang,2016,Fico Fachriza,True,pemeran,2,Sentra Films
 Daerah Terlarang,2016,Bedu,True,pemeran,3,Sentra Films
 Daerah Terlarang,2016,Natalie Sarah,True,pemeran,4,Sentra Films
 Daerah Terlarang,2016,Rendy Septino,True,pemeran,5,Sentra Films
+Daerah Terlarang,2016,Dara Gloria,False,pemeran,6,Sentra Films
+Daerah Terlarang,2016,Ryan Febrian,False,pemeran,7,Sentra Films
+Daerah Terlarang,2016,Rosnita Putri,True,pemeran,8,Sentra Films
 Dear Love,2016,Dedy Syah,False,sutradara,1,Himalaya Pictures
 Dear Love,2016,Mentari De Marelle,True,pemeran,1,Himalaya Pictures
 Dear Love,2016,Dimas Aditya,True,pemeran,2,Himalaya Pictures
@@ -153,12 +208,18 @@ Dubsmash (film),2016,Jessica Mila,True,pemeran,2,MD Entertainment
 Dubsmash (film),2016,Verrell Bramasta,True,pemeran,3,MD Entertainment
 Dubsmash (film),2016,Amanda Rawles,True,pemeran,4,MD Entertainment
 Dubsmash (film),2016,Denira Wiraguna,True,pemeran,5,MD Entertainment
+Dubsmash (film),2016,Rina Hasyim,True,pemeran,6,MD Entertainment
+Dubsmash (film),2016,Natasha Manapa,True,pemeran,7,MD Entertainment
+Dubsmash (film),2016,Kenny Austin,True,pemeran,8,MD Entertainment
 Gelas Gelas Kaca the Movie,2016,Ben Nugraha,True,sutradara,1,Bintang Sinema Pictures
 Gelas Gelas Kaca the Movie,2016,Aurelie Moeremans,True,pemeran,1,Bintang Sinema Pictures
 Gelas Gelas Kaca the Movie,2016,Fendy Chow,True,pemeran,2,Bintang Sinema Pictures
 Gelas Gelas Kaca the Movie,2016,Nia Daniaty,True,pemeran,3,Bintang Sinema Pictures
 Gelas Gelas Kaca the Movie,2016,Cok Simbara,True,pemeran,4,Bintang Sinema Pictures
 Gelas Gelas Kaca the Movie,2016,Dera Siagian,True,pemeran,5,Bintang Sinema Pictures
+Gelas Gelas Kaca the Movie,2016,Cindy Claudia Harahap,True,pemeran,6,Bintang Sinema Pictures
+Gelas Gelas Kaca the Movie,2016,Dr. Adi Hariyadi,False,pemeran,7,Bintang Sinema Pictures
+Gelas Gelas Kaca the Movie,2016,Endik Koeswoyo,True,pemeran,8,Bintang Sinema Pictures
 Get Up Stand Up,2016,Teezar Sjamsuddin,True,sutradara,1,KG Studio
 Get Up Stand Up,2016,Babe Cabiita,True,pemeran,1,KG Studio
 Get Up Stand Up,2016,Abdurrahim Arsyad,True,pemeran,2,KG Studio
@@ -178,25 +239,38 @@ Hangout,2016,Prilly Latuconsina,True,pemeran,2,Rapi Films
 Hangout,2016,Soleh Solihun,True,pemeran,3,Rapi Films
 Hangout,2016,Titi Kamal,True,pemeran,4,Rapi Films
 Hangout,2016,Mathias Muchus,True,pemeran,5,Rapi Films
+Hangout,2016,Surya Saputra,True,pemeran,6,Rapi Films
+Hangout,2016,Dinda Kanya Dewi,True,pemeran,7,Rapi Films
+Hangout,2016,Gading Marten,True,pemeran,8,Rapi Films
+Hangout,2016,Bayu Skak,True,pemeran,9,Rapi Films
 Headshot (film 2016),2016,Timo Tjahjanto,False,sutradara,1,Screenplay Infinite Films
 Headshot (film 2016),2016,Kimo Stamboel,False,sutradara,2,Screenplay Infinite Films
-Headshot (film 2016),2016,Plain list,False,pemeran,1,Screenplay Infinite Films
-Headshot (film 2016),2016,Iko Uwais,True,pemeran,2,Screenplay Infinite Films
-Headshot (film 2016),2016,Chelsea Islan,True,pemeran,3,Screenplay Infinite Films
-Headshot (film 2016),2016,Julie Estelle,True,pemeran,4,Screenplay Infinite Films
-Headshot (film 2016),2016,Zack Lee,True,pemeran,5,Screenplay Infinite Films
+Headshot (film 2016),2016,Iko Uwais,True,pemeran,1,Screenplay Infinite Films
+Headshot (film 2016),2016,Chelsea Islan,True,pemeran,2,Screenplay Infinite Films
+Headshot (film 2016),2016,Julie Estelle,True,pemeran,3,Screenplay Infinite Films
+Headshot (film 2016),2016,Zack Lee,True,pemeran,4,Screenplay Infinite Films
 I am Hope,2016,Adilla Dimitri,True,sutradara,1,Alkimia Production
 I am Hope,2016,Tatjana Saphira,True,pemeran,1,Alkimia Production
 I am Hope,2016,Fachri Albar,True,pemeran,2,Alkimia Production
 I am Hope,2016,Tio Pakusadewo,True,pemeran,3,Alkimia Production
 I am Hope,2016,Alessandra Khadijah Usman,True,pemeran,4,Alkimia Production
 I am Hope,2016,Ray Sahetapy,True,pemeran,5,Alkimia Production
+I am Hope,2016,Feby Febiola,True,pemeran,6,Alkimia Production
+I am Hope,2016,Ine Febriyanti,True,pemeran,7,Alkimia Production
+I am Hope,2016,Kenes Andari,True,pemeran,8,Alkimia Production
+I am Hope,2016,Ariyo Wahab,True,pemeran,9,Alkimia Production
+I am Hope,2016,Fauzi Baadilla,True,pemeran,10,Alkimia Production
 Ibu Maafkan Aku,2016,Amin Ishaq,False,sutradara,1,Onasis Media Intertaimen
 Ibu Maafkan Aku,2016,Christine Hakim,True,pemeran,1,Onasis Media Intertaimen
 Ibu Maafkan Aku,2016,Ade Firman Hakim,True,pemeran,2,Onasis Media Intertaimen
 Ibu Maafkan Aku,2016,Meriza Febriani,True,pemeran,3,Onasis Media Intertaimen
 Ibu Maafkan Aku,2016,Marcellino Wibowo,False,pemeran,4,Onasis Media Intertaimen
 Ibu Maafkan Aku,2016,Herdin Hidayat,True,pemeran,5,Onasis Media Intertaimen
+Ibu Maafkan Aku,2016,Marwoto,True,pemeran,6,Onasis Media Intertaimen
+Ibu Maafkan Aku,2016,Rezca Syam,True,pemeran,7,Onasis Media Intertaimen
+Ibu Maafkan Aku,2016,Neysa chandria,True,pemeran,8,Onasis Media Intertaimen
+Ibu Maafkan Aku,2016,Falah Rahman,False,pemeran,9,Onasis Media Intertaimen
+Ibu Maafkan Aku,2016,Bintang Timur Widodo,False,pemeran,10,Onasis Media Intertaimen
 ILY from 38.000 FT,2016,Asep Kusdinar,False,sutradara,1,Screenplay Films
 ILY from 38.000 FT,2016,Michelle Ziudith,True,pemeran,1,Screenplay Films
 ILY from 38.000 FT,2016,Rizky Nazar,True,pemeran,2,Screenplay Films
@@ -210,18 +284,40 @@ Ini Kisah Tiga Dara,2016,Shanty,True,pemeran,2,Kalyana Shira Films
 Ini Kisah Tiga Dara,2016,Tatyana Akman,True,pemeran,3,Kalyana Shira Films
 Ini Kisah Tiga Dara,2016,Titiek Puspa,True,pemeran,4,Kalyana Shira Films
 Ini Kisah Tiga Dara,2016,Rio Dewanto,True,pemeran,5,Kalyana Shira Films
+Ini Kisah Tiga Dara,2016,Richard Kyle,False,pemeran,6,Kalyana Shira Films
+Ini Kisah Tiga Dara,2016,Reuben Elishama,True,pemeran,7,Kalyana Shira Films
+Ini Kisah Tiga Dara,2016,Ray Sahetapy,True,pemeran,8,Kalyana Shira Films
+Ini Kisah Tiga Dara,2016,Joko Anwar,True,pemeran,9,Kalyana Shira Films
+Ini Kisah Tiga Dara,2016,Cut Mini Theo,True,pemeran,10,Kalyana Shira Films
 Iseng (film 2016),2016,Adrian Tang,False,sutradara,1,Absolute Pictures
 Iseng (film 2016),2016,Donny Damara,True,pemeran,1,Absolute Pictures
 Iseng (film 2016),2016,Donny Alamsyah,True,pemeran,2,Absolute Pictures
 Iseng (film 2016),2016,Tio Pakusadewo,True,pemeran,3,Absolute Pictures
 Iseng (film 2016),2016,Dayu Wijanto,True,pemeran,4,Absolute Pictures
 Iseng (film 2016),2016,Viola Arsa,False,pemeran,5,Absolute Pictures
+Iseng (film 2016),2016,Yayan Ruhian,True,pemeran,6,Absolute Pictures
+Iseng (film 2016),2016,Khiva Iskak,True,pemeran,7,Absolute Pictures
+Iseng (film 2016),2016,Zuli Silawanto,False,pemeran,8,Absolute Pictures
+Iseng (film 2016),2016,Melinda (penyanyi),True,pemeran,9,Absolute Pictures
+Iseng (film 2016),2016,Siti Badriah,True,pemeran,10,Absolute Pictures
+Iseng (film 2016),2016,Frida Tumakaka,False,pemeran,11,Absolute Pictures
+Iseng (film 2016),2016,Ayushita,True,pemeran,12,Absolute Pictures
+Iseng (film 2016),2016,Evelinn Kurniadi,False,pemeran,13,Absolute Pictures
+Iseng (film 2016),2016,Wulan Guritno,True,pemeran,14,Absolute Pictures
+Iseng (film 2016),2016,Michael Kho,True,pemeran,15,Absolute Pictures
+Iseng (film 2016),2016,Fany Vanya,False,pemeran,16,Absolute Pictures
+Iseng (film 2016),2016,Manda Cello,True,pemeran,17,Absolute Pictures
+Iseng (film 2016),2016,Cecep Arif Rahman,True,pemeran,18,Absolute Pictures
+Iseng (film 2016),2016,Fauzi Baadilla,True,pemeran,19,Absolute Pictures
 Jagoan Instan,2016,Fajar Bustomi,True,sutradara,1,Starvision Plus
 Jagoan Instan,2016,Kemal Palevi,True,pemeran,1,Starvision Plus
 Jagoan Instan,2016,Kevin Julio,True,pemeran,2,Starvision Plus
 Jagoan Instan,2016,Anisa Rahma,True,pemeran,3,Starvision Plus
 Jagoan Instan,2016,Dede Yusuf,True,pemeran,4,Starvision Plus
 Jagoan Instan,2016,Meriam Bellina,True,pemeran,5,Starvision Plus
+Jagoan Instan,2016,Alexa Key,True,pemeran,6,Starvision Plus
+Jagoan Instan,2016,Jovial da Lopez,True,pemeran,7,Starvision Plus
+Jagoan Instan,2016,Andovi da Lopez,True,pemeran,8,Starvision Plus
 Jilbab Traveler: Love Sparks in Korea,2016,Guntur Soeharjanto,True,sutradara,1,Rapi Films
 Jilbab Traveler: Love Sparks in Korea,2016,Bunga Citra Lestari,True,pemeran,1,Rapi Films
 Jilbab Traveler: Love Sparks in Korea,2016,Morgan Oey,True,pemeran,2,Rapi Films
@@ -234,36 +330,54 @@ Jingga (film),2016,Sri Nurhandayani,True,pemeran,2,Lola Amaria Production
 Jingga (film),2016,Ray Sahetapy,True,pemeran,3,Lola Amaria Production
 Jingga (film),2016,Qausar Harta Yudana,True,pemeran,4,Lola Amaria Production
 Jingga (film),2016,Hany Valery,True,pemeran,5,Lola Amaria Production
+Jingga (film),2016,Aufa Assagaf,True,pemeran,6,Lola Amaria Production
 Juara (film),2016,Charles Gozali,False,sutradara,1,MagMa Entertainment
 Juara (film),2016,Bisma Karisma,True,pemeran,1,MagMa Entertainment
 Juara (film),2016,Tora Sudiro,True,pemeran,2,MagMa Entertainment
 Juara (film),2016,Cut Mini Theo,True,pemeran,3,MagMa Entertainment
 Juara (film),2016,Cecep Arif Rahman,True,pemeran,4,MagMa Entertainment
 Juara (film),2016,Ciccio Manassero,True,pemeran,5,MagMa Entertainment
+Juara (film),2016,Anjani Dina,True,pemeran,6,MagMa Entertainment
+Juara (film),2016,Mohamad Ali Sidik,True,pemeran,7,MagMa Entertainment
 Kalam Kalam Langit,2016,Tarmizi Abka,True,sutradara,1,
 Kalam Kalam Langit,2016,Dimas Seto,True,pemeran,1,
 Kalam Kalam Langit,2016,Meriza Febriani,True,pemeran,2,
 Kalam Kalam Langit,2016,Elyzia Mulachela,True,pemeran,3,
 Kalam Kalam Langit,2016,Mathias Muchus,True,pemeran,4,
 Kalam Kalam Langit,2016,Ibnu Jamil,True,pemeran,5,
+Kalam Kalam Langit,2016,Henidar Amroe,True,pemeran,6,
+Kalam Kalam Langit,2016,Herichan,True,pemeran,7,
+Kalam Kalam Langit,2016,Fauzan Smith,True,pemeran,8,
 Ketika Mas Gagah Pergi,2016,Firman Syah,False,sutradara,1,Indobroadcast
 Ketika Mas Gagah Pergi,2016,Hamas Syahid,True,pemeran,1,Indobroadcast
 Ketika Mas Gagah Pergi,2016,Aquino Umar,False,pemeran,2,Indobroadcast
 Ketika Mas Gagah Pergi,2016,Masaji Wijayanto,True,pemeran,3,Indobroadcast
 Ketika Mas Gagah Pergi,2016,Arbani Yasiz,True,pemeran,4,Indobroadcast
 Ketika Mas Gagah Pergi,2016,Cemal Faruk,True,pemeran,5,Indobroadcast
+Ketika Mas Gagah Pergi,2016,Izzah Ajrina,False,pemeran,6,Indobroadcast
+Ketika Mas Gagah Pergi,2016,Wulan Guritno,True,pemeran,7,Indobroadcast
+Ketika Mas Gagah Pergi,2016,Dwiki Dharmawan,True,pemeran,8,Indobroadcast
+Ketika Mas Gagah Pergi,2016,Mathias Muchus,True,pemeran,9,Indobroadcast
+Ketika Mas Gagah Pergi,2016,Epy Kusnandar,True,pemeran,10,Indobroadcast
+Ketika Mas Gagah Pergi,2016,Ali Syakieb,True,pemeran,11,Indobroadcast
+Ketika Mas Gagah Pergi,2016,Shireen Sungkar,True,pemeran,12,Indobroadcast
 Koala Kumal,2016,Raditya Dika,True,sutradara,1,Starvision Plus
 Koala Kumal,2016,Raditya Dika,True,pemeran,1,Starvision Plus
 Koala Kumal,2016,Acha Septriasa,True,pemeran,2,Starvision Plus
 Koala Kumal,2016,Sheryl Sheinafia,True,pemeran,3,Starvision Plus
 Koala Kumal,2016,Nino Fernandez,True,pemeran,4,Starvision Plus
 Koala Kumal,2016,Cut Mini Theo,True,pemeran,5,Starvision Plus
+Koala Kumal,2016,Ernest Prakasa,True,pemeran,6,Starvision Plus
+Koala Kumal,2016,Dede Yusuf,True,pemeran,7,Starvision Plus
+Koala Kumal,2016,Anggika Bölsterli,True,pemeran,8,Starvision Plus
 Komedi Gokil 2,2016,Cuk FK,True,sutradara,1,MD Pictures
 Komedi Gokil 2,2016,Indro (pelawak),True,pemeran,1,MD Pictures
 Komedi Gokil 2,2016,Boris Thompson Manullang,True,pemeran,2,MD Pictures
 Komedi Gokil 2,2016,Muhadkly Acho,True,pemeran,3,MD Pictures
 Komedi Gokil 2,2016,Lolox,True,pemeran,4,MD Pictures
 Komedi Gokil 2,2016,Brianna Simorangkir,True,pemeran,5,MD Pictures
+Komedi Gokil 2,2016,Senk Lotta,True,pemeran,6,MD Pictures
+Komedi Gokil 2,2016,Maya Wulan,True,pemeran,7,MD Pictures
 London Love Story,2016,Asep Kusdinar,False,sutradara,1,Screenplay Films
 London Love Story,2016,Dimas Anggara,True,pemeran,1,Screenplay Films
 London Love Story,2016,Michelle Ziudith,True,pemeran,2,Screenplay Films
@@ -310,11 +424,16 @@ My Stupid Boss,2016,Reza Rahadian,True,pemeran,2,Falcon Pictures
 My Stupid Boss,2016,Alex Abbad,True,pemeran,3,Falcon Pictures
 My Stupid Boss,2016,Chew Kin Wah,True,pemeran,4,Falcon Pictures
 My Stupid Boss,2016,Bront Palarae,False,pemeran,5,Falcon Pictures
+My Stupid Boss,2016,Atikah Suhaime,False,pemeran,6,Falcon Pictures
+My Stupid Boss,2016,Iskandar Zulkarnain,False,pemeran,7,Falcon Pictures
+My Stupid Boss,2016,Melissa Karim,True,pemeran,8,Falcon Pictures
 My Trip My Adventure: The Lost Paradise,2016,Nadine Chandrawinata,True,pemeran,1,Transinema Pictures
 My Trip My Adventure: The Lost Paradise,2016,Denny Sumargo,True,pemeran,2,Transinema Pictures
 My Trip My Adventure: The Lost Paradise,2016,Rizky Hanggono,True,pemeran,3,Transinema Pictures
 My Trip My Adventure: The Lost Paradise,2016,Marshall Sastra,False,pemeran,4,Transinema Pictures
 My Trip My Adventure: The Lost Paradise,2016,David John Schaap,True,pemeran,5,Transinema Pictures
+My Trip My Adventure: The Lost Paradise,2016,Rikas Harsa,True,pemeran,6,Transinema Pictures
+My Trip My Adventure: The Lost Paradise,2016,Alya Putri,False,pemeran,7,Transinema Pictures
 Nyai (film),2016,Garin Nugroho,True,sutradara,1,
 Nyai (film),2016,Annisa Hertami,True,pemeran,1,
 Nyai (film),2016,Rudi Corens,False,pemeran,2,
@@ -338,6 +457,10 @@ Pasukan Garuda: I Leave My Heart in Lebanon,2016,Jowy Khoury,True,pemeran,2,
 Pasukan Garuda: I Leave My Heart in Lebanon,2016,Revalina S. Temat,True,pemeran,3,
 Pasukan Garuda: I Leave My Heart in Lebanon,2016,Deddy Mizwar,True,pemeran,4,
 Pasukan Garuda: I Leave My Heart in Lebanon,2016,Yama Carlos,True,pemeran,5,
+Pasukan Garuda: I Leave My Heart in Lebanon,2016,Boris Bokir,True,pemeran,6,
+Pasukan Garuda: I Leave My Heart in Lebanon,2016,Baim Wong,True,pemeran,7,
+Pasukan Garuda: I Leave My Heart in Lebanon,2016,Tri Yudiman,True,pemeran,8,
+Pasukan Garuda: I Leave My Heart in Lebanon,2016,Hadijah Shahab,True,pemeran,9,
 Pesantren Impian,2016,Ifa Isfansyah,True,sutradara,1,MD Pictures
 Pesantren Impian,2016,Prisia Nasution,True,pemeran,1,MD Pictures
 Pesantren Impian,2016,Fachri Albar,True,pemeran,2,MD Pictures
@@ -360,6 +483,9 @@ Pontien: Pontianak Untold Story,2016,Teuku Rifnu Wikana,True,pemeran,2,Benua Buk
 Pontien: Pontianak Untold Story,2016,Jajang C. Noer,True,pemeran,3,Benua Bukit Nyangko Pictures
 Pontien: Pontianak Untold Story,2016,Jihan Almakhawi,False,pemeran,4,Benua Bukit Nyangko Pictures
 Pontien: Pontianak Untold Story,2016,Botenk Bakau,False,pemeran,5,Benua Bukit Nyangko Pictures
+Pontien: Pontianak Untold Story,2016,M Jimi,False,pemeran,6,Benua Bukit Nyangko Pictures
+Pontien: Pontianak Untold Story,2016,Arief Setiawan,False,pemeran,7,Benua Bukit Nyangko Pictures
+Pontien: Pontianak Untold Story,2016,Oim Ibrahim,False,pemeran,8,Benua Bukit Nyangko Pictures
 Pre Vis Action,2016,Gareth Evans,False,sutradara,1,
 Pre Vis Action,2016,Yayan Ruhian,False,pemeran,1,
 Pre Vis Action,2016,Cecep Arif Rahman,False,pemeran,2,
@@ -375,12 +501,27 @@ Promise (film 2017),2016,Amanda Rawles,True,pemeran,2,Screenplay Films
 Promise (film 2017),2016,Mikha Tambayong,True,pemeran,3,Screenplay Films
 Promise (film 2017),2016,Boy William,True,pemeran,4,Screenplay Films
 Promise (film 2017),2016,Mawar Eva de Jongh,True,pemeran,5,Screenplay Films
+Promise (film 2017),2016,Ricky Cuaca,True,pemeran,6,Screenplay Films
+Promise (film 2017),2016,Surya Saputra,True,pemeran,7,Screenplay Films
+Promise (film 2017),2016,Ira Wibowo,True,pemeran,8,Screenplay Films
+Promise (film 2017),2016,Asha Kenyeri Bermudez,True,pemeran,9,Screenplay Films
 Raksasa dari Jogja,2016,Monty Tiwa,True,sutradara,1,Starvision Plus
 Raksasa dari Jogja,2016,Karina Salim,True,pemeran,1,Starvision Plus
 Raksasa dari Jogja,2016,Abrar Adrian,True,pemeran,2,Starvision Plus
 Raksasa dari Jogja,2016,Ridwan Ghani,True,pemeran,3,Starvision Plus
 Raksasa dari Jogja,2016,Sahila Hisyam,True,pemeran,4,Starvision Plus
 Raksasa dari Jogja,2016,Stella Cornelia,True,pemeran,5,Starvision Plus
+Raksasa dari Jogja,2016,Ray Sahetapy,True,pemeran,6,Starvision Plus
+Raksasa dari Jogja,2016,Unique Priscilla,True,pemeran,7,Starvision Plus
+Raksasa dari Jogja,2016,Dewi Irawan,True,pemeran,8,Starvision Plus
+Raksasa dari Jogja,2016,Dwi Sasono,True,pemeran,9,Starvision Plus
+Raksasa dari Jogja,2016,Adinda Thomas,True,pemeran,10,Starvision Plus
+Raksasa dari Jogja,2016,Jennifer Arnelita,True,pemeran,11,Starvision Plus
+Raksasa dari Jogja,2016,Sacha Stevenson,True,pemeran,12,Starvision Plus
+Raksasa dari Jogja,2016,Marcell Darwin,True,pemeran,13,Starvision Plus
+Raksasa dari Jogja,2016,Kiki Farrel,True,pemeran,14,Starvision Plus
+Raksasa dari Jogja,2016,Magdalena,True,pemeran,15,Starvision Plus
+Raksasa dari Jogja,2016,Elkie Kwee,False,pemeran,16,Starvision Plus
 Romansa: Gending Cinta di Tanah Turki,2016,Bambang Drias,True,sutradara,1,Master Cinema
 Romansa: Gending Cinta di Tanah Turki,2016,Ramon Y. Tungka,True,pemeran,1,Master Cinema
 Romansa: Gending Cinta di Tanah Turki,2016,Vicky Shu,True,pemeran,2,Master Cinema
@@ -392,6 +533,16 @@ Rudy Habibie,2016,Chelsea Islan,True,pemeran,2,MD Pictures
 Rudy Habibie,2016,Dian Nitami,True,pemeran,3,MD Pictures
 Rudy Habibie,2016,Indah Permatasari,True,pemeran,4,MD Pictures
 Rudy Habibie,2016,Ernest Prakasa,True,pemeran,5,MD Pictures
+Rudy Habibie,2016,Boris Thompson Manullang,True,pemeran,6,MD Pictures
+Rudy Habibie,2016,Pandji Pragiwaksono,True,pemeran,7,MD Pictures
+Rudy Habibie,2016,Paundrakarna,True,pemeran,8,MD Pictures
+Rudy Habibie,2016,Cornelio Sunny,True,pemeran,9,MD Pictures
+Rudy Habibie,2016,Millane Fernandez,True,pemeran,10,MD Pictures
+Rudy Habibie,2016,Verdi Solaiman,True,pemeran,11,MD Pictures
+Rudy Habibie,2016,Bastian Bintang Simbolon,True,pemeran,12,MD Pictures
+Rudy Habibie,2016,Bima Azriel,True,pemeran,13,MD Pictures
+Rudy Habibie,2016,Rey Bong,True,pemeran,14,MD Pictures
+Rudy Habibie,2016,Timo Scheunemann,True,pemeran,15,MD Pictures
 Rumah Malaikat,2016,Billy Christian,True,sutradara,1,SAS Films
 Rumah Malaikat,2016,Mentari De Marelle,True,pemeran,1,SAS Films
 Rumah Malaikat,2016,Roweina Umboh,True,pemeran,2,SAS Films
@@ -409,6 +560,10 @@ Sabtu Bersama Bapak,2016,Ira Wibowo,True,pemeran,2,Falcon Pictures
 Sabtu Bersama Bapak,2016,Deva Mahenra,True,pemeran,3,Falcon Pictures
 Sabtu Bersama Bapak,2016,Arifin Putra,True,pemeran,4,Falcon Pictures
 Sabtu Bersama Bapak,2016,Acha Septriasa,True,pemeran,5,Falcon Pictures
+Sabtu Bersama Bapak,2016,Sheila Dara Aisha,True,pemeran,6,Falcon Pictures
+Sabtu Bersama Bapak,2016,Ernest Prakasa,True,pemeran,7,Falcon Pictures
+Sabtu Bersama Bapak,2016,Jennifer Arnelita,True,pemeran,8,Falcon Pictures
+Sabtu Bersama Bapak,2016,Rendy Kjaernett,True,pemeran,9,Falcon Pictures
 Salawaku (film),2016,Pritagita Arianegara,True,sutradara,1,Kamala Film Production
 Salawaku (film),2016,Elko Kastanya,True,pemeran,1,Kamala Film Production
 Salawaku (film),2016,Karina Salim,True,pemeran,2,Kamala Film Production
@@ -432,12 +587,27 @@ Shy Shy Cat,2016,Acha Septriasa,True,pemeran,2,Kharisma Starvision Plus
 Shy Shy Cat,2016,Nirina Zubir,True,pemeran,3,Kharisma Starvision Plus
 Shy Shy Cat,2016,Tika Bravani,True,pemeran,4,Kharisma Starvision Plus
 Shy Shy Cat,2016,Titi Kamal,True,pemeran,5,Kharisma Starvision Plus
+Shy Shy Cat,2016,Izhur Muchtar,True,pemeran,6,Kharisma Starvision Plus
+Shy Shy Cat,2016,Soleh Solihun,True,pemeran,7,Kharisma Starvision Plus
+Shy Shy Cat,2016,Juwita Bahar,True,pemeran,8,Kharisma Starvision Plus
+Shy Shy Cat,2016,Adelia Rasya,True,pemeran,9,Kharisma Starvision Plus
+Shy Shy Cat,2016,Fitria Sechan,True,pemeran,10,Kharisma Starvision Plus
+Shy Shy Cat,2016,Budi Dalton,True,pemeran,11,Kharisma Starvision Plus
+Shy Shy Cat,2016,Bella Graceva,True,pemeran,12,Kharisma Starvision Plus
 Simfoni Satu Tanda,2016,Alex Latief,False,sutradara,1,Alamanda Production
 Simfoni Satu Tanda,2016,Baim Wong,True,pemeran,1,Alamanda Production
 Simfoni Satu Tanda,2016,Amanda Latief,False,pemeran,2,Alamanda Production
 Simfoni Satu Tanda,2016,Agus Kuncoro,True,pemeran,3,Alamanda Production
 Simfoni Satu Tanda,2016,Vicky Nitinegoro,True,pemeran,4,Alamanda Production
 Simfoni Satu Tanda,2016,Torro Margens,True,pemeran,5,Alamanda Production
+Simfoni Satu Tanda,2016,Yati Surachman,True,pemeran,6,Alamanda Production
+Simfoni Satu Tanda,2016,Dolly Martin,True,pemeran,7,Alamanda Production
+Simfoni Satu Tanda,2016,Ayu Dyah Pasha,True,pemeran,8,Alamanda Production
+Simfoni Satu Tanda,2016,Rama Michael,True,pemeran,9,Alamanda Production
+Simfoni Satu Tanda,2016,Verlita Evelyn,True,pemeran,10,Alamanda Production
+Simfoni Satu Tanda,2016,Semmy Pati,False,pemeran,11,Alamanda Production
+Simfoni Satu Tanda,2016,Bowie Putra Bayu,False,pemeran,12,Alamanda Production
+Simfoni Satu Tanda,2016,Richo Nouval Danuwidagdo,False,pemeran,13,Alamanda Production
 Istirahatlah Kata-Kata,2016,Yosep Anggi Noen,True,sutradara,1,Limaenam Films
 Istirahatlah Kata-Kata,2016,Gunawan Maryanto,True,pemeran,1,Limaenam Films
 Istirahatlah Kata-Kata,2016,Marissa Anita,True,pemeran,2,Limaenam Films
@@ -450,6 +620,8 @@ Spy in Love,2016,Siti Saleha,False,pemeran,2,
 Spy in Love,2016,Shafira Umm,True,pemeran,3,
 Spy in Love,2016,Ray Sahetapy,True,pemeran,4,
 Spy in Love,2016,Nasha Aziz,False,pemeran,5,
+Spy in Love,2016,Keith Foo,True,pemeran,6,
+Spy in Love,2016,Pong Hardjatmo,True,pemeran,7,
 Stay with Me (film 2016),2016,Rudi Soedjarwo,True,sutradara,1,Integrated Film Solution
 Stay with Me (film 2016),2016,Boy William,True,pemeran,1,Integrated Film Solution
 Stay with Me (film 2016),2016,Ully Triani,True,pemeran,2,Integrated Film Solution
@@ -467,6 +639,14 @@ Super Didi,2016,Karina Nadila,True,pemeran,2,
 Super Didi,2016,Mathias Muchus,True,pemeran,3,
 Super Didi,2016,Ira Maya Sopha,True,pemeran,4,
 Super Didi,2016,Mike Lucock,True,pemeran,5,
+Super Didi,2016,Verdi Solaiman,True,pemeran,6,
+Super Didi,2016,Bayu Oktara,True,pemeran,7,
+Super Didi,2016,Ivy Batuta,True,pemeran,8,
+Super Didi,2016,Marcella Lumowa,True,pemeran,9,
+Super Didi,2016,Irwan Ardian,True,pemeran,10,
+Super Didi,2016,Anjanique Reney,True,pemeran,11,
+Super Didi,2016,Aviela Reyna,True,pemeran,12,
+Super Didi,2016,Joe P. Project,True,pemeran,13,
 Surat Cinta untuk Kartini,2016,Azhar Kinoi Lubis,True,sutradara,1,MNC Pictures
 Surat dari Praha,2016,Angga Dwimas Sasongko,True,sutradara,1,Visinema Pictures
 Surat dari Praha,2016,Julie Estelle,True,pemeran,1,Visinema Pictures
@@ -479,6 +659,11 @@ Surat Untukmu,2016,Arbani Yasiz,True,pemeran,2,
 Surat Untukmu,2016,Gritte Agatha,True,pemeran,3,
 Surat Untukmu,2016,Sheila Dara Aisha,True,pemeran,4,
 Surat Untukmu,2016,Fandy Christian,True,pemeran,5,
+Surat Untukmu,2016,Anrez Putra Adelio,True,pemeran,6,
+Surat Untukmu,2016,Tio Pakusadewo,True,pemeran,7,
+Surat Untukmu,2016,Ike Muti,True,pemeran,8,
+Surat Untukmu,2016,Muhammad Ilham Fauzi,True,pemeran,9,
+Surat Untukmu,2016,Cindy Nirmala,True,pemeran,10,
 Surga di Telapak Kaki Ibu,2016,Sony Gaokasak,True,sutradara,1,
 Surga di Telapak Kaki Ibu,2016,Jessica Mila,True,pemeran,1,
 Surga di Telapak Kaki Ibu,2016,Kevin Julio,True,pemeran,2,
@@ -507,12 +692,20 @@ Tausiyah Cinta,2016,Ressa Rere,True,pemeran,2,Bedasinema
 Tausiyah Cinta,2016,Rendy Herpy,True,pemeran,3,Bedasinema
 Tausiyah Cinta,2016,Rafi Cinoun,True,pemeran,4,Bedasinema
 Tausiyah Cinta,2016,Zaky Ahmad Rivai,True,pemeran,5,Bedasinema
+Tausiyah Cinta,2016,Peggy Melati Sukma,True,pemeran,6,Bedasinema
+Tausiyah Cinta,2016,Hilman Rosyad,True,pemeran,7,Bedasinema
+Tausiyah Cinta,2016,Irwansyah,True,pemeran,8,Bedasinema
+Tausiyah Cinta,2016,Meyda Sefira,True,pemeran,9,Bedasinema
+Tausiyah Cinta,2016,Afwan Riyadi,True,pemeran,10,Bedasinema
+Tausiyah Cinta,2016,Neno Warisman,True,pemeran,11,Bedasinema
+Tausiyah Cinta,2016,Igo Ilham,True,pemeran,12,Bedasinema
 Terjebak Nostalgia,2016,Rako Prijanto,True,sutradara,1,Oreima Films
 Terjebak Nostalgia,2016,Raisa,True,pemeran,1,Oreima Films
 Terjebak Nostalgia,2016,Chicco Jerikho,True,pemeran,2,Oreima Films
 Terjebak Nostalgia,2016,Maruli Tampubolon,True,pemeran,3,Oreima Films
 Terjebak Nostalgia,2016,Khiva Iskak,True,pemeran,4,Oreima Films
 Terjebak Nostalgia,2016,Dewi Irawan,True,pemeran,5,Oreima Films
+Terjebak Nostalgia,2016,Robby Sugara,True,pemeran,6,Oreima Films
 Terpana,2016,Richard Oh,False,sutradara,1,Falcon Pictures
 Terpana,2016,Raline Shah,True,pemeran,1,Falcon Pictures
 Terpana,2016,Fachri Albar,True,pemeran,2,Falcon Pictures
@@ -529,12 +722,29 @@ The Fabulous Udin,2016,Bella Graceva,True,pemeran,2,Starvision
 The Fabulous Udin,2016,Aldy Rialdy,True,pemeran,3,Starvision
 The Fabulous Udin,2016,Difa Ryansyah,True,pemeran,4,Starvision
 The Fabulous Udin,2016,Zulfa Maharani Putri,True,pemeran,5,Starvision
+The Fabulous Udin,2016,Raza Adhanzio,True,pemeran,6,Starvision
+The Fabulous Udin,2016,Musdalifah Basri,True,pemeran,7,Starvision
+The Fabulous Udin,2016,Lidya Kandou,True,pemeran,8,Starvision
+The Fabulous Udin,2016,Fandy Christian,True,pemeran,9,Starvision
+The Fabulous Udin,2016,Fendy Chow,True,pemeran,10,Starvision
+The Fabulous Udin,2016,Stella Cornelia,True,pemeran,11,Starvision
+The Fabulous Udin,2016,Ussy Sulistiawaty,True,pemeran,12,Starvision
+The Fabulous Udin,2016,Iqbal Pakula,True,pemeran,13,Starvision
+The Fabulous Udin,2016,Masayu Anastasia,True,pemeran,14,Starvision
+The Fabulous Udin,2016,Yama Carlos,True,pemeran,15,Starvision
+The Fabulous Udin,2016,Budi Dalton,True,pemeran,16,Starvision
+The Fabulous Udin,2016,Robby Sugara,True,pemeran,17,Starvision
+The Fabulous Udin,2016,Bene Dion,True,pemeran,18,Starvision
+The Fabulous Udin,2016,Joshua Pandelaki,True,pemeran,19,Starvision
 The Professionals,2016,Affandi Abdul Rachman,True,sutradara,1,MNC Pictures
 The Professionals,2016,Fachri Albar,True,pemeran,1,MNC Pictures
 The Professionals,2016,Arifin Putra,True,pemeran,2,MNC Pictures
 The Professionals,2016,Lukman Sardi,True,pemeran,3,MNC Pictures
 The Professionals,2016,Cornelio Sunny,True,pemeran,4,MNC Pictures
 The Professionals,2016,Richard Kyle,True,pemeran,5,MNC Pictures
+The Professionals,2016,Melayu Nicole Hall,True,pemeran,6,MNC Pictures
+The Professionals,2016,Imelda Therinne,True,pemeran,7,MNC Pictures
+The Professionals,2016,Emil Kusumo,True,pemeran,8,MNC Pictures
 The Window,2016,Nurman Hakim,True,sutradara,1,Triximages
 The Window,2016,Titi Rajo Bintang,True,pemeran,1,Triximages
 The Window,2016,Yoga Pratama,True,pemeran,2,Triximages
@@ -551,6 +761,8 @@ Turah,2016,Slamet Ambari,True,pemeran,2,
 Turah,2016,Yono Daryono,True,pemeran,3,
 Turah,2016,Rudi Iteng,True,pemeran,4,
 Turah,2016,Firman Hadi,True,pemeran,5,
+Turah,2016,Narti Diono,True,pemeran,6,
+Turah,2016,Bontot Sukandar,True,pemeran,7,
 Uang Panai',2016,Asril Sani,False,sutradara,1,Finisia Production (nama sebelumnya Makkita Cinema Production)
 Uang Panai',2016,Halim Gani Safia,False,sutradara,2,Finisia Production (nama sebelumnya Makkita Cinema Production)
 Uang Panai',2016,Ikram Noer,False,pemeran,1,Finisia Production (nama sebelumnya Makkita Cinema Production)
@@ -558,6 +770,11 @@ Uang Panai',2016,Nur Fadillah,False,pemeran,2,Finisia Production (nama sebelumny
 Uang Panai',2016,Aulia Qalbi,False,pemeran,3,Finisia Production (nama sebelumnya Makkita Cinema Production)
 Uang Panai',2016,Tumming (Artis Makassar),True,pemeran,4,Finisia Production (nama sebelumnya Makkita Cinema Production)
 Uang Panai',2016,Abu (Artis Makassar),True,pemeran,5,Finisia Production (nama sebelumnya Makkita Cinema Production)
+Uang Panai',2016,Cahya Ary Nagara,False,pemeran,6,Finisia Production (nama sebelumnya Makkita Cinema Production)
+Uang Panai',2016,Jane Shalimar,True,pemeran,7,Finisia Production (nama sebelumnya Makkita Cinema Production)
+Uang Panai',2016,Katon Bagaskara,True,pemeran,8,Finisia Production (nama sebelumnya Makkita Cinema Production)
+Uang Panai',2016,Jason Kirana,True,pemeran,9,Finisia Production (nama sebelumnya Makkita Cinema Production)
+Uang Panai',2016,Justice League: Sunset of the Gods,True,pemeran,10,Finisia Production (nama sebelumnya Makkita Cinema Production)
 Untuk Angeline,2016,Jito Banyu,True,sutradara,1,Citra Visual Sinema
 Untuk Angeline,2016,Kinaryosih,True,pemeran,1,Citra Visual Sinema
 Untuk Angeline,2016,Naomi Ivo,True,pemeran,2,Citra Visual Sinema
@@ -587,6 +804,8 @@ Winter in Tokyo,2016,Dion Wiyoko,True,pemeran,2,
 Winter in Tokyo,2016,Kimberly Ryder,True,pemeran,3,
 Winter in Tokyo,2016,Morgan Oey,True,pemeran,4,
 Winter in Tokyo,2016,Brandon Nicholas Salim,True,pemeran,5,
+Winter in Tokyo,2016,Ferry Salim,True,pemeran,6,
+Winter in Tokyo,2016,Brigitta Cynthia,True,pemeran,7,
 Winter in Tokyo (film),2016,Fajar Bustomi,True,sutradara,1,
 Winter in Tokyo (film),2016,producer=Oswin Bonifanz,False,sutradara,2,
 Wonderful Life (film 2016),2016,Agus Makkie,True,sutradara,1,Creative & Co

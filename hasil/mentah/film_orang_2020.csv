@@ -5,18 +5,40 @@ film,tahun,nama,ada_link,peran,urutan,studio
 100% Halal,2020,Kinaryosih,True,pemeran,3,MVP Pictures
 100% Halal,2020,Arafah Rianti,True,pemeran,4,MVP Pictures
 100% Halal,2020,Ariyo Wahab,True,pemeran,5,MVP Pictures
+100% Halal,2020,Fitria Rasyidi,False,pemeran,6,MVP Pictures
+100% Halal,2020,Niniek L. Karim,True,pemeran,7,MVP Pictures
+100% Halal,2020,Iang Darmawan,True,pemeran,8,MVP Pictures
+100% Halal,2020,Ray Sahetapy,True,pemeran,9,MVP Pictures
+100% Halal,2020,Adhin Abdul Hakim,False,pemeran,10,MVP Pictures
+100% Halal,2020,Oline Mendeng,True,pemeran,11,MVP Pictures
+100% Halal,2020,Mawang,True,pemeran,12,MVP Pictures
+100% Halal,2020,Ebel Cobra,True,pemeran,13,MVP Pictures
+100% Halal,2020,Humaidi Abas,False,pemeran,14,MVP Pictures
+100% Halal,2020,Rizky Tama,False,pemeran,15,MVP Pictures
+100% Halal,2020,Dayu Wijanto,True,pemeran,16,MVP Pictures
 4 Mantan,2020,Hanny R. Saputra,True,sutradara,1,RA Pictures
 4 Mantan,2020,Ranty Maria,True,pemeran,1,RA Pictures
 4 Mantan,2020,Jeff Smith,True,pemeran,2,RA Pictures
 4 Mantan,2020,Melanie Berentz,True,pemeran,3,RA Pictures
 4 Mantan,2020,Denira Wiraguna,True,pemeran,4,RA Pictures
 4 Mantan,2020,Melayu Nicole,True,pemeran,5,RA Pictures
+4 Mantan,2020,Cinta Brian,True,pemeran,6,RA Pictures
+4 Mantan,2020,Delano Daniel,True,pemeran,7,RA Pictures
+4 Mantan,2020,Denny Weller,True,pemeran,8,RA Pictures
+4 Mantan,2020,Mario Wiericx,False,pemeran,9,RA Pictures
+4 Mantan,2020,Wani Siregar,True,pemeran,10,RA Pictures
+4 Mantan,2020,Gary Iskak,True,pemeran,11,RA Pictures
+4 Mantan,2020,Akja Damara,True,pemeran,12,RA Pictures
+4 Mantan,2020,Ayu Dyah Pasha,True,pemeran,13,RA Pictures
+4 Mantan,2020,Jean-Marc Moeremans,False,pemeran,14,RA Pictures
 Abracadabra (film),2020,Faozan Rizal,True,sutradara,1,Fourcolours Films
 Abracadabra (film),2020,Reza Rahadian,True,pemeran,1,Fourcolours Films
 Abracadabra (film),2020,Butet Kertaradjasa,True,pemeran,2,Fourcolours Films
 Abracadabra (film),2020,Salvita Decorte,True,pemeran,3,Fourcolours Films
 Abracadabra (film),2020,Ence Bagus,True,pemeran,4,Fourcolours Films
 Abracadabra (film),2020,Imam Darto,True,pemeran,5,Fourcolours Films
+Abracadabra (film),2020,Dewi Irawan,True,pemeran,6,Fourcolours Films
+Abracadabra (film),2020,Jajang C. Noer,True,pemeran,7,Fourcolours Films
 Ada Dewa di Sisiku the Movie,2020,Amin Ishaq,False,sutradara,1,MNC Pictures
 Ada Dewa di Sisiku the Movie,2020,Arbani Yasiz,True,pemeran,1,MNC Pictures
 Ada Dewa di Sisiku the Movie,2020,Maizura,True,pemeran,2,MNC Pictures
@@ -29,12 +51,17 @@ Aku Tahu Kapan Kamu Mati,2020,Ria Ricis,True,pemeran,2,Unlimited Production
 Aku Tahu Kapan Kamu Mati,2020,Ahmad Al Ghazali,True,pemeran,3,Unlimited Production
 Aku Tahu Kapan Kamu Mati,2020,Fitria Rasyidi,False,pemeran,4,Unlimited Production
 Aku Tahu Kapan Kamu Mati,2020,Ryma Gembala,True,pemeran,5,Unlimited Production
+Aku Tahu Kapan Kamu Mati,2020,Sonia Alexa,True,pemeran,6,Unlimited Production
 Anak Garuda,2020,Faozan Rizal,True,sutradara,1,Butterfly Pictures
 Anak Garuda,2020,Tissa Biani Azzahra,True,pemeran,1,Butterfly Pictures
 Anak Garuda,2020,Violla Georgie,False,pemeran,2,Butterfly Pictures
 Anak Garuda,2020,Ajil Ditto,True,pemeran,3,Butterfly Pictures
 Anak Garuda,2020,Clairine Clay,True,pemeran,4,Butterfly Pictures
 Anak Garuda,2020,Geraldy Kreckhoff,False,pemeran,5,Butterfly Pictures
+Anak Garuda,2020,Rania Putrisari,True,pemeran,6,Butterfly Pictures
+Anak Garuda,2020,Rebecca Klopper,True,pemeran,7,Butterfly Pictures
+Anak Garuda,2020,Kiki Narendra,True,pemeran,8,Butterfly Pictures
+Anak Garuda,2020,Krisjiana Baharudin,True,pemeran,9,Butterfly Pictures
 Anak Pantai (film),2020,Ruli Wanisar,False,sutradara,1,Tobali Putra Production
 Anak Pantai (film),2020,Naufal Ho,False,pemeran,1,Tobali Putra Production
 Anak Pantai (film),2020,Basmalah Gralind,True,pemeran,2,Tobali Putra Production
@@ -46,24 +73,68 @@ Asih 2,2020,Marsha Timothy,True,pemeran,2,MD Pictures
 Asih 2,2020,Ario Bayu,True,pemeran,3,MD Pictures
 Asih 2,2020,Anantya Rezky Kirana,True,pemeran,4,MD Pictures
 Asih 2,2020,Ruth Marini,True,pemeran,5,MD Pictures
+Asih 2,2020,Graciella Abigail,True,pemeran,6,MD Pictures
+Asih 2,2020,Ully Triani,True,pemeran,7,MD Pictures
+Asih 2,2020,Darius Sinathrya,True,pemeran,8,MD Pictures
+Asih 2,2020,Marini,True,pemeran,9,MD Pictures
+Asih 2,2020,Inggrid Widjanarko,True,pemeran,10,MD Pictures
+Asih 2,2020,Kenya Nindia,False,pemeran,11,MD Pictures
+Asih 2,2020,Sarah Presli,False,pemeran,12,MD Pictures
 Benyamin Biang Kerok 2,2020,Hanung Bramantyo,True,sutradara,1,Falcon Pictures
 Benyamin Biang Kerok 2,2020,Reza Rahadian,True,pemeran,1,Falcon Pictures
 Benyamin Biang Kerok 2,2020,Delia Husein,True,pemeran,2,Falcon Pictures
 Benyamin Biang Kerok 2,2020,Rano Karno,True,pemeran,3,Falcon Pictures
 Benyamin Biang Kerok 2,2020,Meriam Bellina,True,pemeran,4,Falcon Pictures
 Benyamin Biang Kerok 2,2020,Adjis Doaibu,True,pemeran,5,Falcon Pictures
+Benyamin Biang Kerok 2,2020,Aci Resti,True,pemeran,6,Falcon Pictures
+Benyamin Biang Kerok 2,2020,Nurul Qomar,True,pemeran,7,Falcon Pictures
+Benyamin Biang Kerok 2,2020,Lydia Kandou,True,pemeran,8,Falcon Pictures
+Benyamin Biang Kerok 2,2020,Hamka DeVito Siregar,True,pemeran,9,Falcon Pictures
+Benyamin Biang Kerok 2,2020,Bella Barbiera,True,pemeran,10,Falcon Pictures
+Benyamin Biang Kerok 2,2020,Melaney Ricardo,True,pemeran,11,Falcon Pictures
+Benyamin Biang Kerok 2,2020,Jelita Ramlan,False,pemeran,12,Falcon Pictures
+Benyamin Biang Kerok 2,2020,Tora Sudiro,True,pemeran,13,Falcon Pictures
+Benyamin Biang Kerok 2,2020,Chintya Candranaya,False,pemeran,14,Falcon Pictures
+Benyamin Biang Kerok 2,2020,Jaja Mihardja,True,pemeran,15,Falcon Pictures
+Benyamin Biang Kerok 2,2020,Joe Project P,True,pemeran,16,Falcon Pictures
+Benyamin Biang Kerok 2,2020,Tissa Biani Azzahra,True,pemeran,17,Falcon Pictures
+Benyamin Biang Kerok 2,2020,Ajil Ditto,True,pemeran,18,Falcon Pictures
 Bidadari Mencari Sayap,2020,Aria Kusumadewa,True,sutradara,1,Citra Sinema
 Bidadari Mencari Sayap,2020,Leony V. H.,True,pemeran,1,Citra Sinema
 Bidadari Mencari Sayap,2020,Rizki Hanggono,True,pemeran,2,Citra Sinema
 Bidadari Mencari Sayap,2020,Nano Riantiarno,True,pemeran,3,Citra Sinema
 Bidadari Mencari Sayap,2020,Fransiskus Michael,False,pemeran,4,Citra Sinema
 Bidadari Mencari Sayap,2020,Djenar Maesa Ayu,True,pemeran,5,Citra Sinema
+Bidadari Mencari Sayap,2020,Jenny Zhang,True,pemeran,6,Citra Sinema
+Bidadari Mencari Sayap,2020,Shania Sree Maharani,False,pemeran,7,Citra Sinema
+Bidadari Mencari Sayap,2020,Deddy Mizwar,True,pemeran,8,Citra Sinema
 Bucin (film),2020,Chandra Liow,True,sutradara,1,Rapi Films
 Bucin (film),2020,Andovi da Lopez,True,pemeran,1,Rapi Films
 Bucin (film),2020,Jovial da Lopez,True,pemeran,2,Rapi Films
 Bucin (film),2020,Tommy Limmm,True,pemeran,3,Rapi Films
 Bucin (film),2020,Chandra Liow,True,pemeran,4,Rapi Films
 Bucin (film),2020,Susan Sameh,True,pemeran,5,Rapi Films
+Bucin (film),2020,Karina Salim,True,pemeran,6,Rapi Films
+Bucin (film),2020,Kezia Aletheia,True,pemeran,7,Rapi Films
+Bucin (film),2020,Ibob Tarigan,True,pemeran,8,Rapi Films
+Bucin (film),2020,Widika Sidmore,True,pemeran,9,Rapi Films
+Bucin (film),2020,Gading Marten,True,pemeran,10,Rapi Films
+Bucin (film),2020,Deddy Corbuzier,True,pemeran,11,Rapi Films
+Bucin (film),2020,Uus,True,pemeran,12,Rapi Films
+Bucin (film),2020,Helmy Yahya,True,pemeran,13,Rapi Films
+Bucin (film),2020,Niniek L. Karim,True,pemeran,14,Rapi Films
+Bucin (film),2020,Yudha Keling,True,pemeran,15,Rapi Films
+Bucin (film),2020,David Beat,False,pemeran,16,Rapi Films
+Bucin (film),2020,Peter Taslim,False,pemeran,17,Rapi Films
+Bucin (film),2020,Abi Bayu,False,pemeran,18,Rapi Films
+Bucin (film),2020,Rico Lubis,False,pemeran,19,Rapi Films
+Bucin (film),2020,Sunar S. Samtani,False,pemeran,20,Rapi Films
+Bucin (film),2020,Fitra Eri,True,pemeran,21,Rapi Films
+Bucin (film),2020,Rania Putri Sari,True,pemeran,22,Rapi Films
+Bucin (film),2020,Martin Anugrah,True,pemeran,23,Rapi Films
+Bucin (film),2020,Anastasia Febri,False,pemeran,24,Rapi Films
+Bucin (film),2020,Dwiky Al Asyam,False,pemeran,25,Rapi Films
+Bucin (film),2020,Muhammad Alif Nurfauzi,False,pemeran,26,Rapi Films
 Buku Harianku,2020,Angling Sagaran,False,sutradara,1,Bro's Studio
 Buku Harianku,2020,Kila Putri Alam,False,pemeran,1,Bro's Studio
 Buku Harianku,2020,Slamet Rahardjo,True,pemeran,2,Bro's Studio
@@ -82,48 +153,97 @@ Denting Kematian,2020,Rangga Azof,True,pemeran,2,MD Pictures
 Denting Kematian,2020,Ayu Dyah Pasha,True,pemeran,3,MD Pictures
 Denting Kematian,2020,Sandrina Azzahra,True,pemeran,4,MD Pictures
 Denting Kematian,2020,Sruti Respati,True,pemeran,5,MD Pictures
+Denting Kematian,2020,Mathias Muchus,True,pemeran,6,MD Pictures
+Denting Kematian,2020,Irgi Ahmad Fahrezi,True,pemeran,7,MD Pictures
+Denting Kematian,2020,Evan Marvino,True,pemeran,8,MD Pictures
+Denting Kematian,2020,Nika Indah,False,pemeran,9,MD Pictures
+Denting Kematian,2020,Norman Akyuwen,True,pemeran,10,MD Pictures
+Denting Kematian,2020,Jeremy Thomas,True,pemeran,11,MD Pictures
+Denting Kematian,2020,Ina Thomas,False,pemeran,12,MD Pictures
+Denting Kematian,2020,Piet Pagau,True,pemeran,13,MD Pictures
+Denting Kematian,2020,Mutia Datau,True,pemeran,14,MD Pictures
+Denting Kematian,2020,Arumi Putri Andiana,False,pemeran,15,MD Pictures
+Denting Kematian,2020,Cantiknya Putri Respati,False,pemeran,16,MD Pictures
+Denting Kematian,2020,Omah Atik,False,pemeran,17,MD Pictures
+Denting Kematian,2020,Rio Maland,False,pemeran,18,MD Pictures
+Denting Kematian,2020,Iskandar Idris,False,pemeran,19,MD Pictures
+Denting Kematian,2020,Ali Bastian,False,pemeran,20,MD Pictures
+Denting Kematian,2020,Yulius Bayu Setiawan,False,pemeran,21,MD Pictures
+Denting Kematian,2020,Elvira Tria Ansori,False,pemeran,22,MD Pictures
+Denting Kematian,2020,Nita Nabawiyah,False,pemeran,23,MD Pictures
 Di Bawah Umur,2020,Emil Heradi,False,sutradara,1,ScreenMedia Films
 Di Bawah Umur,2020,Angga Yunanda,True,pemeran,1,ScreenMedia Films
 Di Bawah Umur,2020,Yoriko Angeline,True,pemeran,2,ScreenMedia Films
 Di Bawah Umur,2020,Shenina Cinnamon,True,pemeran,3,ScreenMedia Films
 Di Bawah Umur,2020,Amel Carla,True,pemeran,4,ScreenMedia Films
 Di Bawah Umur,2020,Surya Saputra,True,pemeran,5,ScreenMedia Films
+Di Bawah Umur,2020,Niniek L. Karim,True,pemeran,6,ScreenMedia Films
+Di Bawah Umur,2020,Endhita,True,pemeran,7,ScreenMedia Films
+Di Bawah Umur,2020,Dian Nitami,True,pemeran,8,ScreenMedia Films
+Di Bawah Umur,2020,Djenar Maesa Ayu,True,pemeran,9,ScreenMedia Films
 Dignitate (film),2020,Fajar Nugros,True,sutradara,1,MD Pictures
 Dignitate (film),2020,Ahmad Al Ghazali,True,pemeran,1,MD Pictures
 Dignitate (film),2020,Caitlin Halderman,True,pemeran,2,MD Pictures
 Dignitate (film),2020,Giorgino Abraham,True,pemeran,3,MD Pictures
 Dignitate (film),2020,Teuku Ryzki,True,pemeran,4,MD Pictures
 Dignitate (film),2020,Sophia Latjuba,True,pemeran,5,MD Pictures
+Dignitate (film),2020,Isabel Yahya,True,pemeran,6,MD Pictures
+Dignitate (film),2020,Budiman Sudjatmiko,True,pemeran,7,MD Pictures
 Everyday is a Lullaby,2020,Putrama Tuta,True,sutradara,1,The United Team of Art
 Everyday is a Lullaby,2020,Anjasmara,True,pemeran,1,The United Team of Art
 Everyday is a Lullaby,2020,Raihaanun,True,pemeran,2,The United Team of Art
 Everyday is a Lullaby,2020,Fahrani,True,pemeran,3,The United Team of Art
 Everyday is a Lullaby,2020,Aghi Narottama,True,pemeran,4,The United Team of Art
 Everyday is a Lullaby,2020,Wulan Guritno,True,pemeran,5,The United Team of Art
+Everyday is a Lullaby,2020,Deddy Sutomo,True,pemeran,6,The United Team of Art
+Everyday is a Lullaby,2020,Fatih Unru,True,pemeran,7,The United Team of Art
 Generasi 90an: Melankolia,2020,M. Irfan Ramli,True,sutradara,1,Visinema Pictures
 Generasi 90an: Melankolia,2020,Ari Irham,True,pemeran,1,Visinema Pictures
 Generasi 90an: Melankolia,2020,Aghniny Haque,True,pemeran,2,Visinema Pictures
 Generasi 90an: Melankolia,2020,Taskya Namya,True,pemeran,3,Visinema Pictures
 Generasi 90an: Melankolia,2020,Jennifer Coppen,True,pemeran,4,Visinema Pictures
 Generasi 90an: Melankolia,2020,Gunawan Sudrajat,True,pemeran,5,Visinema Pictures
+Generasi 90an: Melankolia,2020,Marcella Zalianty,True,pemeran,6,Visinema Pictures
+Generasi 90an: Melankolia,2020,Amara,True,pemeran,7,Visinema Pictures
+Generasi 90an: Melankolia,2020,Frans Mohede,True,pemeran,8,Visinema Pictures
+Generasi 90an: Melankolia,2020,Wafda Saifan,True,pemeran,9,Visinema Pictures
+Generasi 90an: Melankolia,2020,Karina Salim,True,pemeran,10,Visinema Pictures
 Guru-Guru Gokil,2020,Sammaria Simanjuntak,True,sutradara,1,BASE Entertainment
 Guru-Guru Gokil,2020,Gading Marten,True,pemeran,1,BASE Entertainment
 Guru-Guru Gokil,2020,Boris Bokir,True,pemeran,2,BASE Entertainment
 Guru-Guru Gokil,2020,Kevin Ardilova,True,pemeran,3,BASE Entertainment
 Guru-Guru Gokil,2020,Ibnu Jamil,True,pemeran,4,BASE Entertainment
 Guru-Guru Gokil,2020,Shakira Jasmine,True,pemeran,5,BASE Entertainment
+Guru-Guru Gokil,2020,Faradina Mufti,True,pemeran,6,BASE Entertainment
+Guru-Guru Gokil,2020,Nikandro Mailangkay,False,pemeran,7,BASE Entertainment
+Guru-Guru Gokil,2020,Dian Sastrowardoyo,True,pemeran,8,BASE Entertainment
 "Hai Guys Balik Lagi sama Gue, Tuhan!",2020,Winner Wijaya,False,sutradara,1,Hore Besok Libur! Films
 "Hai Guys Balik Lagi sama Gue, Tuhan!",2020,Walmanoe D. V. Sinaga,False,pemeran,1,Hore Besok Libur! Films
 "Hai Guys Balik Lagi sama Gue, Tuhan!",2020,Deborah Ezerzhela,False,pemeran,2,Hore Besok Libur! Films
 "Hai Guys Balik Lagi sama Gue, Tuhan!",2020,Nur Latifah,False,pemeran,3,Hore Besok Libur! Films
 "Hai Guys Balik Lagi sama Gue, Tuhan!",2020,Dana Wardhana,False,pemeran,4,Hore Besok Libur! Films
 "Hai Guys Balik Lagi sama Gue, Tuhan!",2020,Vandy Wu,False,pemeran,5,Hore Besok Libur! Films
+"Hai Guys Balik Lagi sama Gue, Tuhan!",2020,Andre Wijaya,False,pemeran,6,Hore Besok Libur! Films
+"Hai Guys Balik Lagi sama Gue, Tuhan!",2020,Kevin Geraldo,False,pemeran,7,Hore Besok Libur! Films
 Hiruk-Pikuk si Al-Kisah,2020,Yosep Anggi Noen,True,sutradara,1,KawanKawan Media
 Hiruk-Pikuk si Al-Kisah,2020,Gunawan Maryanto,True,pemeran,1,KawanKawan Media
 Hiruk-Pikuk si Al-Kisah,2020,Ecky Lamoh,False,pemeran,2,KawanKawan Media
 Hiruk-Pikuk si Al-Kisah,2020,Yudi Ahmad Tajudin,True,pemeran,3,KawanKawan Media
 Hiruk-Pikuk si Al-Kisah,2020,Alex Suhendra,False,pemeran,4,KawanKawan Media
 Hiruk-Pikuk si Al-Kisah,2020,Lukman Sardi,True,pemeran,5,KawanKawan Media
+Hiruk-Pikuk si Al-Kisah,2020,Rusini,False,pemeran,6,KawanKawan Media
+Hiruk-Pikuk si Al-Kisah,2020,Asmara Abigail,True,pemeran,7,KawanKawan Media
+Hiruk-Pikuk si Al-Kisah,2020,Marissa Anita,True,pemeran,8,KawanKawan Media
+Hiruk-Pikuk si Al-Kisah,2020,Rachel Saraswati,False,pemeran,9,KawanKawan Media
+Hiruk-Pikuk si Al-Kisah,2020,Pritt Timothy,True,pemeran,10,KawanKawan Media
+Hiruk-Pikuk si Al-Kisah,2020,Banyu Bening,False,pemeran,11,KawanKawan Media
+Hiruk-Pikuk si Al-Kisah,2020,Tri Sudarsono,False,pemeran,12,KawanKawan Media
+Hiruk-Pikuk si Al-Kisah,2020,Sri Widayati,False,pemeran,13,KawanKawan Media
+Hiruk-Pikuk si Al-Kisah,2020,Muhammad Nurdiansyah,False,pemeran,14,KawanKawan Media
+Hiruk-Pikuk si Al-Kisah,2020,Ernanto Kusuma,False,pemeran,15,KawanKawan Media
+Hiruk-Pikuk si Al-Kisah,2020,Ikun Sri Kuncoro,False,pemeran,16,KawanKawan Media
+Hiruk-Pikuk si Al-Kisah,2020,M. Qomarudin,False,pemeran,17,KawanKawan Media
+Hiruk-Pikuk si Al-Kisah,2020,Andrew Trigg,False,pemeran,18,KawanKawan Media
 Ibu Bumi,2020,Chairun Nissa,True,sutradara,1,Sedap Films
 Ibu Bumi,2020,Bagus Widianto,False,pemeran,1,Sedap Films
 Ibu Bumi,2020,Gun Retno,False,pemeran,2,Sedap Films
@@ -140,6 +260,10 @@ Janin (film),2020,Reuben Elishama,True,pemeran,2,MD Pictures
 Janin (film),2020,Meriam Bellina,True,pemeran,3,MD Pictures
 Janin (film),2020,Arnold Leonard,True,pemeran,4,MD Pictures
 Janin (film),2020,Babe Cabiita,True,pemeran,5,MD Pictures
+Janin (film),2020,Rhesa Putri,False,pemeran,6,MD Pictures
+Janin (film),2020,Richelle Skornicki,True,pemeran,7,MD Pictures
+Janin (film),2020,Regina Rengganis,True,pemeran,8,MD Pictures
+Janin (film),2020,Dayu Wijanto,True,pemeran,9,MD Pictures
 Jemari yang Menari di Atas Luka-Luka,2020,Putri Sarah Amelia,False,sutradara,1,Bekantan Pictures
 Jemari yang Menari di Atas Luka-Luka,2020,Wani Siregar,False,pemeran,1,Bekantan Pictures
 Jemari yang Menari di Atas Luka-Luka,2020,Bonita,False,pemeran,2,Bekantan Pictures
@@ -156,25 +280,46 @@ Malik & Elsa,2020,Salshabilla Adriani,True,pemeran,2,Max Pictures
 Malik & Elsa,2020,Joshua Pandelaki,True,pemeran,3,Max Pictures
 Malik & Elsa,2020,Muhammad Yahya Nur Ibrahim,False,pemeran,4,Max Pictures
 Malik & Elsa,2020,Hendra Lesmana,False,pemeran,5,Max Pictures
+Malik & Elsa,2020,Budi Setiawan,False,pemeran,6,Max Pictures
+Malik & Elsa,2020,Nina Rahma,False,pemeran,7,Max Pictures
+Malik & Elsa,2020,Hanif Alkadri,False,pemeran,8,Max Pictures
+Malik & Elsa,2020,Mak Ipin,False,pemeran,9,Max Pictures
+Malik & Elsa,2020,Fauzan Azima,False,pemeran,10,Max Pictures
+Malik & Elsa,2020,Aidil Adha,False,pemeran,11,Max Pictures
+Malik & Elsa,2020,Della VS,False,pemeran,12,Max Pictures
+Malik & Elsa,2020,Mahyeldi,False,pemeran,13,Max Pictures
+Malik & Elsa,2020,Boy Candra,True,pemeran,14,Max Pictures
+Malik & Elsa,2020,Lucky Afaratu,False,pemeran,15,Max Pictures
+Malik & Elsa,2020,Joshua Sebastian Boentoro,False,pemeran,16,Max Pictures
 Mangga Muda,2020,Girry Pratama,True,sutradara,1,Lingkar Film
 Mangga Muda,2020,Tora Sudiro,True,pemeran,1,Lingkar Film
 Mangga Muda,2020,Alexandra Gottardo,True,pemeran,2,Lingkar Film
 Mangga Muda,2020,Ridwan Kamil,True,pemeran,3,Lingkar Film
 Mangga Muda,2020,Yuliandre Darwis,True,pemeran,4,Lingkar Film
 Mangga Muda,2020,Nafa Urbach,True,pemeran,5,Lingkar Film
+Mangga Muda,2020,Niniek L. Karim,True,pemeran,6,Lingkar Film
+Mangga Muda,2020,Gary Iskak,True,pemeran,7,Lingkar Film
+Mangga Muda,2020,Ajun Perwira,True,pemeran,8,Lingkar Film
+Mangga Muda,2020,Sayudi Ucul,False,pemeran,9,Lingkar Film
+Mangga Muda,2020,Vikri Rasta,True,pemeran,10,Lingkar Film
+Mangga Muda,2020,Pasha Van Krab,False,pemeran,11,Lingkar Film
+Mangga Muda,2020,Ratu Rolinda Rahman,False,pemeran,12,Lingkar Film
+Mangga Muda,2020,Dhea JK,False,pemeran,13,Lingkar Film
 Mangkujiwo,2020,Azhar Kinoi Lubis,True,sutradara,1,Tripar Multivision Plus
 Mangkujiwo,2020,Sujiwo Tejo,True,pemeran,1,Tripar Multivision Plus
 Mangkujiwo,2020,Yasamin Jasem,True,pemeran,2,Tripar Multivision Plus
 Mangkujiwo,2020,Asmara Abigail,True,pemeran,3,Tripar Multivision Plus
 Mangkujiwo,2020,Roy Marten,True,pemeran,4,Tripar Multivision Plus
 Mangkujiwo,2020,Karina Suwandi,True,pemeran,5,Tripar Multivision Plus
+Mangkujiwo,2020,Djenar Maesa Ayu,True,pemeran,6,Tripar Multivision Plus
+Mangkujiwo,2020,Samuel Rizal,True,pemeran,7,Tripar Multivision Plus
+Mangkujiwo,2020,Septian Dwi Cahyo,True,pemeran,8,Tripar Multivision Plus
 Mariposa (film 2020),2020,Fajar Bustomi,True,sutradara,1,Falcon Pictures
 Mariposa (film 2020),2020,Angga Yunanda,True,pemeran,1,Falcon Pictures
 Mariposa (film 2020),2020,Adhisty Zara,True,pemeran,2,Falcon Pictures
 Mars and Venus Collabs Version,2020,Hadrah Daeng Ratu,True,sutradara,1,MNC Pictures
-Mars and Venus Collabs Version,2020,Plain list,False,pemeran,1,MNC Pictures
-Mars and Venus Collabs Version,2020,Pamela Bowie,True,pemeran,2,MNC Pictures
-Mars and Venus Collabs Version,2020,Ge Pamungkas,True,pemeran,3,MNC Pictures
+Mars and Venus Collabs Version,2020,Pamela Bowie,True,pemeran,1,MNC Pictures
+Mars and Venus Collabs Version,2020,Ge Pamungkas,True,pemeran,2,MNC Pictures
 Mekah I'm Coming,2020,Jeihan Angga,True,sutradara,1,MD Pictures
 Mekah I'm Coming,2020,Rizky Nazar,True,pemeran,1,MD Pictures
 Mekah I'm Coming,2020,Michelle Ziudith,True,pemeran,2,MD Pictures
@@ -187,11 +332,14 @@ Mia,2020,Estelle Linden,True,pemeran,2,STRO
 Mia,2020,Marcelino Lefrandt,True,pemeran,3,STRO
 Milea: Suara dari Dilan (film),2020,Fajar Bustomi,True,sutradara,1,Max Pictures
 Milea: Suara dari Dilan (film),2020,Pidi Baiq,True,sutradara,2,Max Pictures
-Milea: Suara dari Dilan (film),2020,Plain list,False,pemeran,1,Max Pictures
-Milea: Suara dari Dilan (film),2020,Iqbaal Ramadhan,True,pemeran,2,Max Pictures
-Milea: Suara dari Dilan (film),2020,Vanesha Prescilla,True,pemeran,3,Max Pictures
-Milea: Suara dari Dilan (film),2020,Ira Wibowo,True,pemeran,4,Max Pictures
-Milea: Suara dari Dilan (film),2020,Bucek Depp,True,pemeran,5,Max Pictures
+Milea: Suara dari Dilan (film),2020,Iqbaal Ramadhan,True,pemeran,1,Max Pictures
+Milea: Suara dari Dilan (film),2020,Vanesha Prescilla,True,pemeran,2,Max Pictures
+Milea: Suara dari Dilan (film),2020,Ira Wibowo,True,pemeran,3,Max Pictures
+Milea: Suara dari Dilan (film),2020,Bucek Depp,True,pemeran,4,Max Pictures
+Milea: Suara dari Dilan (film),2020,Happy Salma,True,pemeran,5,Max Pictures
+Milea: Suara dari Dilan (film),2020,Muhammad Farhan,True,pemeran,6,Max Pictures
+Milea: Suara dari Dilan (film),2020,Steffi Zamora,True,pemeran,7,Max Pictures
+Milea: Suara dari Dilan (film),2020,(versi diperpanjang),False,pemeran,8,Max Pictures
 Nanti Kita Cerita tentang Hari Ini (film),2020,Angga Dwimas Sasongko,True,sutradara,1,Visinema Pictures
 Nanti Kita Cerita tentang Hari Ini (film),2020,Rachel Amanda,True,pemeran,1,Visinema Pictures
 Nanti Kita Cerita tentang Hari Ini (film),2020,Rio Dewanto,True,pemeran,2,Visinema Pictures
@@ -208,6 +356,19 @@ Nona (film),2020,Augie Fantinus,True,pemeran,2,MD Pictures
 Nona (film),2020,Tio Pakusadewo,True,pemeran,3,MD Pictures
 Nona (film),2020,Unique Priscilla,True,pemeran,4,MD Pictures
 Nona (film),2020,Nadine Chandrawinata,True,pemeran,5,MD Pictures
+Nona (film),2020,Dinni Septiningrum,False,pemeran,6,MD Pictures
+Nona (film),2020,Medina Kamil,True,pemeran,7,MD Pictures
+Nona (film),2020,Rangga Nattra,True,pemeran,8,MD Pictures
+Nona (film),2020,Yashar Kerimov,False,pemeran,9,MD Pictures
+Nona (film),2020,Gulshad Kerimova,False,pemeran,10,MD Pictures
+Nona (film),2020,Annisa Hertami,True,pemeran,11,MD Pictures
+Nona (film),2020,Messi Gusti,True,pemeran,12,MD Pictures
+Nona (film),2020,Morajenas,False,pemeran,13,MD Pictures
+Nona (film),2020,Ilham Malik Ardinan,False,pemeran,14,MD Pictures
+Nona (film),2020,Rahil Mursudov,False,pemeran,15,MD Pictures
+Nona (film),2020,Aqil Balayev,False,pemeran,16,MD Pictures
+Nona (film),2020,Omar Kedellah,False,pemeran,17,MD Pictures
+Nona (film),2020,Imamzade Seyid,False,pemeran,18,MD Pictures
 Once Upon a Time in Indonesia,2020,Asun Mawardi,True,sutradara,1,RA Pictures
 Pelukis Hantu,2020,Arie Kriting,True,sutradara,1,MD Pictures
 Pelukis Hantu,2020,Ge Pamungkas,True,pemeran,1,MD Pictures
@@ -215,6 +376,30 @@ Pelukis Hantu,2020,Michelle Ziudith,True,pemeran,2,MD Pictures
 Pelukis Hantu,2020,Jenny Zhang,True,pemeran,3,MD Pictures
 Pelukis Hantu,2020,Rebecca Klopper,True,pemeran,4,MD Pictures
 Pelukis Hantu,2020,Abdur Arsyad,True,pemeran,5,MD Pictures
+Pelukis Hantu,2020,Aida Nurmala,True,pemeran,6,MD Pictures
+Pelukis Hantu,2020,Alyssa Daguise,True,pemeran,7,MD Pictures
+Pelukis Hantu,2020,Hifdzi Khoir,True,pemeran,8,MD Pictures
+Pelukis Hantu,2020,Uus,True,pemeran,9,MD Pictures
+Pelukis Hantu,2020,Marwoto,True,pemeran,10,MD Pictures
+Pelukis Hantu,2020,Melissa Karim,True,pemeran,11,MD Pictures
+Pelukis Hantu,2020,Mareike Brenda,False,pemeran,12,MD Pictures
+Pelukis Hantu,2020,Soleh Solihun,True,pemeran,13,MD Pictures
+Pelukis Hantu,2020,Ernest Prakasa,True,pemeran,14,MD Pictures
+Pelukis Hantu,2020,Arie Kriting,True,pemeran,15,MD Pictures
+Pelukis Hantu,2020,Irgi Ahmad Fahrezi,True,pemeran,16,MD Pictures
+Pelukis Hantu,2020,Dodit Mulyanto,True,pemeran,17,MD Pictures
+Pelukis Hantu,2020,David Nurbianto,True,pemeran,18,MD Pictures
+Pelukis Hantu,2020,Dicky Difie,True,pemeran,19,MD Pictures
+Pelukis Hantu,2020,Rachman Avri,True,pemeran,20,MD Pictures
+Pelukis Hantu,2020,Denny Gitong,True,pemeran,21,MD Pictures
+Pelukis Hantu,2020,Arif Brata,True,pemeran,22,MD Pictures
+Pelukis Hantu,2020,Bima Sena,True,pemeran,23,MD Pictures
+Pelukis Hantu,2020,Jiwa Romeo,False,pemeran,24,MD Pictures
+Pelukis Hantu,2020,Tommy Limmm,True,pemeran,25,MD Pictures
+Pelukis Hantu,2020,Ardit Erwandha,True,pemeran,26,MD Pictures
+Pelukis Hantu,2020,Reinold Lawalata,False,pemeran,27,MD Pictures
+Pelukis Hantu,2020,Mamat Alkatiri,True,pemeran,28,MD Pictures
+Pelukis Hantu,2020,Ephy Pae,True,pemeran,29,MD Pictures
 Prognosis (film),2020,Ryan Adriandhy,True,sutradara,1,Rochester Institute of Technology School of Film and Animation
 Quarantine Tales,2020,Ifa Isfansyah,True,sutradara,1,BASE Entertainment
 Quarantine Tales,2020,Dian Sastrowardoyo,True,sutradara,2,BASE Entertainment
@@ -226,36 +411,80 @@ Quarantine Tales,2020,Marissa Anita,True,pemeran,2,BASE Entertainment
 Quarantine Tales,2020,Faradina Mufti,True,pemeran,3,BASE Entertainment
 Quarantine Tales,2020,Verdi Solaiman,True,pemeran,4,BASE Entertainment
 Quarantine Tales,2020,Brigitta Cynthia,True,pemeran,5,BASE Entertainment
+Quarantine Tales,2020,Kiki Narendra,True,pemeran,6,BASE Entertainment
+Quarantine Tales,2020,Arawinda Kirana,True,pemeran,7,BASE Entertainment
+Quarantine Tales,2020,Teuku Rifnu Wikana,True,pemeran,8,BASE Entertainment
+Quarantine Tales,2020,Roy Sungkono,True,pemeran,9,BASE Entertainment
+Quarantine Tales,2020,Windy Apsari,True,pemeran,10,BASE Entertainment
+Quarantine Tales,2020,Abdurrahman Arif,True,pemeran,11,BASE Entertainment
+Quarantine Tales,2020,Kukuh Prasetya,False,pemeran,12,BASE Entertainment
 Rasuk 2,2020,Rizal Mantovani,True,sutradara,1,Blue Water Films
 Rasuk 2,2020,Nikita Willy,True,pemeran,1,Blue Water Films
 Rasuk 2,2020,Achmad Megantara,True,pemeran,2,Blue Water Films
 Rasuk 2,2020,Asri Welas,True,pemeran,3,Blue Water Films
 Rasuk 2,2020,Sonia Alyssa,True,pemeran,4,Blue Water Films
 Rasuk 2,2020,Lania Fira,True,pemeran,5,Blue Water Films
+Rasuk 2,2020,Raquel Katie Larkin,True,pemeran,6,Blue Water Films
+Rasuk 2,2020,Rachel Patricia,True,pemeran,7,Blue Water Films
+Rasuk 2,2020,Afifah Ifah'nda,True,pemeran,8,Blue Water Films
+Rasuk 2,2020,Iang Darmawan,True,pemeran,9,Blue Water Films
+Rasuk 2,2020,Tegar Satrya,True,pemeran,10,Blue Water Films
 Rentang Kisah (film),2020,Danial Rifki,True,sutradara,1,Falcon Pictures
 Rentang Kisah (film),2020,Beby Tsabina,True,pemeran,1,Falcon Pictures
 Rentang Kisah (film),2020,Bio One,True,pemeran,2,Falcon Pictures
 Rentang Kisah (film),2020,Donny Damara,True,pemeran,3,Falcon Pictures
 Rentang Kisah (film),2020,Cut Mini Theo,True,pemeran,4,Falcon Pictures
 Rentang Kisah (film),2020,Junior Roberts,True,pemeran,5,Falcon Pictures
+Rentang Kisah (film),2020,Rigen,True,pemeran,6,Falcon Pictures
+Rentang Kisah (film),2020,Debo Andryos,True,pemeran,7,Falcon Pictures
+Rentang Kisah (film),2020,Ali Seggaf,False,pemeran,8,Falcon Pictures
+Rentang Kisah (film),2020,Ciara Nadine Brosnan,True,pemeran,9,Falcon Pictures
+Rentang Kisah (film),2020,Aci Resti,True,pemeran,10,Falcon Pictures
+Rentang Kisah (film),2020,Jihan Fairuz Salsabila,False,pemeran,11,Falcon Pictures
+Rentang Kisah (film),2020,Carmela van der Kruk,True,pemeran,12,Falcon Pictures
+Rentang Kisah (film),2020,Izzati Khansa,False,pemeran,13,Falcon Pictures
+Rentang Kisah (film),2020,Putera Wicak,False,pemeran,14,Falcon Pictures
+Rentang Kisah (film),2020,David Garzon Bardua,False,pemeran,15,Falcon Pictures
+Rentang Kisah (film),2020,Josy Isaac,False,pemeran,16,Falcon Pictures
+Rentang Kisah (film),2020,Alexsandar Kerosevic,False,pemeran,17,Falcon Pictures
+Rentang Kisah (film),2020,Sylvia Mayer,False,pemeran,18,Falcon Pictures
+Rentang Kisah (film),2020,Anthony Straeger,False,pemeran,19,Falcon Pictures
 Riki Rhino,2020,Erwin Budiono,False,sutradara,1,Batavia Pictures
 Riki Rhino,2020,Hamish Daud,True,pemeran,1,Batavia Pictures
 Riki Rhino,2020,Ge Pamungkas,True,pemeran,2,Batavia Pictures
 Riki Rhino,2020,Zack Lee,True,pemeran,3,Batavia Pictures
 Riki Rhino,2020,Chrismanto Eka Prastio,True,pemeran,4,Batavia Pictures
 Riki Rhino,2020,Mo Sidik,True,pemeran,5,Batavia Pictures
+Riki Rhino,2020,Mikaela Lee,False,pemeran,6,Batavia Pictures
+Riki Rhino,2020,Aurel Hermansyah,True,pemeran,7,Batavia Pictures
+Riki Rhino,2020,Ridwan Kamil,True,pemeran,8,Batavia Pictures
+Riki Rhino,2020,Arsy Hermansyah,True,pemeran,9,Batavia Pictures
+Riki Rhino,2020,Dimas Danang,True,pemeran,10,Batavia Pictures
+Riki Rhino,2020,Niken Anjani,True,pemeran,11,Batavia Pictures
+Riki Rhino,2020,Edy Rachmat,False,pemeran,12,Batavia Pictures
+Riki Rhino,2020,Turi Sandos,False,pemeran,13,Batavia Pictures
+Riki Rhino,2020,Jefry Sani,False,pemeran,14,Batavia Pictures
+Riki Rhino,2020,Iren Nasution,False,pemeran,15,Batavia Pictures
+Riki Rhino,2020,Diah Sekartaji,False,pemeran,16,Batavia Pictures
+Riki Rhino,2020,Siwi,False,pemeran,17,Batavia Pictures
+Riki Rhino,2020,Jivok,False,pemeran,18,Batavia Pictures
 Riuh (film),2020,Lola Amaria,True,sutradara,1,Lola Amaria
 Riuh (film),2020,Putri Ayudya,True,pemeran,1,Lola Amaria
 Riuh (film),2020,Maryam Supraba,True,pemeran,2,Lola Amaria
 Riuh (film),2020,Ruth Marini,True,pemeran,3,Lola Amaria
 Riuh (film),2020,Ken Zuraida,True,pemeran,4,Lola Amaria
 Riuh (film),2020,Gesata Stella,True,pemeran,5,Lola Amaria
+Riuh (film),2020,Eduwart Manalu,True,pemeran,6,Lola Amaria
+Riuh (film),2020,Sapto Soetarjo,True,pemeran,7,Lola Amaria
 Sabar Ini Ujian,2020,Anggy Umbara,True,sutradara,1,MD Pictures
 Sabar Ini Ujian,2020,Vino Bastian,True,pemeran,1,MD Pictures
 Sabar Ini Ujian,2020,Luna Maya,True,pemeran,2,MD Pictures
 Sabar Ini Ujian,2020,Ananda Omesh,True,pemeran,3,MD Pictures
 Sabar Ini Ujian,2020,Estelle Linden,True,pemeran,4,MD Pictures
 Sabar Ini Ujian,2020,Rigen,True,pemeran,5,MD Pictures
+Sabar Ini Ujian,2020,Ananta Rispo,True,pemeran,6,MD Pictures
+Sabar Ini Ujian,2020,Anya Geraldine,True,pemeran,7,MD Pictures
+Sabar Ini Ujian,2020,Dwi Sasono,True,pemeran,8,MD Pictures
 Sebelum Dunia Terbalik the Movie: Tragedi Cinta Kemed dan Eros,2020,Amin Ishaq,False,sutradara,1,MNC Pictures
 Sebelum Dunia Terbalik the Movie: Tragedi Cinta Kemed dan Eros,2020,Randy Martin,True,pemeran,1,MNC Pictures
 Sebelum Dunia Terbalik the Movie: Tragedi Cinta Kemed dan Eros,2020,Lania Fira,True,pemeran,2,MNC Pictures
@@ -268,6 +497,10 @@ Sebelum Iblis Menjemput Ayat 2,2020,Widika Sidmore,True,pemeran,2,Screenplay Fil
 Sebelum Iblis Menjemput Ayat 2,2020,Hadijah Shahab,True,pemeran,3,Screenplay Films
 Sebelum Iblis Menjemput Ayat 2,2020,Baskara Mahendra,True,pemeran,4,Screenplay Films
 Sebelum Iblis Menjemput Ayat 2,2020,Shareefa Daanish,True,pemeran,5,Screenplay Films
+Sebelum Iblis Menjemput Ayat 2,2020,Lutesha,True,pemeran,6,Screenplay Films
+Sebelum Iblis Menjemput Ayat 2,2020,Karina Salim,True,pemeran,7,Screenplay Films
+Sebelum Iblis Menjemput Ayat 2,2020,Arya Vasco,True,pemeran,8,Screenplay Films
+Sebelum Iblis Menjemput Ayat 2,2020,Aurélie Moeremans,True,pemeran,9,Screenplay Films
 Sejuta Sayang Untuknya,2020,Herwin Novianto,True,sutradara,1,Citra Sinema
 Sejuta Sayang Untuknya,2020,Deddy Mizwar,True,pemeran,1,Citra Sinema
 Sejuta Sayang Untuknya,2020,Syifa Hadju,True,pemeran,2,Citra Sinema
@@ -278,12 +511,30 @@ Semesta (film),2020,Marselus Hasan,False,pemeran,2,Tanakhir Films
 Semesta (film),2020,Agustinus Pius Inam,False,pemeran,3,Tanakhir Films
 Semesta (film),2020,Almina Kacili,False,pemeran,4,Tanakhir Films
 Semesta (film),2020,Tjokorda Raka Kerthyasa,False,pemeran,5,Tanakhir Films
+Semesta (film),2020,Iskandar Waworuntu,False,pemeran,6,Tanakhir Films
+Semesta (film),2020,Muhammad Yusuf,False,pemeran,7,Tanakhir Films
 Seperti Hujan yang Jatuh ke Bumi,2020,Lasja Fauzia Susatyo,True,sutradara,1,IFI Sinema
 Seperti Hujan yang Jatuh ke Bumi,2020,Jefri Nichol,True,pemeran,1,IFI Sinema
 Seperti Hujan yang Jatuh ke Bumi,2020,Aurora Ribero,True,pemeran,2,IFI Sinema
 Seperti Hujan yang Jatuh ke Bumi,2020,Axel Matthew Thomas,True,pemeran,3,IFI Sinema
 Seperti Hujan yang Jatuh ke Bumi,2020,Nadya Arina,True,pemeran,4,IFI Sinema
 Seperti Hujan yang Jatuh ke Bumi,2020,Karina Suwandi,True,pemeran,5,IFI Sinema
+Seperti Hujan yang Jatuh ke Bumi,2020,Rebecca Klopper,True,pemeran,6,IFI Sinema
+Seperti Hujan yang Jatuh ke Bumi,2020,Aida Nurmala,True,pemeran,7,IFI Sinema
+Seperti Hujan yang Jatuh ke Bumi,2020,Pascal Azhar,True,pemeran,8,IFI Sinema
+Seperti Hujan yang Jatuh ke Bumi,2020,Tina Astari,True,pemeran,9,IFI Sinema
+Seperti Hujan yang Jatuh ke Bumi,2020,Indra Aksa,False,pemeran,10,IFI Sinema
+Seperti Hujan yang Jatuh ke Bumi,2020,Harris Soedarto,False,pemeran,11,IFI Sinema
+Seperti Hujan yang Jatuh ke Bumi,2020,Jauhar Robert,False,pemeran,12,IFI Sinema
+Seperti Hujan yang Jatuh ke Bumi,2020,Gerald Abdullah,False,pemeran,13,IFI Sinema
+Seperti Hujan yang Jatuh ke Bumi,2020,Richard Oh,True,pemeran,14,IFI Sinema
+Seperti Hujan yang Jatuh ke Bumi,2020,Kelly Tandiono,True,pemeran,15,IFI Sinema
+Seperti Hujan yang Jatuh ke Bumi,2020,Faishal Tanjung,False,pemeran,16,IFI Sinema
+Seperti Hujan yang Jatuh ke Bumi,2020,Asyraf Jamal,False,pemeran,17,IFI Sinema
+Seperti Hujan yang Jatuh ke Bumi,2020,Caecilia Dili,False,pemeran,18,IFI Sinema
+Seperti Hujan yang Jatuh ke Bumi,2020,Dimitri Hariastuti,False,pemeran,19,IFI Sinema
+Seperti Hujan yang Jatuh ke Bumi,2020,Gunawan Setiawan,False,pemeran,20,IFI Sinema
+Seperti Hujan yang Jatuh ke Bumi,2020,Dwiky Al Asyam,False,pemeran,21,IFI Sinema
 Story of Kale: When Someone's in Love,2020,Angga Dwimas Sasongko,True,sutradara,1,Visinema Pictures
 Story of Kale: When Someone's in Love,2020,Ardhito Pramono,True,pemeran,1,Visinema Pictures
 Story of Kale: When Someone's in Love,2020,Aurélie Moeremans,True,pemeran,2,Visinema Pictures
@@ -293,30 +544,73 @@ Suara Kirana,2020,Jourdy Pranata,True,pemeran,2,Pasar Malam Films
 Suara Kirana,2020,Dhea Seto,True,pemeran,3,Pasar Malam Films
 Suara Kirana,2020,Irna Juffe,True,pemeran,4,Pasar Malam Films
 Suara Kirana,2020,Hari Prasetyo,True,pemeran,5,Pasar Malam Films
+Suara Kirana,2020,Joshua Pandelaki,True,pemeran,6,Pasar Malam Films
 Surat dari Kematian,2020,Hestu Saputra,False,sutradara,1,Max Pictures
 Surat dari Kematian,2020,Endy Arfian,True,pemeran,1,Max Pictures
 Surat dari Kematian,2020,Carissa Perusset,True,pemeran,2,Max Pictures
 Surat dari Kematian,2020,Jerome Kurnia,True,pemeran,3,Max Pictures
 Surat dari Kematian,2020,Omara Esteghlal,True,pemeran,4,Max Pictures
 Surat dari Kematian,2020,Dannia Salsabilla,True,pemeran,5,Max Pictures
+Surat dari Kematian,2020,Eric Febrian,True,pemeran,6,Max Pictures
+Surat dari Kematian,2020,Justin Adiwinata,True,pemeran,7,Max Pictures
 Tarung Sarung,2020,Archie Hekagery,False,sutradara,1,Starvision Plus
 Tarung Sarung,2020,Panji Zoni,True,pemeran,1,Starvision Plus
 Tarung Sarung,2020,Yayan Ruhian,True,pemeran,2,Starvision Plus
 Tarung Sarung,2020,Maizura,True,pemeran,3,Starvision Plus
 Tarung Sarung,2020,Cemal Faruk,True,pemeran,4,Starvision Plus
 Tarung Sarung,2020,Surya Saputra,True,pemeran,5,Starvision Plus
+Tarung Sarung,2020,Jarot Superdj,False,pemeran,6,Starvision Plus
+Tarung Sarung,2020,Doyok Superdj,False,pemeran,7,Starvision Plus
+Tarung Sarung,2020,Annette Edoarda,True,pemeran,8,Starvision Plus
+Tarung Sarung,2020,Imelda Therinne,True,pemeran,9,Starvision Plus
+Tarung Sarung,2020,Hajra Romessa,False,pemeran,10,Starvision Plus
+Tarung Sarung,2020,Awaluddin Tahir,False,pemeran,11,Starvision Plus
+Tarung Sarung,2020,Arman Dewarti,False,pemeran,12,Starvision Plus
+Tarung Sarung,2020,Adi Nugroho,True,pemeran,13,Starvision Plus
+Tarung Sarung,2020,Fergie Giovanna Brittany,False,pemeran,14,Starvision Plus
+Tarung Sarung,2020,Alvin Adam,True,pemeran,15,Starvision Plus
+Tarung Sarung,2020,Uppi Ashabul,False,pemeran,16,Starvision Plus
+Tarung Sarung,2020,El Ryan Carlen,False,pemeran,17,Starvision Plus
+Tarung Sarung,2020,Ikbal Fauzi,True,pemeran,18,Starvision Plus
+Tarung Sarung,2020,Matahari Yusuf,False,pemeran,19,Starvision Plus
+Tarung Sarung,2020,Adi Virsa Prayudi,False,pemeran,20,Starvision Plus
+Tarung Sarung,2020,Ajat,False,pemeran,21,Starvision Plus
+Tarung Sarung,2020,Boy Idrus,True,pemeran,22,Starvision Plus
 Teman tapi Menikah 2,2020,Rako Prijanto,True,sutradara,1,Falcon Pictures
 Teman tapi Menikah 2,2020,Adipati Dolken,True,pemeran,1,Falcon Pictures
 Teman tapi Menikah 2,2020,Mawar de Jongh,True,pemeran,2,Falcon Pictures
 Teman tapi Menikah 2,2020,Vonny Cornellya,True,pemeran,3,Falcon Pictures
 Teman tapi Menikah 2,2020,Sari Nila,True,pemeran,4,Falcon Pictures
 Teman tapi Menikah 2,2020,Ivan Leonardy,False,pemeran,5,Falcon Pictures
+Teman tapi Menikah 2,2020,Clay Gribble,True,pemeran,6,Falcon Pictures
+Teman tapi Menikah 2,2020,Sarah Sechan,True,pemeran,7,Falcon Pictures
+Teman tapi Menikah 2,2020,Jourdy Pranata,True,pemeran,8,Falcon Pictures
+Teman tapi Menikah 2,2020,Tubagus Ali Akbar,True,pemeran,9,Falcon Pictures
+Teman tapi Menikah 2,2020,Ravil Prasetya,False,pemeran,10,Falcon Pictures
 Temen Kondangan,2020,Iip Sariful Hanan,False,sutradara,1,MNC Pictures
 Temen Kondangan,2020,Prisia Nasution,True,pemeran,1,MNC Pictures
 Temen Kondangan,2020,Gading Marten,True,pemeran,2,MNC Pictures
 Temen Kondangan,2020,Kevin Julio,True,pemeran,3,MNC Pictures
 Temen Kondangan,2020,Reza Nangin,True,pemeran,4,MNC Pictures
 Temen Kondangan,2020,Samuel Rizal,True,pemeran,5,MNC Pictures
+Temen Kondangan,2020,Olivia Lubis Jensen,True,pemeran,6,MNC Pictures
+Temen Kondangan,2020,Pierre Gruno,True,pemeran,7,MNC Pictures
+Temen Kondangan,2020,Imelda Therinne,True,pemeran,8,MNC Pictures
+Temen Kondangan,2020,Ovi Dian,True,pemeran,9,MNC Pictures
+Temen Kondangan,2020,Sahira Anjani,True,pemeran,10,MNC Pictures
+Temen Kondangan,2020,Yeslin Wang,True,pemeran,11,MNC Pictures
+Temen Kondangan,2020,Iszur Muchtar,True,pemeran,12,MNC Pictures
+Temen Kondangan,2020,Febby Febiola,True,pemeran,13,MNC Pictures
+Temen Kondangan,2020,Diah Permatasari,True,pemeran,14,MNC Pictures
+Temen Kondangan,2020,Chika Waode,True,pemeran,15,MNC Pictures
+Temen Kondangan,2020,Oline Mendeng,True,pemeran,16,MNC Pictures
+Temen Kondangan,2020,Deny Firdaus,True,pemeran,17,MNC Pictures
+Temen Kondangan,2020,Ica Naga,True,pemeran,18,MNC Pictures
+Temen Kondangan,2020,Melissa Karim,True,pemeran,19,MNC Pictures
+Temen Kondangan,2020,Dinda Kanyadewi,True,pemeran,20,MNC Pictures
+Temen Kondangan,2020,Brisia Jodie,True,pemeran,21,MNC Pictures
+Temen Kondangan,2020,Clairine Clay,True,pemeran,22,MNC Pictures
+Temen Kondangan,2020,Shindy Huang,False,pemeran,23,MNC Pictures
 Tenripada,2020,Syahrir Arsyad Dini,False,sutradara,1,
 Titus: Mystery of the Enygma,2020,Dineshkumar Subashchandra Samby,False,sutradara,1,MNC Pictures
 Titus: Mystery of the Enygma,2020,Arbani Yasiz,True,pemeran,1,MNC Pictures
@@ -330,6 +624,24 @@ Toko Barang Mantan,2020,Marsha Timothy,True,pemeran,2,MNC Pictures
 Toko Barang Mantan,2020,Iedil Dzuhrie Alaudin,True,pemeran,3,MNC Pictures
 Toko Barang Mantan,2020,Dea Panendra,True,pemeran,4,MNC Pictures
 Toko Barang Mantan,2020,Syifa Hadju,True,pemeran,5,MNC Pictures
+Toko Barang Mantan,2020,Niken Anjani,True,pemeran,6,MNC Pictures
+Toko Barang Mantan,2020,Brigitta Cynthia,True,pemeran,7,MNC Pictures
+Toko Barang Mantan,2020,Mas Cemen,True,pemeran,8,MNC Pictures
+Toko Barang Mantan,2020,Ibob Tarigan,True,pemeran,9,MNC Pictures
+Toko Barang Mantan,2020,Martin Anugrah,True,pemeran,10,MNC Pictures
+Toko Barang Mantan,2020,Roy Marten,True,pemeran,11,MNC Pictures
+Toko Barang Mantan,2020,Laura Theux,True,pemeran,12,MNC Pictures
+Toko Barang Mantan,2020,Fendy Chow,True,pemeran,13,MNC Pictures
+Toko Barang Mantan,2020,Stella Cornelia,True,pemeran,14,MNC Pictures
+Toko Barang Mantan,2020,Shareefa Daanish,True,pemeran,15,MNC Pictures
+Toko Barang Mantan,2020,Gading Marten,True,pemeran,16,MNC Pictures
+Toko Barang Mantan,2020,Mpok Atiek,True,pemeran,17,MNC Pictures
+Toko Barang Mantan,2020,Widi Mulia,True,pemeran,18,MNC Pictures
+Toko Barang Mantan,2020,Ligwina Hananto,False,pemeran,19,MNC Pictures
+Toko Barang Mantan,2020,Valentino Peter,True,pemeran,20,MNC Pictures
+Toko Barang Mantan,2020,Yusril Fahriza,True,pemeran,21,MNC Pictures
+Toko Barang Mantan,2020,Opi Bachtiar,True,pemeran,22,MNC Pictures
+Toko Barang Mantan,2020,Bima Sena,True,pemeran,23,MNC Pictures
 True North (film 2020),2020,Eiji Han Shimizu,False,sutradara,1,
 True North (film 2020),2020,Joel Sutton,False,pemeran,1,
 True North (film 2020),2020,Michael Sasaki,False,pemeran,2,
@@ -345,6 +657,23 @@ Warkop DKI Reborn 4,2020,Adipati Dolken,True,pemeran,2,Falcon Pictures
 Warkop DKI Reborn 4,2020,Randy Danistha,True,pemeran,3,Falcon Pictures
 Warkop DKI Reborn 4,2020,Indro (pelawak),True,pemeran,4,Falcon Pictures
 Warkop DKI Reborn 4,2020,Salshabilla Adriani,True,pemeran,5,Falcon Pictures
+Warkop DKI Reborn 4,2020,Ganindra Bimo,True,pemeran,6,Falcon Pictures
+Warkop DKI Reborn 4,2020,Dewa Dayana,True,pemeran,7,Falcon Pictures
+Warkop DKI Reborn 4,2020,Aurora Ribero,True,pemeran,8,Falcon Pictures
+Warkop DKI Reborn 4,2020,Mandra,True,pemeran,9,Falcon Pictures
+Warkop DKI Reborn 4,2020,Radjkumar Bakhtiani,False,pemeran,10,Falcon Pictures
+Warkop DKI Reborn 4,2020,Abdelhalim Benbachouch,False,pemeran,11,Falcon Pictures
+Warkop DKI Reborn 4,2020,Abdellah Bensaid,False,pemeran,12,Falcon Pictures
+Warkop DKI Reborn 4,2020,Mohammed Berrahou,False,pemeran,13,Falcon Pictures
+Warkop DKI Reborn 4,2020,Abdelaziz Chakhlany,False,pemeran,14,Falcon Pictures
+Warkop DKI Reborn 4,2020,Anouar El Bounia,False,pemeran,15,Falcon Pictures
+Warkop DKI Reborn 4,2020,Said Ezzitouni,False,pemeran,16,Falcon Pictures
+Warkop DKI Reborn 4,2020,Mourad Hmimou,False,pemeran,17,Falcon Pictures
+Warkop DKI Reborn 4,2020,Taoufik Lamallam,False,pemeran,18,Falcon Pictures
+Warkop DKI Reborn 4,2020,Zakaria Meskabi,False,pemeran,19,Falcon Pictures
+Warkop DKI Reborn 4,2020,Ismail Raysi,False,pemeran,20,Falcon Pictures
+Warkop DKI Reborn 4,2020,Abdelaziz Tahiri,False,pemeran,21,Falcon Pictures
+Warkop DKI Reborn 4,2020,Mustapha Toubati,False,pemeran,22,Falcon Pictures
 X-tra Absurd,2020,Rangga Nattra,True,sutradara,1,SAS Films
 X-tra Absurd,2020,Kesha Ratuliu,True,pemeran,1,SAS Films
 X-tra Absurd,2020,Aming,True,pemeran,2,SAS Films

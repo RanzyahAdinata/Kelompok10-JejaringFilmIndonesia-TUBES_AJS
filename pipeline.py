@@ -14,15 +14,22 @@ KONTAK = "https://github.com/RanzyahAdinata/Kelompok10-JejaringFilmIndonesia-TUB
 HEADERS = {"User-Agent": f"TubesAJS-Kelompok10/1.0 (tugas kuliah SNA; {KONTAK})"}
 JEDA = 2.0
 
-TAHUN_AWAL, TAHUN_AKHIR = 2011, 2025
-MAKS_PEMERAN = 5
+TAHUN_AWAL, TAHUN_AKHIR = 2016, 2025
 BATAS_UMUR = 19
 
 FIELD_SUTRADARA = ["director", "sutradara"]
 FIELD_PEMERAN = ["starring", "pemeran"]
 FIELD_STUDIO = ["studio", "production_companies", "perusahaan_produksi"]
-TEMPLATE_BUKAN_NAMA = {"ill", "interlanguage link", "nowrap", "small", "hlist", "flatlist",
-                       "plainlist", "ubl", "unbulleted list", "en", "id"}
+TEMPLATE_BUKAN_NAMA = {"ill", "interlanguage link", "nowrap", "small", "hlist", "flatlist", "flat list",
+                       "plainlist", "plain list", "start plainlist", "end plainlist", "endplainlist",
+                       "ubl", "unbulleted list", "bulleted list", "br", "tba", "tbd", "en", "id"}
+
+# Templat daftar di infobox, semua variasi penulisan: "Plainlist", "Plain list", "plain list", "Ubl", dll.
+POLA_TEMPLAT_DAFTAR = re.compile(
+    r"\{\{\s*(start\s*plain\s*list|end\s*plain\s*list|plain\s*list|flat\s*list|h\s*list|"
+    r"bulleted\s*list|unbulleted\s*list|ubl)\s*\|?", re.IGNORECASE)
+# Tautan wiki: [[Judul]], [[Judul|Teks]], [[Judul#Bagian|Teks]]
+POLA_LINK = re.compile(r"\[\[([^\]|#]+)(#[^\]|]*)?(\|[^\]]*)?\]\]")
 
 FOLDER = os.path.dirname(os.path.abspath(__file__))
 MENTAH = os.path.join(FOLDER, "hasil", "mentah")
@@ -93,15 +100,28 @@ def pecah_nama(isi):
     isi = re.sub(r"<ref.*?(/>|</ref>)", "", isi, flags=re.DOTALL)
     isi = isi.replace("&nbsp;", " ")
     isi = re.sub(r"\{\{\s*br\s*\}\}", "\n", isi, flags=re.IGNORECASE)
-    isi = re.sub(r"\{\{\s*(Plainlist|Flatlist|Hlist|Ubl|Unbulleted list)\s*\|?", "", isi, flags=re.IGNORECASE)
-    isi = re.sub(r"\[\[([^\]|#]+)(#[^\]|]*)?(\|[^\]]*)?\]\]", r"@@\1@@", isi)
+    isi = POLA_TEMPLAT_DAFTAR.sub("\n", isi)
+
+    # Setiap tautan diganti nomor (@@0@@, @@1@@, ...) SEBELUM teks dipecah,
+    # supaya koma di dalam [[...]] tidak ikut memecah satu nama menjadi dua.
+    daftar_link = []
+
+    def simpan_link(cocok):
+        daftar_link.append(cocok.group(1).strip())
+        return f"@@{len(daftar_link) - 1}@@"
+
+    isi = POLA_LINK.sub(simpan_link, isi)
+
     orang = []
     for bagian in re.split(r"\n|\*|<br\s*/?>|\||,", isi):
         bagian = bagian.strip(" }{'")
         if not bagian:
             continue
-        link = re.search(r"@@(.+?)@@", bagian)
-        nama, ada_link = (link.group(1).strip(), True) if link else (bagian.replace("@", "").strip(), False)
+        link = re.search(r"@@(\d+)@@", bagian)
+        if link:
+            nama, ada_link = daftar_link[int(link.group(1))], True
+        else:
+            nama, ada_link = bagian.replace("@", "").strip(), False
         if "#" in nama or nama.lower().startswith("lihat") or len(nama) <= 2 or nama.lower() in TEMPLATE_BUKAN_NAMA:
             continue
         orang.append((nama, ada_link))
@@ -113,7 +133,7 @@ def baca_film(judul):
     if not re.search(r"\{\{\s*(infobox[ _]film|kotak info film)", teks, re.IGNORECASE):
         return None
     sutradara = pecah_nama(ambil_isi_field(teks, FIELD_SUTRADARA))
-    pemeran = pecah_nama(ambil_isi_field(teks, FIELD_PEMERAN))[:MAKS_PEMERAN]
+    pemeran = pecah_nama(ambil_isi_field(teks, FIELD_PEMERAN))
     studio = pecah_nama(ambil_isi_field(teks, FIELD_STUDIO))
     return sutradara, pemeran, (studio[0][0] if studio else "")
 

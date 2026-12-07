@@ -5,6 +5,11 @@ film,tahun,nama,ada_link,peran,urutan,studio
 13 Bom di Jakarta,2023,Lutesha,True,pemeran,3,Visinema Pictures
 13 Bom di Jakarta,2023,Rio Dewanto,True,pemeran,4,Visinema Pictures
 13 Bom di Jakarta,2023,Putri Ayudya,True,pemeran,5,Visinema Pictures
+13 Bom di Jakarta,2023,Ganindra Bimo,True,pemeran,6,Visinema Pictures
+13 Bom di Jakarta,2023,Niken Anjani,True,pemeran,7,Visinema Pictures
+13 Bom di Jakarta,2023,Rukman Rosadi,True,pemeran,8,Visinema Pictures
+13 Bom di Jakarta,2023,Muhammad Khan,True,pemeran,9,Visinema Pictures
+13 Bom di Jakarta,2023,Andri Mashadi,True,pemeran,10,Visinema Pictures
 172 Days,2023,Hadrah Daeng Ratu,True,sutradara,1,Starvision
 172 Days,2023,Yasmin Napper,True,pemeran,1,Starvision
 172 Days,2023,Bryan Domani,True,pemeran,2,Starvision
@@ -58,6 +63,8 @@ Bangku Kosong: Ujian Terakhir,2023,Teddy Syah,True,pemeran,2,Starvision
 Bangku Kosong: Ujian Terakhir,2023,Maisha Kanna,True,pemeran,3,Starvision
 Bangku Kosong: Ujian Terakhir,2023,Lania Fira,True,pemeran,4,Starvision
 Bangku Kosong: Ujian Terakhir,2023,Emiliano Fernando Cortizo,True,pemeran,5,Starvision
+Bangku Kosong: Ujian Terakhir,2023,Emyrrazan,True,pemeran,6,Starvision
+Bangku Kosong: Ujian Terakhir,2023,Dinda Mahira,True,pemeran,7,Starvision
 Bayi Ajaib (film 2023),2023,Rako Prijanto,True,sutradara,1,Falcon Pictures
 Bayi Ajaib (film 2023),2023,Vino G. Bastian,True,pemeran,1,Falcon Pictures
 Bayi Ajaib (film 2023),2023,Adipati Dolken,True,pemeran,2,Falcon Pictures
@@ -80,12 +87,14 @@ Budi Pekerti (film),2023,Dwi Sasono,True,pemeran,2,Rekata Studio
 Budi Pekerti (film),2023,Angga Yunanda,True,pemeran,3,Rekata Studio
 Budi Pekerti (film),2023,Prilly Latuconsina,True,pemeran,4,Rekata Studio
 Budi Pekerti (film),2023,Omara Esteghlal,True,pemeran,5,Rekata Studio
+Budi Pekerti (film),2023,Ari Lesmana,False,pemeran,6,Rekata Studio
 Bukannya Aku Tidak Mau Nikah,2023,Guntur Soeharjanto,True,sutradara,1,Maxima Pictures
 Bukannya Aku Tidak Mau Nikah,2023,Amanda Rawles,True,pemeran,1,Maxima Pictures
 Bukannya Aku Tidak Mau Nikah,2023,Daffa Wardhana,True,pemeran,2,Maxima Pictures
 Bukannya Aku Tidak Mau Nikah,2023,Roy Sungkono,True,pemeran,3,Maxima Pictures
 Bukannya Aku Tidak Mau Nikah,2023,Wulan Guritno,True,pemeran,4,Maxima Pictures
 Bukannya Aku Tidak Mau Nikah,2023,Zsa Zsa Utari,True,pemeran,5,Maxima Pictures
+Bukannya Aku Tidak Mau Nikah,2023,Amel Carla,True,pemeran,6,Maxima Pictures
 Buya Hamka (film),2023,Fajar Bustomi,True,sutradara,1,Falcon Pictures
 Buya Hamka (film),2023,Vino G. Bastian,True,pemeran,1,Falcon Pictures
 Buya Hamka (film),2023,Laudya Cynthia Bella,True,pemeran,2,Falcon Pictures
@@ -156,6 +165,7 @@ Hello Ghost (film 2023),2023,Enzy Storia,True,pemeran,2,Falcon Pictures
 Hello Ghost (film 2023),2023,Indro (pelawak),True,pemeran,3,Falcon Pictures
 Hello Ghost (film 2023),2023,Tora Sudiro,True,pemeran,4,Falcon Pictures
 Hello Ghost (film 2023),2023,Hesti Purwadinata,True,pemeran,5,Falcon Pictures
+Hello Ghost (film 2023),2023,Ciara Nadine Brosnan,True,pemeran,6,Falcon Pictures
 Hidayah (film),2023,Monty Tiwa,True,sutradara,1,Pichouse Films
 Hidayah (film),2023,Ajil Ditto,True,pemeran,1,Pichouse Films
 Hidayah (film),2023,Givina,True,pemeran,2,Pichouse Films
@@ -178,6 +188,10 @@ Indigo: What Do You See?,2023,Aliando Syarief,True,pemeran,2,Legacy Pictures
 Indigo: What Do You See?,2023,Sara Wijayanto,True,pemeran,3,Legacy Pictures
 Indigo: What Do You See?,2023,Nicole Rossi,True,pemeran,4,Legacy Pictures
 Indigo: What Do You See?,2023,Ryuken Lie,True,pemeran,5,Legacy Pictures
+Indigo: What Do You See?,2023,Ferry Ardiansyah,True,pemeran,6,Legacy Pictures
+Indigo: What Do You See?,2023,Mira Asmara,True,pemeran,7,Legacy Pictures
+Indigo: What Do You See?,2023,Intan RJ,True,pemeran,8,Legacy Pictures
+Indigo: What Do You See?,2023,Marcellino Lefrandt,True,pemeran,9,Legacy Pictures
 Invalidite,2023,Herwin Novianto,True,sutradara,1,Falcon Pictures
 Invalidite,2023,Jessica Mila,True,pemeran,1,Falcon Pictures
 Invalidite,2023,Jerome Kurnia,True,pemeran,2,Falcon Pictures
@@ -193,12 +207,14 @@ Jatuh Cinta Seperti di Film-Film,2023,Nirina Zubir,True,pemeran,2,Imajinari
 Jatuh Cinta Seperti di Film-Film,2023,Alex Abbad,True,pemeran,3,Imajinari
 Jatuh Cinta Seperti di Film-Film,2023,Sheila Dara,True,pemeran,4,Imajinari
 Jatuh Cinta Seperti di Film-Film,2023,Dion Wiyoko,True,pemeran,5,Imajinari
+Jatuh Cinta Seperti di Film-Film,2023,Julie Estelle,True,pemeran,6,Imajinari
 Jendela Seribu Sungai,2023,Jay Sukmo,True,sutradara,1,Pemerintah Kota Banjarmasin
 Jendela Seribu Sungai,2023,Bima Sena,True,pemeran,1,Pemerintah Kota Banjarmasin
 Jendela Seribu Sungai,2023,Halisa Naura,False,pemeran,2,Pemerintah Kota Banjarmasin
 Jendela Seribu Sungai,2023,Sheryl Drisanna Kuntadi,False,pemeran,3,Pemerintah Kota Banjarmasin
 Jendela Seribu Sungai,2023,M Dicky Syafii,False,pemeran,4,Pemerintah Kota Banjarmasin
 Jendela Seribu Sungai,2023,Agla Artalidia,True,pemeran,5,Pemerintah Kota Banjarmasin
+Jendela Seribu Sungai,2023,Olla Ramlan,True,pemeran,6,Pemerintah Kota Banjarmasin
 Jin & Jun (film),2023,Anggy Umbara,True,sutradara,1,Tripar Multivision Plus
 Jin & Jun (film),2023,Rey Bong,True,pemeran,1,Tripar Multivision Plus
 Jin & Jun (film),2023,Dwi Sasono,True,pemeran,2,Tripar Multivision Plus
@@ -209,6 +225,12 @@ Jin Khodam,2023,Haviza Devi Anjani,True,pemeran,2,Mercusuar Films
 Jin Khodam,2023,Ray Sahetapy,True,pemeran,3,Mercusuar Films
 Jin Khodam,2023,Ayu Dyah Pasha,True,pemeran,4,Mercusuar Films
 Jin Khodam,2023,Egi Fedly,True,pemeran,5,Mercusuar Films
+Jin Khodam,2023,Bambang Oeban,True,pemeran,6,Mercusuar Films
+Jin Khodam,2023,Piet Pagau,True,pemeran,7,Mercusuar Films
+Jin Khodam,2023,Kukuh M Prasetyo,False,pemeran,8,Mercusuar Films
+Jin Khodam,2023,Widi Dwinanda,True,pemeran,9,Mercusuar Films
+Jin Khodam,2023,Norma,True,pemeran,10,Mercusuar Films
+Jin Khodam,2023,Diego Fiorentina,True,pemeran,11,Mercusuar Films
 Jin Qorin,2023,Ubay Fox,False,sutradara,1,White Collar Pictures
 Jin Qorin,2023,Marthino Lio,True,pemeran,1,White Collar Pictures
 Jin Qorin,2023,Rama Michael,True,pemeran,2,White Collar Pictures
@@ -227,6 +249,8 @@ Kajiman: Iblis Terkejam Penagih Janji,2023,Jourdy Pranata,True,pemeran,2,Relate 
 Kajiman: Iblis Terkejam Penagih Janji,2023,Tyo Pakusadewo,True,pemeran,3,Relate Films
 Kajiman: Iblis Terkejam Penagih Janji,2023,Iedil Dzuhrie Alaudin,True,pemeran,4,Relate Films
 Kajiman: Iblis Terkejam Penagih Janji,2023,Ully Triani,True,pemeran,5,Relate Films
+Kajiman: Iblis Terkejam Penagih Janji,2023,Mian Tiara,True,pemeran,6,Relate Films
+Kajiman: Iblis Terkejam Penagih Janji,2023,Rukman Rosadi,True,pemeran,7,Relate Films
 Kapan Hamil?,2023,Rizal Mantovani,True,sutradara,1,MD Pictures
 Kapan Hamil?,2023,Fedi Nuril,True,pemeran,1,MD Pictures
 Kapan Hamil?,2023,Laura Basuki,True,pemeran,2,MD Pictures
@@ -237,6 +261,7 @@ Kejar Mimpi Gaspol!,2023,Tora Sudiro,True,pemeran,2,Anak Bangsa Berkreasi
 Kejar Mimpi Gaspol!,2023,Michelle Ziudith,True,pemeran,3,Anak Bangsa Berkreasi
 Kejar Mimpi Gaspol!,2023,Nopek Novian,True,pemeran,4,Anak Bangsa Berkreasi
 Kejar Mimpi Gaspol!,2023,Erick Estrada,True,pemeran,5,Anak Bangsa Berkreasi
+Kejar Mimpi Gaspol!,2023,Arif Alfiansyah,True,pemeran,6,Anak Bangsa Berkreasi
 Kembang Api,2023,Herwin Novianto,True,sutradara,1,Falcon Pictures
 Kembang Api,2023,Marsha Timothy,True,pemeran,1,Falcon Pictures
 Kembang Api,2023,Ringgo Agus Rahman,True,pemeran,2,Falcon Pictures
@@ -271,6 +296,13 @@ Lantai 4,2023,Ruth Marini,True,pemeran,2,Kreasi Jingga
 Lantai 4,2023,Aqila Nathaya,True,pemeran,3,Kreasi Jingga
 Lantai 4,2023,Tio Pakusadewo,True,pemeran,4,Kreasi Jingga
 Lantai 4,2023,Ingrid Widjanarko,True,pemeran,5,Kreasi Jingga
+Lantai 4,2023,Nyimas Faza,False,pemeran,6,Kreasi Jingga
+Lantai 4,2023,Juy Wow,False,pemeran,7,Kreasi Jingga
+Lantai 4,2023,Budi Bima,False,pemeran,8,Kreasi Jingga
+Lantai 4,2023,Denny Imbiri,False,pemeran,9,Kreasi Jingga
+Lantai 4,2023,Bima Sakti,False,pemeran,10,Kreasi Jingga
+Lantai 4,2023,Clarisa Violeta,False,pemeran,11,Kreasi Jingga
+Lantai 4,2023,Yan Widjaya,True,pemeran,12,Kreasi Jingga
 Layangan Putus the Movie,2023,Benni Setiawan,True,sutradara,1,MD Pictures
 Layangan Putus the Movie,2023,Reza Rahadian,True,pemeran,1,MD Pictures
 Layangan Putus the Movie,2023,Raihaanun,True,pemeran,2,MD Pictures
@@ -318,12 +350,14 @@ Onde Mande!,2023,Emir Mahira,True,pemeran,2,Visinema Pictures
 Onde Mande!,2023,Jajang C. Noer,True,pemeran,3,Visinema Pictures
 Onde Mande!,2023,Jose Rizal Manua,True,pemeran,4,Visinema Pictures
 Onde Mande!,2023,Shahabi Sakri,True,pemeran,5,Visinema Pictures
+Onde Mande!,2023,Ajil Ditto,True,pemeran,6,Visinema Pictures
 Pamali: Dusun Pocong,2023,Bobby Prasetyo,True,sutradara,1,LYTO
 Pamali: Dusun Pocong,2023,Fajar Nugra,True,pemeran,1,LYTO
 Pamali: Dusun Pocong,2023,Yasamin Jasem,True,pemeran,2,LYTO
 Pamali: Dusun Pocong,2023,Dea Panendra,True,pemeran,3,LYTO
 Pamali: Dusun Pocong,2023,Arla Ailani,True,pemeran,4,LYTO
 Pamali: Dusun Pocong,2023,Bukie B. Mansyur,True,pemeran,5,LYTO
+Pamali: Dusun Pocong,2023,Anantya Kirana,True,pemeran,6,LYTO
 Panduan Mempersiapkan Perpisahan,2023,Adriyanto Dewo,True,sutradara,1,Relate Films
 Panduan Mempersiapkan Perpisahan,2023,Daffa Wardhana,True,pemeran,1,Relate Films
 Panduan Mempersiapkan Perpisahan,2023,Lutesha,True,pemeran,2,Relate Films
@@ -361,18 +395,25 @@ Pesugihan: Bersekutu dengan Iblis,2023,Gary Iskak,True,pemeran,2,Virgo Putra Fil
 Pesugihan: Bersekutu dengan Iblis,2023,Randy Martin,True,pemeran,3,Virgo Putra Film
 Pesugihan: Bersekutu dengan Iblis,2023,Isel Fricella,True,pemeran,4,Virgo Putra Film
 Pesugihan: Bersekutu dengan Iblis,2023,Nicole Parham,True,pemeran,5,Virgo Putra Film
+Pesugihan: Bersekutu dengan Iblis,2023,Naufal Azhar,True,pemeran,6,Virgo Putra Film
+Pesugihan: Bersekutu dengan Iblis,2023,Kiki Narendra,True,pemeran,7,Virgo Putra Film
 Petualangan Sherina 2,2023,Riri Riza,True,sutradara,1,Miles Films
 Petualangan Sherina 2,2023,Sherina Munaf,False,pemeran,1,Miles Films
 Petualangan Sherina 2,2023,Derby Romero,True,pemeran,2,Miles Films
 Petualangan Sherina 2,2023,Ardit Erwandha,True,pemeran,3,Miles Films
 Petualangan Sherina 2,2023,Isyana Sarasvati,True,pemeran,4,Miles Films
 Petualangan Sherina 2,2023,Chandra Satria,True,pemeran,5,Miles Films
+Petualangan Sherina 2,2023,Kelly Tandiono,True,pemeran,6,Miles Films
 Primbon (film),2023,Rudi Soedjarwo,True,sutradara,1,Cakra Film Indonesia
 Primbon (film),2023,Happy Salma,True,pemeran,1,Cakra Film Indonesia
 Primbon (film),2023,Nugie,True,pemeran,2,Cakra Film Indonesia
 Primbon (film),2023,Flavio Zaviera,True,pemeran,3,Cakra Film Indonesia
 Primbon (film),2023,Chicco Kurniawan,True,pemeran,4,Cakra Film Indonesia
 Primbon (film),2023,Azela Putri,False,pemeran,5,Cakra Film Indonesia
+Primbon (film),2023,Jajang C. Noer,True,pemeran,6,Cakra Film Indonesia
+Primbon (film),2023,Oppie Andaresta,True,pemeran,7,Cakra Film Indonesia
+Primbon (film),2023,Septian Dwi Cahyo,True,pemeran,8,Cakra Film Indonesia
+Primbon (film),2023,Seroja Hafiedz,False,pemeran,9,Cakra Film Indonesia
 Puspa Indah Taman Hati (film 2023),2023,Monty Tiwa,True,sutradara,1,Kharisma Starvision Plus
 Puspa Indah Taman Hati (film 2023),2023,Prilly Latuconsina,True,pemeran,1,Kharisma Starvision Plus
 Puspa Indah Taman Hati (film 2023),2023,Yesaya Abraham,True,pemeran,2,Kharisma Starvision Plus
@@ -383,9 +424,7 @@ Rumah Masa Depan,2023,Danial Rifki,True,sutradara,1,Mizan Productions
 Rumah Masa Depan,2023,Fedi Nuril,True,pemeran,1,Mizan Productions
 Rumah Masa Depan,2023,Laura Basuki,True,pemeran,2,Mizan Productions
 Rumah Masa Depan,2023,Widyawati,True,pemeran,3,Mizan Productions
-Saranjana: Kota Ghaib,2023,startplainlist,False,sutradara,1,Darihati Films
-Saranjana: Kota Ghaib,2023,Johansyah Jumberan,False,sutradara,2,Darihati Films
-Saranjana: Kota Ghaib,2023,endplainlist,False,sutradara,3,Darihati Films
+Saranjana: Kota Ghaib,2023,Johansyah Jumberan,False,sutradara,1,Darihati Films
 Scandal Makers (film 2023),2023,Jeihan Angga,True,sutradara,1,MD Pictures
 Scandal Makers (film 2023),2023,Vino G. Bastian,True,pemeran,1,MD Pictures
 Scandal Makers (film 2023),2023,Beby Tsabina,True,pemeran,2,MD Pictures
@@ -396,6 +435,9 @@ Sewu Dino,2023,Gisellma Firmansyah,True,pemeran,2,MD Pictures
 Sewu Dino,2023,Rio Dewanto,True,pemeran,3,MD Pictures
 Sewu Dino,2023,Marthino Lio,True,pemeran,4,MD Pictures
 Sewu Dino,2023,Givina Lukita Dewi,True,pemeran,5,MD Pictures
+Sewu Dino,2023,Agla Artalidia,True,pemeran,6,MD Pictures
+Sewu Dino,2023,Pritt Timothy,True,pemeran,7,MD Pictures
+Sewu Dino,2023,Karina Suwandi,True,pemeran,8,MD Pictures
 Sijjin (film),2023,Hadrah Daeng Ratu,True,sutradara,1,Rapi Films
 Sijjin (film),2023,Niken Anjani,True,pemeran,1,Rapi Films
 Sijjin (film),2023,Anggika Bölsterli,True,pemeran,2,Rapi Films
@@ -408,6 +450,8 @@ Siksa Neraka,2023,Slamet Rahardjo,True,pemeran,2,Dee Company
 Siksa Neraka,2023,Kiesha Alvaro,True,pemeran,3,Dee Company
 Siksa Neraka,2023,Ariyo Wahab,True,pemeran,4,Dee Company
 Siksa Neraka,2023,Nayla D. Purnama,True,pemeran,5,Dee Company
+Siksa Neraka,2023,Rizky Fachrel,True,pemeran,6,Dee Company
+Siksa Neraka,2023,Astri Nurdin,True,pemeran,7,Dee Company
 Sleep Call,2023,Fajar Nugros,True,sutradara,1,IDN Pictures
 Sleep Call,2023,Laura Basuki,True,pemeran,1,IDN Pictures
 Sleep Call,2023,Bio One,True,pemeran,2,IDN Pictures
@@ -417,6 +461,7 @@ Sosok Ketiga,2023,Erika Carlina,True,pemeran,2,Leo Pictures
 Sosok Ketiga,2023,Samuel Rizal,True,pemeran,3,Leo Pictures
 Sosok Ketiga,2023,Dewi Irawan,True,pemeran,4,Leo Pictures
 Sosok Ketiga,2023,Bambang Oeban,False,pemeran,5,Leo Pictures
+Sosok Ketiga,2023,Marshel Widianto,True,pemeran,6,Leo Pictures
 Spirit Doll,2023,Azhar Kinoi Lubis,True,sutradara,1,Blue Water Films
 Spirit Doll,2023,Anya Geraldine,True,pemeran,1,Blue Water Films
 Spirit Doll,2023,Samuel Rizal,True,pemeran,2,Blue Water Films
@@ -429,6 +474,7 @@ Star Syndrome,2023,Kezia Aletheia,True,pemeran,2,Mahakarya Pictures
 Star Syndrome,2023,Tissa Biani,True,pemeran,3,Mahakarya Pictures
 Star Syndrome,2023,Tanta Ginting,True,pemeran,4,Mahakarya Pictures
 Star Syndrome,2023,Tora Sudiro,True,pemeran,5,Mahakarya Pictures
+Star Syndrome,2023,Maisha Kanna,True,pemeran,6,Mahakarya Pictures
 Susuk: Kutukan Kecantikan,2023,Ginanti Rona,True,sutradara,1,Visinema Pictures
 Susuk: Kutukan Kecantikan,2023,Hana Malasan,True,pemeran,1,Visinema Pictures
 Susuk: Kutukan Kecantikan,2023,Ersya Aurelia,True,pemeran,2,Visinema Pictures
@@ -439,6 +485,10 @@ Suzzanna: Malam Jumat Kliwon,2023,Achmad Megantara,True,pemeran,2,Soraya Interci
 Suzzanna: Malam Jumat Kliwon,2023,Tio Pakusadewo,True,pemeran,3,Soraya Intercine Films
 Suzzanna: Malam Jumat Kliwon,2023,Sally Marcelina,True,pemeran,4,Soraya Intercine Films
 Suzzanna: Malam Jumat Kliwon,2023,Bambang Oeban,False,pemeran,5,Soraya Intercine Films
+Suzzanna: Malam Jumat Kliwon,2023,Taskya Namya,True,pemeran,6,Soraya Intercine Films
+Suzzanna: Malam Jumat Kliwon,2023,Baron Hermanto,True,pemeran,7,Soraya Intercine Films
+Suzzanna: Malam Jumat Kliwon,2023,Adi Bing Slamet,True,pemeran,8,Soraya Intercine Films
+Suzzanna: Malam Jumat Kliwon,2023,Opie Kumis,True,pemeran,9,Soraya Intercine Films
 Tanpa Ampun,2023,Muhammad Yusuf,False,sutradara,1,Triple A Films
 Tanpa Ampun,2023,Verdy Bhawanta,True,pemeran,1,Triple A Films
 Tanpa Ampun,2023,Franki Darmawan,False,pemeran,2,Triple A Films
@@ -451,6 +501,7 @@ Tari Kematian,2023,Lilis Suganda,True,pemeran,2,Afici Entertainment
 Tari Kematian,2023,Leon Dozan,True,pemeran,3,Afici Entertainment
 Tari Kematian,2023,Yulia,True,pemeran,4,Afici Entertainment
 Tari Kematian,2023,Dewi Amanda,True,pemeran,5,Afici Entertainment
+Tari Kematian,2023,Matt Williams,True,pemeran,6,Afici Entertainment
 Tasbih Kosong,2023,Arie Achmad Buang,False,sutradara,1,Rumpi Entertaiment
 Tasbih Kosong,2023,Fritz Frederich,False,pemeran,1,Rumpi Entertaiment
 Tasbih Kosong,2023,Riskyana Hidayat,False,pemeran,2,Rumpi Entertaiment
@@ -483,6 +534,7 @@ Virgo and the Sparklings (film),2023,Bryan Domani,True,pemeran,2,Screenplay Bumi
 Virgo and the Sparklings (film),2023,Mawar Eva de Jongh,True,pemeran,3,Screenplay Bumilangit
 Virgo and the Sparklings (film),2023,Ashira Zamita,True,pemeran,4,Screenplay Bumilangit
 Virgo and the Sparklings (film),2023,Satine Zaneta,True,pemeran,5,Screenplay Bumilangit
+Virgo and the Sparklings (film),2023,Rebecca Klopper,True,pemeran,6,Screenplay Bumilangit
 Waktu Maghrib,2023,Sidharta Tata,True,sutradara,1,Rapi Films
 Waktu Maghrib,2023,Ali Fikry,True,pemeran,1,Rapi Films
 Waktu Maghrib,2023,Bima Sena,True,pemeran,2,Rapi Films

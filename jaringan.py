@@ -56,6 +56,8 @@ ALIAS_MANUAL = {
     "wiki:abu_(aktor)": "wiki:abu_(artis_makassar)",
     "nama:tumming": "wiki:tumming_(artis_makassar)",
     "wiki:tumming": "wiki:tumming_(artis_makassar)",
+    # "Dominique Sanda" = halaman disambiguasi; keempat filmnya film Indonesia -> aktris Indonesia lahir 1976
+    "wiki:dominique_sanda": "wiki:dominique_sanda_(pemeran,_lahir_1976)",
 }
 POLA_KURUNG_TERPOTONG = re.compile(r"\s*\([^)]*$")             # "Teuku Ryan (pemeran" -> "Teuku Ryan"
 POLA_DISAMBIGUASI = re.compile(r"\s*\([^)]*\)\s*$")           # "Polo (pelawak)" -> "Polo"

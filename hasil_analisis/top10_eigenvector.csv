@@ -1,11 +1,11 @@
 peringkat,label,peran,jumlah_film,derajat,eigenvector
-1,Reza Rahadian,keduanya,54,184,0.20321751209785455
-2,Tio Pakusadewo,keduanya,33,139,0.14503616167759462
-3,Lukman Sardi,keduanya,30,124,0.14003722279321307
-4,Hanung Bramantyo,keduanya,36,130,0.13699410131204937
-5,Acha Septriasa,keduanya,30,106,0.1319378277731885
-6,Monty Tiwa,sutradara,35,118,0.12969089337725415
-7,Vino G. Bastian,pemeran,32,101,0.1258129657479788
-8,Donny Damara,pemeran,26,111,0.11868331210249206
-9,Adipati Dolken,pemeran,34,106,0.11713164801982555
-10,Anggy Umbara,sutradara,34,103,0.10975026216814664
+1,Reza Rahadian,keduanya,35,121,0.1652028217185708
+2,Hanung Bramantyo,keduanya,25,106,0.13050938384281038
+3,Anggy Umbara,sutradara,29,96,0.12282176276139167
+4,Monty Tiwa,sutradara,25,97,0.12222961190991997
+5,Lukman Sardi,keduanya,20,93,0.12082116052898514
+6,Donny Damara,pemeran,21,98,0.12025847925099166
+7,Vino G. Bastian,pemeran,24,79,0.11563679226429165
+8,Marthino Lio,pemeran,19,89,0.10929291206156548
+9,Acha Septriasa,pemeran,18,71,0.10892525294077415
+10,Verdi Solaiman,keduanya,18,96,0.10853026813131388

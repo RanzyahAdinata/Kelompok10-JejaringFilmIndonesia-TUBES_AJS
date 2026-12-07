@@ -1,11 +1,11 @@
 id,label,peran,jumlah_film,derajat,rank_degree,rank_betweenness,rasio_rank,komunitas_tetangga,partisipasi
-wiki:baby_margaretha,Baby Margaretha,pemeran,8,37,184,29,6.344827586206897,5,0.5230094959824689
-wiki:julia_perez,Julia Perez,keduanya,13,64,59,12,4.916666666666667,9,0.6494140625
-wiki:ray_sahetapy,Ray Sahetapy,pemeran,22,96,18,5,3.6,12,0.8483072916666666
-wiki:nayato_fio_nuala,Nayato Fio Nuala,sutradara,41,111,7,2,3.5,15,0.35386738089440783
-wiki:roy_marten,Roy Marten,pemeran,13,63,63,27,2.3333333333333335,11,0.7649281934996222
-wiki:kimberly_ryder,Kimberly Ryder,pemeran,19,86,22,11,2.0,14,0.8453217955651704
-wiki:wulan_guritno,Wulan Guritno,pemeran,24,97,16,8,2.0,16,0.8821341268997768
-wiki:maxime_bouttier,Maxime Bouttier,keduanya,22,74,37,24,1.5416666666666667,12,0.701972242512783
-wiki:chiska_doppert,Chiska Doppert,sutradara,23,88,20,14,1.4285714285714286,5,0.1699380165289257
-wiki:cut_mini_theo,Cut Mini Theo,pemeran,22,83,29,22,1.3181818181818181,12,0.8413412686892147
+wiki:vonny_anggraini,Vonny Anggraini,pemeran,3,15,487,22,22.136363636363637,7,0.7466666666666666
+wiki:darwin_mahesa,Darwin Mahesa,sutradara,4,21,354,17,20.823529411764707,2,0.09070294784580502
+wiki:arswendy_beningswara,Arswendi Nasution,pemeran,12,58,52,3,17.333333333333332,14,0.8293697978596908
+wiki:cut_mini_theo,Cut Mini Theo,pemeran,21,86,12,1,12.0,19,0.9004867495943754
+wiki:epy_kusnandar,Epy Kusnandar,pemeran,7,36,158,25,6.32,11,0.8487654320987654
+wiki:roy_marten,Roy Marten,pemeran,9,53,70,21,3.3333333333333335,15,0.8216447134211463
+wiki:ray_sahetapy,Ray Sahetapy,pemeran,11,60,47,16,2.9375,12,0.7933333333333333
+wiki:jajang_c._noer,Jajang C. Noer,pemeran,13,66,33,14,2.357142857142857,13,0.857208448117539
+wiki:prisia_nasution,Prisia Nasution,pemeran,11,55,63,28,2.25,15,0.7927272727272727
+wiki:aghniny_haque,Aghniny Haque,pemeran,12,56,58,26,2.230769230769231,15,0.875

@@ -1,41 +1,44 @@
 {
-  "nama_dataset": "Jejaring Kolaborasi Perfilman Indonesia 2011-2025 (Kelompok 10)",
+  "nama_dataset": "Jejaring Kolaborasi Perfilman Indonesia 2016-2025 (Kelompok 10)",
   "domain": "Industri kreatif Indonesia (perfilman)",
-  "definisi_simpul": "Individu sutradara atau pemeran (maks. 5 pemeran teratas pada infobox) film berkategori 'Film Indonesia tahun <T>' di Wikipedia bahasa Indonesia, 2011-2025. id = 'wiki:<judul_halaman>' bila punya halaman Wikipedia (setelah resolusi redirect), atau 'nama:<nama_ternormalisasi>' bila tidak.",
+  "definisi_simpul": "Individu sutradara atau pemeran (maks. 6 pemeran teratas pada infobox) film berkategori 'Film Indonesia tahun <T>' di Wikipedia bahasa Indonesia, 2016-2025. id = 'wiki:<judul_halaman>' bila punya halaman Wikipedia (setelah resolusi redirect), atau 'nama:<nama_ternormalisasi>' bila tidak.",
   "definisi_sisi": "Dua individu pernah terlibat dalam satu film yang sama. weight = jumlah film bersama; timestamp = tahun film bersama pertama; tahun_terakhir = tahun film bersama terakhir; film_bersama = judul film dipisah '; '.",
   "berarah": false,
   "berbobot": true,
   "bertanggal": true,
-  "jumlah_simpul": 2779,
-  "jumlah_sisi": 16707,
-  "jumlah_film": 1571,
+  "jumlah_simpul": 2128,
+  "jumlah_sisi": 13455,
+  "jumlah_film": 1092,
   "rentang_waktu": {
-    "awal": 2011,
+    "awal": 2016,
     "akhir": 2025
   },
   "periode": {
-    "2011-2015": {
-      "berkas": "edges_2011_2015.csv",
-      "jumlah_sisi": 5807,
-      "jumlah_simpul_bersisi": 1317
+    "sebelum_pandemi": {
+      "tahun": "2016-2019",
+      "jumlah_film": 474,
+      "jumlah_simpul": 1291,
+      "jumlah_sisi": 6174
     },
-    "2016-2020": {
-      "berkas": "edges_2016_2020.csv",
-      "jumlah_sisi": 5537,
-      "jumlah_simpul_bersisi": 1279
+    "selama_pandemi": {
+      "tahun": "2020-2021",
+      "jumlah_film": 178,
+      "jumlah_simpul": 671,
+      "jumlah_sisi": 2370
     },
-    "2021-2025": {
-      "berkas": "edges_2021_2025.csv",
-      "jumlah_sisi": 5832,
-      "jumlah_simpul_bersisi": 1208
+    "sesudah_pandemi": {
+      "tahun": "2022-2025",
+      "jumlah_film": 440,
+      "jumlah_simpul": 1064,
+      "jumlah_sisi": 5306
     }
   },
   "atribut_simpul": {
     "id": "pengenal unik",
     "label": "nama yang paling sering tercantum (tanpa keterangan disambiguasi)",
     "peran": "sutradara / pemeran / keduanya",
-    "jumlah_film": "jumlah film unik 2011-2025",
-    "tahun_pertama": "tahun film pertama dalam rentang 2011-2025",
+    "jumlah_film": "jumlah film unik 2016-2025",
+    "tahun_pertama": "tahun film pertama dalam rentang 2016-2025",
     "studio_utama": "rumah produksi yang paling sering muncul pada film-filmnya (kosong bila tak tercatat)"
   },
   "atribut_sisi": {
@@ -52,31 +55,18 @@
   ],
   "lisensi": "CC BY-SA 4.0",
   "pembersihan_tambahan_jaringan_py": {
-    "baris_masukan": 8128,
-    "orang_unik_masukan": 2955,
-    "baris_bukan_orang_dibuang": 29,
+    "baris_masukan": 7361,
+    "orang_unik_masukan": 2839,
+    "baris_bukan_orang_dibuang": 3,
     "nilai_bukan_orang": [
       "<small>(production controller)</small>",
-      "Plain list",
-      "endplainlist",
-      "executive producer       = Panji Trihatmodjo",
-      "lahir 1976)",
-      "lahir 1994)",
       "name=\"Freya\"",
-      "plain list",
-      "producer=Oswin Bonifanz",
-      "startplainlist"
+      "producer=Oswin Bonifanz"
     ],
-    "nama_kurung_terpotong_dirapikan": [
-      "Dominique Sanda (pemeran",
-      "Nobuyuki Suzuki (pemeran",
-      "Teuku Ryan (pemeran"
-    ],
-    "nama_ganda_dipecah": [
-      "Tiara Kristiningtyas dan Mohammad Azri"
-    ],
-    "id_nama_digabung_ke_wiki": 150,
-    "id_nama_digabung_ke_varian_nama": 5,
+    "nama_kurung_terpotong_dirapikan": [],
+    "nama_ganda_dipecah": [],
+    "id_nama_digabung_ke_wiki": 132,
+    "id_nama_digabung_ke_varian_nama": 2,
     "id_nama_ambigu_tidak_digabung": [],
     "alias_manual_diterapkan": [
       "nama:abu",
@@ -86,20 +76,21 @@
       "nama:ody_c._harahap",
       "nama:tumming",
       "wiki:abu_(aktor)",
-      "wiki:gareth_evans_(disambiguasi)",
-      "wiki:irhamachobahtiar",
+      "wiki:dominique_sanda",
       "wiki:mario_lawalata_(pemeran)",
-      "wiki:muhammad_yusuf",
       "wiki:nunung",
       "wiki:tumming"
     ],
-    "baris_digabung_perlu_cek_umur": 237,
+    "baris_digabung_perlu_cek_umur": 209,
     "baris_dibuang_di_bawah_umur_setelah_penyatuan": 1,
     "orang_dibuang_di_bawah_umur_setelah_penyatuan": 1,
-    "baris_akhir": 8099,
-    "orang_unik_akhir": 2779
+    "baris_akhir": 7357,
+    "orang_unik_akhir": 2695,
+    "batas_pemeran": 6,
+    "baris_pemeran_di_luar_batas": 1399
   },
-  "berkas_masukan": "hasil/bersih/film_orang.csv",
-  "tanggal_dibuat": "2026-12-02",
-  "pembuat": "Kelompok 10 Analisis Jejaring Sosial, S1 Informatika Telkom University"
+  "berkas_masukan": "hasil\\bersih\\film_orang.csv",
+  "tanggal_dibuat": "2026-12-06",
+  "pembuat": "Kelompok 10 Analisis Jejaring Sosial, S1 Informatika Telkom University",
+  "dasar_periode": "Sebelum pandemi 2016-2019; selama pandemi 2020-2021 (produksi dan penayangan film terhenti sejak April 2020); sesudah pandemi 2022-2025."
 }

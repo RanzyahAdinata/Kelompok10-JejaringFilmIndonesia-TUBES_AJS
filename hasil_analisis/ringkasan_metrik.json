@@ -1,47 +1,46 @@
 {
-  "mode_data": "penuh",
-  "jumlah_film": 1571,
+  "jumlah_film": 1092,
   "statistik_dasar": {
-    "simpul": 2779,
-    "sisi": 16707,
-    "density": 0.0043282035817847056,
-    "derajat_rata2": 12.023749550197913,
-    "komponen": 55,
-    "simpul_terisolasi": 20,
-    "lcc_simpul": 2580,
-    "lcc_persen": 0.9283915077365958,
+    "simpul": 2128,
+    "sisi": 13455,
+    "density": 0.0059453110915511625,
+    "derajat_rata2": 12.645676691729323,
+    "komponen": 44,
+    "simpul_terisolasi": 17,
+    "lcc_simpul": 1994,
+    "lcc_persen": 0.9370300751879699,
     "diameter_lcc": 9,
-    "apl_lcc": 3.525725072214157,
-    "clustering_rata2": 0.7124938399116308,
-    "transitivity": 0.16854695054712018
+    "apl_lcc": 3.48151881635876,
+    "clustering_rata2": 0.7105728037195895,
+    "transitivity": 0.1923527458183906
   },
   "small_world": {
-    "C": 0.7124938399116308,
-    "C_acak": 0.0043862995292879865,
-    "C_konfigurasi": 0.028155210835386763,
-    "L": 3.525725072214157,
-    "L_acak": 3.472191026445125,
-    "sigma": 159.96979747546087
+    "C": 0.7105728037195895,
+    "C_acak": 0.00572327567895251,
+    "C_konfigurasi": 0.028597224113249886,
+    "L": 3.48151881635876,
+    "L_acak": 3.3018340102725077,
+    "sigma": 117.7471504590645
   },
   "derajat": {
     "min": 0,
-    "median": 5.0,
-    "rata2": 12.023749550197913,
-    "maks": 184,
-    "alpha": 2.6459202107201873,
-    "xmin": 20.0,
+    "median": 6.0,
+    "rata2": 12.645676691729323,
+    "maks": 121,
+    "alpha": 2.9653945842513814,
+    "xmin": 24.0,
     "uji_LR": {
       "lognormal": {
-        "R": -4.182323891640558,
-        "p": 2.8854450703809487e-05
+        "R": -3.7579676792592123,
+        "p": 0.00017129900069293044
       },
       "exponential": {
-        "R": -2.8462664093289143,
-        "p": 0.00442351699813734
+        "R": -4.255180022515439,
+        "p": 2.0888088557143078e-05
       },
       "truncated_power_law": {
-        "R": -4.541060178521137,
-        "p": 3.5175196089198835e-12
+        "R": -4.2559923302687785,
+        "p": 1.6141010750203577e-10
       }
     }
   },
@@ -51,534 +50,534 @@
       {
         "label": "Reza Rahadian",
         "peran": "keduanya",
-        "nilai": 0.06623470122390208
-      },
-      {
-        "label": "Tio Pakusadewo",
-        "peran": "keduanya",
-        "nilai": 0.05003599712023038
+        "nilai": 0.056887635166901734
       },
       {
         "label": "Hanung Bramantyo",
         "peran": "keduanya",
-        "nilai": 0.04679625629949604
+        "nilai": 0.04983544898918665
       },
       {
         "label": "Rizal Mantovani",
         "peran": "sutradara",
-        "nilai": 0.045356371490280774
-      },
-      {
-        "label": "Lukman Sardi",
-        "peran": "keduanya",
-        "nilai": 0.04463642908567315
-      },
-      {
-        "label": "Monty Tiwa",
-        "peran": "sutradara",
-        "nilai": 0.04247660187185025
+        "nilai": 0.0460742830277386
       },
       {
         "label": "Donny Damara",
         "peran": "pemeran",
-        "nilai": 0.03995680345572354
+        "nilai": 0.0460742830277386
       },
       {
-        "label": "Nayato Fio Nuala",
-        "peran": "sutradara",
-        "nilai": 0.03995680345572354
-      },
-      {
-        "label": "Adipati Dolken",
-        "peran": "pemeran",
-        "nilai": 0.03815694744420446
-      },
-      {
-        "label": "Acha Septriasa",
+        "label": "Tio Pakusadewo",
         "peran": "keduanya",
-        "nilai": 0.03815694744420446
+        "nilai": 0.04560413728255759
+      },
+      {
+        "label": "Monty Tiwa",
+        "peran": "sutradara",
+        "nilai": 0.04560413728255759
+      },
+      {
+        "label": "Verdi Solaiman",
+        "peran": "keduanya",
+        "nilai": 0.045133991537376586
+      },
+      {
+        "label": "Anggy Umbara",
+        "peran": "sutradara",
+        "nilai": 0.045133991537376586
+      },
+      {
+        "label": "Lukman Sardi",
+        "peran": "keduanya",
+        "nilai": 0.04372355430183356
+      },
+      {
+        "label": "Marthino Lio",
+        "peran": "pemeran",
+        "nilai": 0.04184297132110954
       }
     ],
     "closeness": [
       {
         "label": "Reza Rahadian",
         "peran": "keduanya",
-        "nilai": 0.4187368079233642
+        "nilai": 0.4060717196414018
       },
       {
-        "label": "Adipati Dolken",
+        "label": "Donny Damara",
         "peran": "pemeran",
-        "nilai": 0.40826341617856576
-      },
-      {
-        "label": "Tio Pakusadewo",
-        "peran": "keduanya",
-        "nilai": 0.4079405251502689
-      },
-      {
-        "label": "Acha Septriasa",
-        "peran": "keduanya",
-        "nilai": 0.4010262789612813
-      },
-      {
-        "label": "Hanung Bramantyo",
-        "peran": "keduanya",
-        "nilai": 0.4007770007770008
-      },
-      {
-        "label": "Lukman Sardi",
-        "peran": "keduanya",
-        "nilai": 0.40040366402732497
+        "nilai": 0.40213882163034703
       },
       {
         "label": "Monty Tiwa",
         "peran": "sutradara",
-        "nilai": 0.3999069623197395
+        "nilai": 0.4015716300624622
+      },
+      {
+        "label": "Hanung Bramantyo",
+        "peran": "keduanya",
+        "nilai": 0.39923878205128205
+      },
+      {
+        "label": "Anggy Umbara",
+        "peran": "sutradara",
+        "nilai": 0.39732854864433814
+      },
+      {
+        "label": "Rizal Mantovani",
+        "peran": "sutradara",
+        "nilai": 0.3970119521912351
+      },
+      {
+        "label": "Verdi Solaiman",
+        "peran": "keduanya",
+        "nilai": 0.3955934894799524
       },
       {
         "label": "Vino G. Bastian",
         "peran": "pemeran",
-        "nilai": 0.3979938271604938
+        "nilai": 0.3950445986124876
       },
       {
-        "label": "Rizal Mantovani",
-        "peran": "sutradara",
-        "nilai": 0.39646425826287474
-      },
-      {
-        "label": "Guntur Soeharjanto",
-        "peran": "sutradara",
-        "nilai": 0.39512793013635666
-      }
-    ],
-    "betweenness": [
-      {
-        "label": "Reza Rahadian",
+        "label": "Lukman Sardi",
         "peran": "keduanya",
-        "nilai": 0.03287971096040666
-      },
-      {
-        "label": "Nayato Fio Nuala",
-        "peran": "sutradara",
-        "nilai": 0.03265810238366887
+        "nilai": 0.394888052308302
       },
       {
         "label": "Tio Pakusadewo",
         "peran": "keduanya",
-        "nilai": 0.030885918479765614
+        "nilai": 0.39348469891411647
+      }
+    ],
+    "betweenness": [
+      {
+        "label": "Cut Mini Theo",
+        "peran": "pemeran",
+        "nilai": 0.029134303162027156
       },
       {
         "label": "Rizal Mantovani",
         "peran": "sutradara",
-        "nilai": 0.029772423574952387
+        "nilai": 0.028476546157197736
       },
       {
-        "label": "Ray Sahetapy",
+        "label": "Arswendi Nasution",
         "peran": "pemeran",
-        "nilai": 0.022022071220011076
-      },
-      {
-        "label": "Hanung Bramantyo",
-        "peran": "keduanya",
-        "nilai": 0.019851978107671718
-      },
-      {
-        "label": "Adipati Dolken",
-        "peran": "pemeran",
-        "nilai": 0.019642259297310186
-      },
-      {
-        "label": "Wulan Guritno",
-        "peran": "pemeran",
-        "nilai": 0.01956330228332301
+        "nilai": 0.026435730343765517
       },
       {
         "label": "Monty Tiwa",
         "peran": "sutradara",
-        "nilai": 0.019189388769413878
+        "nilai": 0.02406714956790741
       },
       {
-        "label": "Guntur Soeharjanto",
-        "peran": "sutradara",
-        "nilai": 0.019098486835136375
+        "label": "Donny Damara",
+        "peran": "pemeran",
+        "nilai": 0.021877756336632637
+      },
+      {
+        "label": "Putri Ayudya",
+        "peran": "pemeran",
+        "nilai": 0.02177379642959744
+      },
+      {
+        "label": "Tio Pakusadewo",
+        "peran": "keduanya",
+        "nilai": 0.020884016282297697
+      },
+      {
+        "label": "Reza Rahadian",
+        "peran": "keduanya",
+        "nilai": 0.020410279881634442
+      },
+      {
+        "label": "Verdi Solaiman",
+        "peran": "keduanya",
+        "nilai": 0.01955219746437481
+      },
+      {
+        "label": "Hanung Bramantyo",
+        "peran": "keduanya",
+        "nilai": 0.019482858228851693
       }
     ],
     "eigenvector": [
       {
         "label": "Reza Rahadian",
         "peran": "keduanya",
-        "nilai": 0.20321751209785455
-      },
-      {
-        "label": "Tio Pakusadewo",
-        "peran": "keduanya",
-        "nilai": 0.14503616167759462
-      },
-      {
-        "label": "Lukman Sardi",
-        "peran": "keduanya",
-        "nilai": 0.14003722279321307
+        "nilai": 0.1652028217185708
       },
       {
         "label": "Hanung Bramantyo",
         "peran": "keduanya",
-        "nilai": 0.13699410131204937
-      },
-      {
-        "label": "Acha Septriasa",
-        "peran": "keduanya",
-        "nilai": 0.1319378277731885
-      },
-      {
-        "label": "Monty Tiwa",
-        "peran": "sutradara",
-        "nilai": 0.12969089337725415
-      },
-      {
-        "label": "Vino G. Bastian",
-        "peran": "pemeran",
-        "nilai": 0.1258129657479788
-      },
-      {
-        "label": "Donny Damara",
-        "peran": "pemeran",
-        "nilai": 0.11868331210249206
-      },
-      {
-        "label": "Adipati Dolken",
-        "peran": "pemeran",
-        "nilai": 0.11713164801982555
+        "nilai": 0.13050938384281038
       },
       {
         "label": "Anggy Umbara",
         "peran": "sutradara",
-        "nilai": 0.10975026216814664
+        "nilai": 0.12282176276139167
+      },
+      {
+        "label": "Monty Tiwa",
+        "peran": "sutradara",
+        "nilai": 0.12222961190991997
+      },
+      {
+        "label": "Lukman Sardi",
+        "peran": "keduanya",
+        "nilai": 0.12082116052898514
+      },
+      {
+        "label": "Donny Damara",
+        "peran": "pemeran",
+        "nilai": 0.12025847925099166
+      },
+      {
+        "label": "Vino G. Bastian",
+        "peran": "pemeran",
+        "nilai": 0.11563679226429165
+      },
+      {
+        "label": "Marthino Lio",
+        "peran": "pemeran",
+        "nilai": 0.10929291206156548
+      },
+      {
+        "label": "Acha Septriasa",
+        "peran": "pemeran",
+        "nilai": 0.10892525294077415
+      },
+      {
+        "label": "Verdi Solaiman",
+        "peran": "keduanya",
+        "nilai": 0.10853026813131388
       }
     ]
   },
   "degree_vs_betweenness": {
-    "spearman_rho": 0.8800652404588448,
+    "spearman_rho": 0.8697061819413608,
     "irisan_top10": [
-      "Adipati Dolken",
+      "Donny Damara",
       "Hanung Bramantyo",
       "Monty Tiwa",
-      "Nayato Fio Nuala",
       "Reza Rahadian",
       "Rizal Mantovani",
-      "Tio Pakusadewo"
+      "Tio Pakusadewo",
+      "Verdi Solaiman"
     ]
   },
   "louvain": {
-    "Q": 0.4548403170805783,
-    "jumlah_komunitas": 78,
+    "Q": 0.45203407605892243,
+    "jumlah_komunitas": 67,
     "ukuran_10_terbesar": [
-      368,
-      252,
-      239,
-      234,
-      233,
-      174,
-      150,
-      112,
-      98,
-      95
+      256,
+      199,
+      132,
+      126,
+      124,
+      119,
+      110,
+      97,
+      87,
+      83
     ],
-    "stabilitas_Q_mean": 0.45546864985554814,
-    "stabilitas_Q_std": 0.00427495766979508,
-    "stabilitas_NMI_mean": 0.5752283940210832
+    "stabilitas_Q_mean": 0.45063019366662227,
+    "stabilitas_Q_std": 0.002826566766182286,
+    "stabilitas_NMI_mean": 0.5980441569783597
   },
   "karakter_komunitas": [
     {
-      "komunitas": 58,
-      "ukuran": 368,
-      "persen": 0.1324217344368478,
-      "studio_dominan": "MD Pictures (65); 786 Production (9); Digital Film Media (9)",
-      "porsi_studio_teratas": 0.1766304347826087,
-      "sutradara_dominan": "Nayato Fio Nuala; Chiska Doppert; Maxime Bouttier",
-      "pemeran_sentral": "Ajun Perwira; Zacky Zimah; Nikita Mirzani",
-      "median_tahun_pertama": 2013.0,
-      "densitas_internal": 0.021206018244283854
+      "komunitas": 1,
+      "ukuran": 256,
+      "persen": 0.12030075187969924,
+      "studio_dominan": "Visinema Pictures (20); MD Pictures (17); Falcon Pictures (16)",
+      "porsi_studio_teratas": 0.078125,
+      "sutradara_dominan": "Reza Rahadian; Hanung Bramantyo; Ernest Prakasa",
+      "pemeran_sentral": "Rio Dewanto; Dion Wiyoko; Sheila Dara Aisha",
+      "median_tahun_pertama": 2018.0,
+      "densitas_internal": 0.0389093137254902
+    },
+    {
+      "komunitas": 0,
+      "ukuran": 199,
+      "persen": 0.09351503759398497,
+      "studio_dominan": "MD Pictures (13); Visinema Pictures (8); Mahakarya Pictures (8)",
+      "porsi_studio_teratas": 0.06532663316582915,
+      "sutradara_dominan": "Bobby Prasetyo; Arief Malinmudo; Adriyanto Dewo",
+      "pemeran_sentral": "Jourdy Pranata; Marthino Lio; Wafda Saifan",
+      "median_tahun_pertama": 2020.0,
+      "densitas_internal": 0.034160702502411044
+    },
+    {
+      "komunitas": 28,
+      "ukuran": 132,
+      "persen": 0.06203007518796992,
+      "studio_dominan": "MD Pictures (29); Kharisma Starvision Plus (10); Screenplay Films (8)",
+      "porsi_studio_teratas": 0.2196969696969697,
+      "sutradara_dominan": "Fajar Bustomi; Monty Tiwa; Awi Suryadi",
+      "pemeran_sentral": "Angga Yunanda; Prilly Latuconsina; Amanda Rawles",
+      "median_tahun_pertama": 2019.0,
+      "densitas_internal": 0.06800832755031229
+    },
+    {
+      "komunitas": 6,
+      "ukuran": 126,
+      "persen": 0.05921052631578947,
+      "studio_dominan": "Triple A Films (12); Limaenam Films (6); Bosan Berisik Lab (6)",
+      "porsi_studio_teratas": 0.09523809523809523,
+      "sutradara_dominan": "Garin Nugroho; Muhammad Yusuf; Erwin Arnada",
+      "pemeran_sentral": "Putri Ayudya; Prisia Nasution; Gandhi Fernando",
+      "median_tahun_pertama": 2018.0,
+      "densitas_internal": 0.052444444444444446
     },
     {
       "komunitas": 30,
-      "ukuran": 252,
-      "persen": 0.0906801007556675,
-      "studio_dominan": "MD Pictures (29); KlikFilm Productions (9); Pichouse Films (9)",
-      "porsi_studio_teratas": 0.11507936507936507,
-      "sutradara_dominan": "Fajar Bustomi; Rizal Mantovani; Awi Suryadi",
-      "pemeran_sentral": "Angga Yunanda; Marthino Lio; Jefri Nichol",
-      "median_tahun_pertama": 2018.0,
-      "densitas_internal": 0.02871055460696895
+      "ukuran": 124,
+      "persen": 0.05827067669172932,
+      "studio_dominan": "MNC Pictures (15); Bedasinema (12); Warna Pictures (10)",
+      "porsi_studio_teratas": 0.12096774193548387,
+      "sutradara_dominan": "Jastis Arimba; Hadrah Daeng Ratu; Yuda Kurniawan",
+      "pemeran_sentral": "Hamas Syahid; Fauzi Baadilla; Amna Shahab",
+      "median_tahun_pertama": 2019.0,
+      "densitas_internal": 0.052976658798846055
     },
     {
-      "komunitas": 10,
-      "ukuran": 239,
-      "persen": 0.086002159050018,
-      "studio_dominan": "Starvision Plus (20); MD Pictures (15); Falcon Pictures (11)",
-      "porsi_studio_teratas": 0.08368200836820083,
-      "sutradara_dominan": "Anggy Umbara; Fajar Nugros; Acha Septriasa",
-      "pemeran_sentral": "Anggika Bölsterli; Brandon Salim; Morgan Oey",
-      "median_tahun_pertama": 2016.0,
-      "densitas_internal": 0.03322667979325621
+      "komunitas": 7,
+      "ukuran": 119,
+      "persen": 0.05592105263157895,
+      "studio_dominan": "FMM Studios (10); Archipelago Pictures (8); MD Pictures (8)",
+      "porsi_studio_teratas": 0.08403361344537816,
+      "sutradara_dominan": "Estelle Linden; Ubay Fox; Arie Azis",
+      "pemeran_sentral": "Arnold Leonard; Rory Asyari; Agus Kuncoro",
+      "median_tahun_pertama": 2019.0,
+      "densitas_internal": 0.049280729240848885
     },
     {
-      "komunitas": 23,
-      "ukuran": 234,
-      "persen": 0.08420295070169126,
-      "studio_dominan": "Kharisma Starvision Plus (11); Archipelago Pictures (8); Afici Entertainment (6)",
-      "porsi_studio_teratas": 0.04700854700854701,
-      "sutradara_dominan": "Lukman Sardi; Verdi Solaiman; Azhar Kinoi Lubis",
-      "pemeran_sentral": "Teuku Rifnu Wikana; Marsha Timothy; Ringgo Agus Rahman",
-      "median_tahun_pertama": 2015.0,
-      "densitas_internal": 0.02985950625435604
-    },
-    {
-      "komunitas": 22,
-      "ukuran": 233,
-      "persen": 0.08384310903202591,
-      "studio_dominan": "Falcon Pictures (21); Visinema Pictures (13); Rapi Films (11)",
-      "porsi_studio_teratas": 0.09012875536480687,
-      "sutradara_dominan": "Reza Rahadian; Hanung Bramantyo; Joko Anwar",
-      "pemeran_sentral": "Rio Dewanto; Ario Bayu; Dion Wiyoko",
-      "median_tahun_pertama": 2015.0,
-      "densitas_internal": 0.03603670267870357
-    },
-    {
-      "komunitas": 20,
-      "ukuran": 174,
-      "persen": 0.06261245052177042,
-      "studio_dominan": "Falcon Pictures (42); Hitmaker Studios (13); Time International Films (5)",
-      "porsi_studio_teratas": 0.2413793103448276,
-      "sutradara_dominan": "Rako Prijanto; Tora Sudiro; Herwin Novianto",
-      "pemeran_sentral": "Adipati Dolken; Indro; Vino G. Bastian",
-      "median_tahun_pertama": 2015.0,
-      "densitas_internal": 0.03913361238455917
-    },
-    {
-      "komunitas": 42,
-      "ukuran": 150,
-      "persen": 0.05397625044980209,
-      "studio_dominan": "Triple A Films (11); Sedap Films (9); Lola Amaria Production (7)",
-      "porsi_studio_teratas": 0.07333333333333333,
-      "sutradara_dominan": "Billy Christian; Lola Amaria; Chairun Nissa",
-      "pemeran_sentral": "Ray Sahetapy; Ence Bagus; Gesata Stella",
-      "median_tahun_pertama": 2014.0,
-      "densitas_internal": 0.04277404921700224
-    },
-    {
-      "komunitas": 34,
-      "ukuran": 112,
-      "persen": 0.04030226700251889,
-      "studio_dominan": "K2K Production (16); Falcon Pictures (8); Starvision Plus (6)",
-      "porsi_studio_teratas": 0.14285714285714285,
-      "sutradara_dominan": "Aditya Gumay; Wishnu Kuncoro; Rano Karno",
-      "pemeran_sentral": "Mandra; Maudy Koesnaedi; Anisa Rahma",
-      "median_tahun_pertama": 2014.0,
-      "densitas_internal": 0.0472972972972973
-    },
-    {
-      "komunitas": 4,
-      "ukuran": 98,
-      "persen": 0.03526448362720403,
-      "studio_dominan": "Aenigma Picture (8); Finisia Production (nama sebelumnya Makkita Cinema Production) (7); Bosan Berisik Lab (7)",
-      "porsi_studio_teratas": 0.08163265306122448,
-      "sutradara_dominan": "Joel Fadly; Achmad Romie; Andra Fembrianto",
-      "pemeran_sentral": "Gandhi Fernando; Putri Ayudya; Dhea Ananda",
+      "komunitas": 61,
+      "ukuran": 110,
+      "persen": 0.05169172932330827,
+      "studio_dominan": "Bejo Production (7); 786 Production (6); Gritte Agatha (5)",
+      "porsi_studio_teratas": 0.06363636363636363,
+      "sutradara_dominan": "Rudi Soedjarwo; Atta Halilintar; Danial Rifki",
+      "pemeran_sentral": "Ray Sahetapy; Mikha Tambayong; Elyzia Mulachela",
       "median_tahun_pertama": 2017.0,
-      "densitas_internal": 0.05722701451714707
+      "densitas_internal": 0.04720600500417014
     },
     {
-      "komunitas": 46,
-      "ukuran": 95,
-      "persen": 0.034184958618207986,
-      "studio_dominan": "Warna Pictures (8); MNC Pictures (7); MD Pictures (6)",
-      "porsi_studio_teratas": 0.08421052631578947,
-      "sutradara_dominan": "Jastis Arimba; Benni Setiawan; Charles Gozali",
-      "pemeran_sentral": "Arbani Yasiz; Erick Estrada; David John Schaap",
-      "median_tahun_pertama": 2016.0,
-      "densitas_internal": 0.0593505039193729
+      "komunitas": 26,
+      "ukuran": 97,
+      "persen": 0.045582706766917294,
+      "studio_dominan": "Falcon Pictures (45); MD Pictures (12); DCU Production (12)",
+      "porsi_studio_teratas": 0.4639175257731959,
+      "sutradara_dominan": "Rako Prijanto; Herwin Novianto; Tora Sudiro",
+      "pemeran_sentral": "Indro; Adipati Dolken; Indra Jegel",
+      "median_tahun_pertama": 2019.0,
+      "densitas_internal": 0.07860824742268041
+    },
+    {
+      "komunitas": 16,
+      "ukuran": 87,
+      "persen": 0.04088345864661654,
+      "studio_dominan": "Falcon Pictures (15); Aenigma Picture (10); Applecross Productions (7)",
+      "porsi_studio_teratas": 0.1724137931034483,
+      "sutradara_dominan": "Indra Gunawan; Rano Karno; Bambang Drias",
+      "pemeran_sentral": "Cut Meyriska; Mandra; Maudy Koesnaedi",
+      "median_tahun_pertama": 2018.0,
+      "densitas_internal": 0.06522320235231222
+    },
+    {
+      "komunitas": 33,
+      "ukuran": 83,
+      "persen": 0.03900375939849624,
+      "studio_dominan": "MD Pictures (8); Dua Private Limited (7); Lingkar Pictures (5)",
+      "porsi_studio_teratas": 0.0963855421686747,
+      "sutradara_dominan": "Nayato Fio Nuala; Maxime Bouttier; M. Ainun Ridho",
+      "pemeran_sentral": "Roy Marten; Bisma Karisma; Irsyadillah",
+      "median_tahun_pertama": 2018.0,
+      "densitas_internal": 0.06993828974434323
     }
   ],
   "studio_vs_sutradara": [
     {
       "pelabelan": "studio_utama",
-      "jumlah_label_unik": 414,
-      "simpul_teruji": 2234,
-      "NMI_vs_Louvain": 0.4694872068905055,
-      "ARI_vs_Louvain": 0.05048326496276009
+      "jumlah_label_unik": 334,
+      "simpul_teruji": 1880,
+      "NMI_vs_Louvain": 0.49342943135594963,
+      "ARI_vs_Louvain": 0.05768961919409231
     },
     {
       "pelabelan": "sutradara_terdekat",
-      "jumlah_label_unik": 522,
-      "simpul_teruji": 2577,
-      "NMI_vs_Louvain": 0.5213241730209497,
-      "ARI_vs_Louvain": 0.05992256503495362
+      "jumlah_label_unik": 382,
+      "simpul_teruji": 1989,
+      "NMI_vs_Louvain": 0.5457827717427992,
+      "ARI_vs_Louvain": 0.06428181145319976
     }
   ],
   "girvan_newman": [
     {
-      "sampel": "LCC tahun 2015",
-      "simpul": 305,
-      "sisi": 948,
-      "GN_komunitas_terbaik": 17,
-      "GN_Q_terbaik": 0.7641823816,
-      "Louvain_komunitas": 15,
-      "Louvain_Q": 0.7688779656,
-      "NMI_GN_vs_Louvain": 0.8881603165,
-      "ARI_GN_vs_Louvain": 0.7546183526,
-      "waktu_GN_detik": 10.9655296803
+      "sampel": "LCC tahun 2019",
+      "simpul": 443,
+      "sisi": 1661,
+      "GN_komunitas_terbaik": 21,
+      "GN_Q_terbaik": 0.7102731851,
+      "Louvain_komunitas": 17,
+      "Louvain_Q": 0.7200229385,
+      "NMI_GN_vs_Louvain": 0.742745355,
+      "ARI_GN_vs_Louvain": 0.4903386423,
+      "waktu_GN_detik": 141.0992264748
     },
     {
       "sampel": "LCC tahun 2020",
-      "simpul": 96,
-      "sisi": 269,
-      "GN_komunitas_terbaik": 9,
-      "GN_Q_terbaik": 0.759826449,
-      "Louvain_komunitas": 9,
-      "Louvain_Q": 0.7656520329,
-      "NMI_GN_vs_Louvain": 0.9397071801,
-      "ARI_GN_vs_Louvain": 0.8809891472,
-      "waktu_GN_detik": 0.3093299866
+      "simpul": 208,
+      "sisi": 705,
+      "GN_komunitas_terbaik": 13,
+      "GN_Q_terbaik": 0.8470590693,
+      "Louvain_komunitas": 13,
+      "Louvain_Q": 0.8487062372,
+      "NMI_GN_vs_Louvain": 0.9563715164,
+      "ARI_GN_vs_Louvain": 0.9073347265,
+      "waktu_GN_detik": 5.5492925644
     },
     {
       "sampel": "LCC tahun 2025",
-      "simpul": 384,
-      "sisi": 1316,
-      "GN_komunitas_terbaik": 18,
-      "GN_Q_terbaik": 0.7072292523,
-      "Louvain_komunitas": 15,
-      "Louvain_Q": 0.7188077997,
-      "NMI_GN_vs_Louvain": 0.814119928,
-      "ARI_GN_vs_Louvain": 0.645420026,
-      "waktu_GN_detik": 38.9997110367
+      "simpul": 403,
+      "sisi": 1489,
+      "GN_komunitas_terbaik": 16,
+      "GN_Q_terbaik": 0.7028554359,
+      "Louvain_komunitas": 16,
+      "Louvain_Q": 0.7160542761,
+      "NMI_GN_vs_Louvain": 0.7990434585,
+      "ARI_GN_vs_Louvain": 0.644388287,
+      "waktu_GN_detik": 130.0880453587
     }
   ],
   "figur_jembatan": [
     {
-      "label": "Baby Margaretha",
+      "label": "Vonny Anggraini",
       "peran": "pemeran",
-      "rank_degree": 184,
-      "rank_betweenness": 29,
-      "komunitas_tetangga": 5
+      "rank_degree": 487,
+      "rank_betweenness": 22,
+      "komunitas_tetangga": 7
     },
     {
-      "label": "Julia Perez",
-      "peran": "keduanya",
-      "rank_degree": 59,
-      "rank_betweenness": 12,
-      "komunitas_tetangga": 9
-    },
-    {
-      "label": "Ray Sahetapy",
-      "peran": "pemeran",
-      "rank_degree": 18,
-      "rank_betweenness": 5,
-      "komunitas_tetangga": 12
-    },
-    {
-      "label": "Nayato Fio Nuala",
+      "label": "Darwin Mahesa",
       "peran": "sutradara",
-      "rank_degree": 7,
-      "rank_betweenness": 2,
-      "komunitas_tetangga": 15
+      "rank_degree": 354,
+      "rank_betweenness": 17,
+      "komunitas_tetangga": 2
     },
     {
-      "label": "Roy Marten",
+      "label": "Arswendi Nasution",
       "peran": "pemeran",
-      "rank_degree": 63,
-      "rank_betweenness": 27,
-      "komunitas_tetangga": 11
-    },
-    {
-      "label": "Kimberly Ryder",
-      "peran": "pemeran",
-      "rank_degree": 22,
-      "rank_betweenness": 11,
+      "rank_degree": 52,
+      "rank_betweenness": 3,
       "komunitas_tetangga": 14
-    },
-    {
-      "label": "Wulan Guritno",
-      "peran": "pemeran",
-      "rank_degree": 16,
-      "rank_betweenness": 8,
-      "komunitas_tetangga": 16
-    },
-    {
-      "label": "Maxime Bouttier",
-      "peran": "keduanya",
-      "rank_degree": 37,
-      "rank_betweenness": 24,
-      "komunitas_tetangga": 12
-    },
-    {
-      "label": "Chiska Doppert",
-      "peran": "sutradara",
-      "rank_degree": 20,
-      "rank_betweenness": 14,
-      "komunitas_tetangga": 5
     },
     {
       "label": "Cut Mini Theo",
       "peran": "pemeran",
-      "rank_degree": 29,
-      "rank_betweenness": 22,
+      "rank_degree": 12,
+      "rank_betweenness": 1,
+      "komunitas_tetangga": 19
+    },
+    {
+      "label": "Epy Kusnandar",
+      "peran": "pemeran",
+      "rank_degree": 158,
+      "rank_betweenness": 25,
+      "komunitas_tetangga": 11
+    },
+    {
+      "label": "Roy Marten",
+      "peran": "pemeran",
+      "rank_degree": 70,
+      "rank_betweenness": 21,
+      "komunitas_tetangga": 15
+    },
+    {
+      "label": "Ray Sahetapy",
+      "peran": "pemeran",
+      "rank_degree": 47,
+      "rank_betweenness": 16,
       "komunitas_tetangga": 12
+    },
+    {
+      "label": "Jajang C. Noer",
+      "peran": "pemeran",
+      "rank_degree": 33,
+      "rank_betweenness": 14,
+      "komunitas_tetangga": 13
+    },
+    {
+      "label": "Prisia Nasution",
+      "peran": "pemeran",
+      "rank_degree": 63,
+      "rank_betweenness": 28,
+      "komunitas_tetangga": 15
+    },
+    {
+      "label": "Aghniny Haque",
+      "peran": "pemeran",
+      "rank_degree": 58,
+      "rank_betweenness": 26,
+      "komunitas_tetangga": 15
     }
   ],
   "per_periode": [
     {
-      "periode": "2011-2015",
-      "film": 481,
-      "simpul": 1322,
-      "sisi": 5807,
-      "density": 0.0066503967,
-      "derajat_rata2": 8.7851739788,
-      "komponen": 28,
-      "lcc_persen": 0.9054462935,
-      "diameter_lcc": 7,
-      "apl_lcc": 3.6681810435,
-      "clustering_rata2": 0.7749762091,
-      "modularity_louvain": 0.6090536726,
-      "komunitas_louvain": 47,
+      "periode": "sebelum_pandemi (2016-2019)",
+      "film": 474,
+      "simpul": 1291,
+      "sisi": 6174,
+      "density": 0.0074144795,
+      "derajat_rata2": 9.5646785438,
+      "komponen": 38,
+      "lcc_persen": 0.8938807126,
+      "diameter_lcc": 9,
+      "apl_lcc": 3.6993901825,
+      "clustering_rata2": 0.7627203739,
+      "modularity_louvain": 0.5836360286,
+      "komunitas_louvain": 57,
       "komunitas_ukuran_ge10": 21,
-      "rata2_bobot_sisi": 1.0526950232,
-      "top5_betweenness": "Nayato Fio Nuala (0.080); Reza Rahadian (0.055); Kimberly Ryder (0.049); Chiska Doppert (0.046); Ray Sahetapy (0.039)"
+      "rata2_bobot_sisi": 1.0558794947,
+      "top5_betweenness": "Ray Sahetapy (0.041); Roy Marten (0.035); Monty Tiwa (0.033); Prisia Nasution (0.032); Cut Mini Theo (0.031)"
     },
     {
-      "periode": "2016-2020",
-      "film": 538,
-      "simpul": 1295,
-      "sisi": 5537,
-      "density": 0.0066084632,
-      "derajat_rata2": 8.5513513514,
-      "komponen": 45,
-      "lcc_persen": 0.8810810811,
-      "diameter_lcc": 10,
-      "apl_lcc": 3.8266540585,
-      "clustering_rata2": 0.745634864,
-      "modularity_louvain": 0.582281995,
-      "komunitas_louvain": 62,
-      "komunitas_ukuran_ge10": 20,
-      "rata2_bobot_sisi": 1.0577930287,
-      "top5_betweenness": "Monty Tiwa (0.039); Reza Rahadian (0.036); Cut Mini Theo (0.033); Prisia Nasution (0.031); Rizal Mantovani (0.030)"
+      "periode": "selama_pandemi (2020-2021)",
+      "film": 178,
+      "simpul": 671,
+      "sisi": 2370,
+      "density": 0.0105434081,
+      "derajat_rata2": 7.0640834575,
+      "komponen": 28,
+      "lcc_persen": 0.825633383,
+      "diameter_lcc": 8,
+      "apl_lcc": 4.1114498534,
+      "clustering_rata2": 0.8331189941,
+      "modularity_louvain": 0.7616294438,
+      "komunitas_louvain": 43,
+      "komunitas_ukuran_ge10": 16,
+      "rata2_bobot_sisi": 1.0240506329,
+      "top5_betweenness": "Jerome Kurnia (0.057); Dea Panendra (0.055); Donny Damara (0.052); Verdi Solaiman (0.044); Kevin Ardilova (0.041)"
     },
     {
-      "periode": "2021-2025",
-      "film": 552,
-      "simpul": 1212,
-      "sisi": 5832,
-      "density": 0.0079469549,
-      "derajat_rata2": 9.6237623762,
-      "komponen": 30,
-      "lcc_persen": 0.8721122112,
+      "periode": "sesudah_pandemi (2022-2025)",
+      "film": 440,
+      "simpul": 1064,
+      "sisi": 5306,
+      "density": 0.0093825816,
+      "derajat_rata2": 9.9736842105,
+      "komponen": 25,
+      "lcc_persen": 0.8937969925,
       "diameter_lcc": 7,
-      "apl_lcc": 3.4516373527,
-      "clustering_rata2": 0.7176637091,
-      "modularity_louvain": 0.5215569965,
-      "komunitas_louvain": 45,
-      "komunitas_ukuran_ge10": 18,
-      "rata2_bobot_sisi": 1.0533264746,
-      "top5_betweenness": "Anggy Umbara (0.031); Rizal Mantovani (0.027); Vino G. Bastian (0.026); Aghniny Haque (0.025); Hanung Bramantyo (0.025)"
+      "apl_lcc": 3.4282937628,
+      "clustering_rata2": 0.7209901939,
+      "modularity_louvain": 0.5365930344,
+      "komunitas_louvain": 39,
+      "komunitas_ukuran_ge10": 16,
+      "rata2_bobot_sisi": 1.0484357331,
+      "top5_betweenness": "Aghniny Haque (0.038); Rizal Mantovani (0.035); Azhar Kinoi Lubis (0.028); Vino G. Bastian (0.025); Marthino Lio (0.023)"
     }
   ]
 }
