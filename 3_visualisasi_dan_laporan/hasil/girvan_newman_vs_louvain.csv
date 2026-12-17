@@ -1,0 +1,4 @@
+tahun,simpul_komponen_terbesar,sisi_komponen_terbesar,komunitas_louvain,modularity_louvain,komunitas_girvan_newman,modularity_girvan_newman,nmi
+2019,443,1661,16,0.7207,21,0.7103,0.7227
+2020,208,705,14,0.8468,13,0.8471,0.9505
+2025,403,1489,16,0.719,16,0.7029,0.7495

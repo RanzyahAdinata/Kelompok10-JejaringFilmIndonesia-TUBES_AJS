@@ -1,0 +1,108 @@
+{
+  "statistik_awal": {
+    "Jumlah simpul (nodes)": 2128.0,
+    "Jumlah sisi (edges)": 13455.0,
+    "Density": 0.005945,
+    "Derajat rata-rata": 12.6457,
+    "Jumlah komponen terhubung": 44.0,
+    "Ukuran komponen terbesar (simpul)": 1994.0,
+    "Porsi komponen terbesar (%)": 93.7,
+    "Diameter komponen terbesar": 9.0
+  },
+  "komunitas_louvain": {
+    "jumlah_komunitas": 67,
+    "modularity": 0.452,
+    "uji_kestabilan": {
+      "seeds": [
+        42,
+        7,
+        123
+      ],
+      "modularity_per_seed": [
+        0.452,
+        0.4466,
+        0.4509
+      ],
+      "nmi_rata_rata": 0.6092
+    }
+  },
+  "perbandingan_girvan_newman": [
+    {
+      "tahun": 2019,
+      "simpul_komponen_terbesar": 443,
+      "sisi_komponen_terbesar": 1661,
+      "komunitas_louvain": 16,
+      "modularity_louvain": 0.7207,
+      "komunitas_girvan_newman": 21,
+      "modularity_girvan_newman": 0.7103,
+      "nmi": 0.7227
+    },
+    {
+      "tahun": 2020,
+      "simpul_komponen_terbesar": 208,
+      "sisi_komponen_terbesar": 705,
+      "komunitas_louvain": 14,
+      "modularity_louvain": 0.8468,
+      "komunitas_girvan_newman": 13,
+      "modularity_girvan_newman": 0.8471,
+      "nmi": 0.9505
+    },
+    {
+      "tahun": 2025,
+      "simpul_komponen_terbesar": 403,
+      "sisi_komponen_terbesar": 1489,
+      "komunitas_louvain": 16,
+      "modularity_louvain": 0.719,
+      "komunitas_girvan_newman": 16,
+      "modularity_girvan_newman": 0.7029,
+      "nmi": 0.7495
+    }
+  ],
+  "antarperiode": [
+    {
+      "periode": "sebelum_pandemi (2016-2019)",
+      "simpul": 1291,
+      "sisi": 6174,
+      "density": 0.007414479491290329,
+      "derajat_rata_rata": 9.564678543764524,
+      "jumlah_komponen": 38,
+      "persen_komponen_terbesar": 89.38807126258715,
+      "diameter": 9,
+      "rata_rata_panjang_lintasan": 3.6993901824943145,
+      "clustering_rata_rata": 0.7627203738805056,
+      "modularity": 0.5836360285995171,
+      "jumlah_komunitas": 57,
+      "lima_betweenness_teratas": "Ray Sahetapy (0.041); Roy Marten (0.035); Monty Tiwa (0.033); Prisia Nasution (0.032); Cut Mini Theo (0.031)"
+    },
+    {
+      "periode": "selama_pandemi (2020-2021)",
+      "simpul": 671,
+      "sisi": 2370,
+      "density": 0.010543408145561314,
+      "derajat_rata_rata": 7.06408345752608,
+      "jumlah_komponen": 28,
+      "persen_komponen_terbesar": 82.56333830104322,
+      "diameter": 8,
+      "rata_rata_panjang_lintasan": 4.1114498534413535,
+      "clustering_rata_rata": 0.8331189941382194,
+      "modularity": 0.7616294437882842,
+      "jumlah_komunitas": 43,
+      "lima_betweenness_teratas": "Jerome Kurnia (0.057); Dea Panendra (0.055); Donny Damara (0.052); Verdi Solaiman (0.044); Kevin Ardilova (0.041)"
+    },
+    {
+      "periode": "sesudah_pandemi (2022-2025)",
+      "simpul": 1064,
+      "sisi": 5306,
+      "density": 0.009382581571520523,
+      "derajat_rata_rata": 9.973684210526315,
+      "jumlah_komponen": 25,
+      "persen_komponen_terbesar": 89.3796992481203,
+      "diameter": 7,
+      "rata_rata_panjang_lintasan": 3.4282937627981624,
+      "clustering_rata_rata": 0.7209901938991292,
+      "modularity": 0.5365930343614588,
+      "jumlah_komunitas": 39,
+      "lima_betweenness_teratas": "Aghniny Haque (0.038); Rizal Mantovani (0.035); Azhar Kinoi Lubis (0.028); Vino G. Bastian (0.025); Marthino Lio (0.023)"
+    }
+  ]
+}
