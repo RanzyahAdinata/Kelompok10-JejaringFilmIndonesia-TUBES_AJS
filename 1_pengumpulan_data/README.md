@@ -8,7 +8,7 @@
 | 2 | Dataset mentah dan catatan kendala | `ambil_data.py` → `hasil/mentah/` |
 | 2 | Prapemrosesan: pembersihan, penyatuan entitas, edge list | `hitung_rata_pemeran.py`, `bersihkan.py`, `bentuk_jaringan.py` |
 | 2 | Draf datasheet | `../datasheet.pdf` (belum) |
-| 3 | Analisis tambahan: perubahan struktur antarperiode | `antarperiode.py`, bagian E di `../notebook.ipynb` |
+| 3 | Analisis struktur dasar, distribusi derajat, *small-world* & *scale-free* (Rumusan Masalah 1) | `struktur.py`, bagian B di `../notebook.ipynb` |
 | 3 | Dataset dan datasheet final, validasi alias manual | `../nodes.csv`, `../edges.csv`, `../metadata.json`, `../datasheet.pdf` |
 
 ## Daftar kode
