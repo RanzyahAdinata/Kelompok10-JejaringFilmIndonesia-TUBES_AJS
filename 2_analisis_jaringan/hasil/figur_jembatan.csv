@@ -1,0 +1,11 @@
+id,label,peran,jumlah_rekan,betweenness,rank_degree,rank_betweenness,selisih,partisipasi,komunitas_rekan,simpul_terputus,porsi_cabang,jenis
+wiki:hans_de_kraker,Hans de Kraker,pemeran,14,0.011577981594259755,512,36,476,0.7959183673469388,7,13,0.983274855223727,gerbang cabang
+wiki:vonny_anggraini,Vonny Anggraini,pemeran,15,0.01351353299438637,487,22,465,0.7466666666666666,7,15,0.9710640706882773,gerbang cabang
+wiki:chairun_nissa,Chairun Nissa,sutradara,18,0.010533829927540943,407,39,368,0.0,1,12,1.0,gerbang cabang
+wiki:darwin_mahesa,Darwin Mahesa,sutradara,21,0.015322416929492733,354,17,337,0.09070294784580502,2,15,0.8576954162336914,gerbang cabang
+wiki:nayato_fio_nuala,Nayato Fio Nuala,sutradara,24,0.011898830021547607,299,33,266,0.29513888888888884,4,6,0.44314321332075485,penghubung inti
+wiki:epy_kusnandar,Epy Kusnandar,pemeran,36,0.013243536299428883,158,25,133,0.8487654320987654,11,9,0.5963201114666387,gerbang cabang
+wiki:maxime_bouttier,Maxime Bouttier,keduanya,48,0.011404653651718066,89,37,52,0.7873263888888888,13,0,0.0,penghubung inti
+wiki:arswendy_beningswara,Arswendi Nasution,pemeran,58,0.026435730343765517,52,3,49,0.8293697978596908,14,26,0.8556292846175008,gerbang cabang
+wiki:roy_marten,Roy Marten,pemeran,53,0.013927061535603105,70,21,49,0.8216447134211463,15,0,0.0,penghubung inti
+wiki:prisia_nasution,Prisia Nasution,pemeran,55,0.012337253816110977,63,28,35,0.7927272727272727,15,0,0.0,penghubung inti
