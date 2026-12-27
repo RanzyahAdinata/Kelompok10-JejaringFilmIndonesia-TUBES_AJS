@@ -46,11 +46,11 @@ def gambar_alur():
         ("Pengumpulan - ambil_data.py",
          f"{ribu(prapros['judul_unik'])} judul film 2016-2025\n{ribu(prapros['film_ber_infobox'])} film ber-infobox"),
         ("Pembersihan dan etika - ambil_data.py",
-         f"{prapros['judul_disamakan_redirect']} nama disamakan lewat redirect\n"
+         f"{prapros['judul_disamakan_redirect']} nama disamakan mengikuti redirect Wikipedia\n"
          f"{prapros['orang_dikeluarkan_di_bawah_umur']} orang di bawah 19 tahun dikeluarkan"),
-        ("Penyatuan entitas - bersihkan.py",
-         f"{log['id_nama_digabung_ke_wiki']} id nama: digabung ke wiki:\n"
-         f"{len(log['alias_manual_diterapkan'])} alias manual, batas {bs.BATAS_PEMERAN} pemeran per film"),
+        ("Penggabungan nama ganda - bersihkan.py",
+         f"{log['id_nama_digabung_ke_wiki']} nama digabung otomatis\n"
+         f"{len(log['alias_manual_diterapkan'])} nama digabung setelah diperiksa, batas {bs.BATAS_PEMERAN} pemeran per film"),
         ("Pembentukan jaringan - bentuk_jaringan.py",
          f"nodes.csv ({ribu(meta['jumlah_simpul'])} simpul), edges.csv ({ribu(meta['jumlah_sisi'])} sisi)\n"
          "gabungan + 3 periode pandemi"),
