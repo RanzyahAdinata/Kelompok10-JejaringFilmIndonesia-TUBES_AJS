@@ -2,12 +2,12 @@ film,tahun,nama,ada_link,peran,urutan,studio
 13: The Haunted,2018,Rudi Soedjarwo,True,sutradara,1,
 13: The Haunted,2018,Ahmad Al Ghazali,True,pemeran,1,
 13: The Haunted,2018,Valerie Thomas,True,pemeran,2,
-13: The Haunted,2018,Endy Arfian,True,pemeran,3,
+13: The Haunted,2018,[di bawah umur],True,pemeran,3,
 13: The Haunted,2018,Atta Halilintar,True,pemeran,4,
 13: The Haunted,2018,Achmad Megantara,True,pemeran,5,
 13: The Haunted,2018,Mikha Tambayong,True,pemeran,6,
 13: The Haunted,2018,Marsha Aruan,True,pemeran,7,
-13: The Haunted,2018,Stefhanie Zamora Husen,True,pemeran,8,
+13: The Haunted,2018,[di bawah umur],True,pemeran,8,
 13: The Haunted,2018,Mumuk Gomez,True,pemeran,9,
 13: The Haunted,2018,Jeremy Thomas,True,pemeran,10,
 212: The Power of Love,2018,Jastis Arimba,False,sutradara,1,Warna Pictures
@@ -48,7 +48,7 @@ Akhir Kisah Cinta Si Doel,2018,Maudy Koesnaedi,True,pemeran,2,Falcon Pictures
 Akhir Kisah Cinta Si Doel,2018,Cornelia Agatha,True,pemeran,3,Falcon Pictures
 Akhir Kisah Cinta Si Doel,2018,Mandra,True,pemeran,4,Falcon Pictures
 Akhir Kisah Cinta Si Doel,2018,Suti Karno,True,pemeran,5,Falcon Pictures
-Akhir Kisah Cinta Si Doel,2018,Rey Bong,True,pemeran,6,Falcon Pictures
+Akhir Kisah Cinta Si Doel,2018,[di bawah umur],True,pemeran,6,Falcon Pictures
 Akhir Kisah Cinta Si Doel,2018,Aminah Cendrakasih,True,pemeran,7,Falcon Pictures
 Akhir Kisah Cinta Si Doel,2018,Ahmad Zulhoir Mardia,False,pemeran,8,Falcon Pictures
 Alang-Alang Kumitir,2018,Agung Jarkasih,True,sutradara,1,Freeaktivitas (sekarang Bale Films)
@@ -56,9 +56,9 @@ Alang-Alang Kumitir,2018,Muhamad Zaenudin,False,pemeran,1,Freeaktivitas (sekaran
 Alas Pati: Hutan Mati,2018,Jose Poernomo,True,sutradara,1,MD Pictures
 Alas Pati: Hutan Mati,2018,Nikita Willy,True,pemeran,1,MD Pictures
 Alas Pati: Hutan Mati,2018,Jeff Smith,True,pemeran,2,MD Pictures
-Alas Pati: Hutan Mati,2018,Steffi Zamora,True,pemeran,3,MD Pictures
+Alas Pati: Hutan Mati,2018,[di bawah umur],True,pemeran,3,MD Pictures
 Alas Pati: Hutan Mati,2018,Roy Sungkono,True,pemeran,4,MD Pictures
-Alas Pati: Hutan Mati,2018,Naomi Paulinda,True,pemeran,5,MD Pictures
+Alas Pati: Hutan Mati,2018,[di bawah umur],True,pemeran,5,MD Pictures
 Alas Pati: Hutan Mati,2018,Maura Inry Gabrielle,True,pemeran,6,MD Pictures
 Ananta (film),2018,Rizki Balki,False,sutradara,1,MD Pictures
 Ananta (film),2018,Michelle Ziudith,True,pemeran,1,MD Pictures
@@ -67,10 +67,10 @@ Ananta (film),2018,Nino Fernandez,True,pemeran,3,MD Pictures
 Ananta (film),2018,Anjasmara,True,pemeran,4,MD Pictures
 Ananta (film),2018,Nova Eliza,True,pemeran,5,MD Pictures
 Ananta (film),2018,Asri Welas,True,pemeran,6,MD Pictures
-Ananta (film),2018,Jihane Almira,True,pemeran,7,MD Pictures
+Ananta (film),2018,[di bawah umur],True,pemeran,7,MD Pictures
 Ananta (film),2018,Roy Sungkono,True,pemeran,8,MD Pictures
 Ananta (film),2018,Josephine Firmstone,True,pemeran,9,MD Pictures
-Ananta (film),2018,Ciara Nadine Brosnan,True,pemeran,10,MD Pictures
+Ananta (film),2018,[di bawah umur],True,pemeran,10,MD Pictures
 Arini (film),2018,Ismail Basbeth,True,sutradara,1,Max Pictures
 Arini (film),2018,Aura Kasih,True,pemeran,1,Max Pictures
 Arini (film),2018,Morgan Oey,True,pemeran,2,Max Pictures
@@ -82,7 +82,7 @@ Arumi (film),2018,Nadira Maharani,True,pemeran,4,
 Arumi (film),2018,Rizka Maharani,True,pemeran,5,
 Arumi (film),2018,Melvionita,True,pemeran,6,
 Arumi (film),2018,Vannie Hasan,True,pemeran,7,
-Arumi (film),2018,Amara Sophie,True,pemeran,8,
+Arumi (film),2018,[di bawah umur],True,pemeran,8,
 Aruna & Lidahnya (film),2018,Edwin,True,sutradara,1,Palari Films
 Aruna & Lidahnya (film),2018,Dian Sastrowardoyo,True,pemeran,1,Palari Films
 Aruna & Lidahnya (film),2018,Nicholas Saputra,True,pemeran,2,Palari Films
@@ -100,7 +100,7 @@ Arwah Tumbal Nyai: Part Arwah,2018,Dewi Perssik,True,pemeran,8,RA Pictures
 Arwah Tumbal Nyai: Part Arwah,2018,Ayu Ting Ting,True,pemeran,9,RA Pictures
 Asal Kau Bahagia (film),2018,Rako Prijanto,True,sutradara,1,Falcon Pictures
 Asal Kau Bahagia (film),2018,Aliando Syarief,True,pemeran,1,Falcon Pictures
-Asal Kau Bahagia (film),2018,Aurora Ribero,True,pemeran,2,Falcon Pictures
+Asal Kau Bahagia (film),2018,[di bawah umur],True,pemeran,2,Falcon Pictures
 Asal Kau Bahagia (film),2018,Teuku Rassya,True,pemeran,3,Falcon Pictures
 Asih,2018,Awi Suryadi,True,sutradara,1,MD Pictures
 Asih,2018,Shareefa Daanish,True,pemeran,1,MD Pictures
@@ -139,11 +139,11 @@ Benyamin Biang Kerok (film 2018),2018,Meriam Bellina,True,pemeran,3,
 Benyamin Biang Kerok (film 2018),2018,Delia Husein,True,pemeran,4,
 Bisikan Iblis,2018,Hanny R. Saputra,True,sutradara,1,MD Pictures
 Bisikan Iblis,2018,Amanda Manopo,True,pemeran,1,MD Pictures
-Bisikan Iblis,2018,Rebecca Klopper,True,pemeran,2,MD Pictures
-Bisikan Iblis,2018,Zoe Abbas Jackson,True,pemeran,3,MD Pictures
+Bisikan Iblis,2018,[di bawah umur],True,pemeran,2,MD Pictures
+Bisikan Iblis,2018,[di bawah umur],True,pemeran,3,MD Pictures
 Bisikan Iblis,2018,Andira Hadley,True,pemeran,4,MD Pictures
-Bisikan Iblis,2018,Nicole Parham Adelaide,True,pemeran,5,MD Pictures
-Bisikan Iblis,2018,Ratu Sofya,True,pemeran,6,MD Pictures
+Bisikan Iblis,2018,[di bawah umur],True,pemeran,5,MD Pictures
+Bisikan Iblis,2018,[di bawah umur],True,pemeran,6,MD Pictures
 Bisikan Iblis,2018,Ayu Dyah Pasha,True,pemeran,7,MD Pictures
 Bluebell,2018,Muhammad Yusuf,False,sutradara,1,Ratson Pictures
 Bluebell,2018,Regina Rengganis,True,pemeran,1,Ratson Pictures
@@ -151,7 +151,7 @@ Bluebell,2018,Qausar Harta Yudana,True,pemeran,2,Ratson Pictures
 Bluebell,2018,Ncess Nabati,True,pemeran,3,Ratson Pictures
 Bluebell,2018,Rafael Tan,True,pemeran,4,Ratson Pictures
 Bluebell,2018,Gibran Marten,True,pemeran,5,Ratson Pictures
-Bluebell,2018,Steffi Zamora,True,pemeran,6,Ratson Pictures
+Bluebell,2018,[di bawah umur],True,pemeran,6,Ratson Pictures
 Bluebell,2018,Roy Marten,True,pemeran,7,Ratson Pictures
 Bluebell,2018,Ike Muti,True,pemeran,8,Ratson Pictures
 Bodyguard Ugal-ugalan,2018,Irham Acho Bahtiar,True,sutradara,1,MD Pictures
@@ -187,23 +187,23 @@ Dancing in the Rain,2018,Christine Hakim,True,pemeran,4,Screenplay Films
 Dancing in the Rain,2018,Niniek L. Karim,True,pemeran,5,Screenplay Films
 Danur 2: Maddah,2018,Awi Suryadi,True,sutradara,1,MD Pictures
 Danur 2: Maddah,2018,Prilly Latuconsina,True,pemeran,1,MD Pictures
-Danur 2: Maddah,2018,Sandrinna Michelle,True,pemeran,2,MD Pictures
+Danur 2: Maddah,2018,[di bawah umur],True,pemeran,2,MD Pictures
 Danur 2: Maddah,2018,Shawn Adrian Khulafa,True,pemeran,3,MD Pictures
 Danur 2: Maddah,2018,Sophia Latjuba,True,pemeran,4,MD Pictures
 Danur 2: Maddah,2018,Bucek Depp,True,pemeran,5,MD Pictures
 Danur 2: Maddah,2018,Gama Haritz,False,pemeran,6,MD Pictures
-Danur 2: Maddah,2018,Kevin Bzezovski Taroreh,True,pemeran,7,MD Pictures
+Danur 2: Maddah,2018,[di bawah umur],True,pemeran,7,MD Pictures
 Danur 2: Maddah,2018,Alexander P Bain,False,pemeran,8,MD Pictures
-Danur 2: Maddah,2018,Matthew White,True,pemeran,9,MD Pictures
+Danur 2: Maddah,2018,[di bawah umur],True,pemeran,9,MD Pictures
 Danur 2: Maddah,2018,Justin Rossi,False,pemeran,10,MD Pictures
 Danur 2: Maddah,2018,Elena Victoria Holovcsák,False,pemeran,11,MD Pictures
 Dear Nathan: Hello Salma,2018,Indra Gunawan (sutradara),True,sutradara,1,Rapi Films
-Dear Nathan: Hello Salma,2018,Amanda Rawles,True,pemeran,1,Rapi Films
+Dear Nathan: Hello Salma,2018,[di bawah umur],True,pemeran,1,Rapi Films
 Dear Nathan: Hello Salma,2018,Jefri Nichol,True,pemeran,2,Rapi Films
-Dear Nathan: Hello Salma,2018,Devano Danendra,True,pemeran,3,Rapi Films
+Dear Nathan: Hello Salma,2018,[di bawah umur],True,pemeran,3,Rapi Films
 Dear Nathan: Hello Salma,2018,Susan Sameh,True,pemeran,4,Rapi Films
 Dear Nathan: Hello Salma,2018,Gito Gilas,True,pemeran,5,Rapi Films
-Dear Nathan: Hello Salma,2018,Zoe Abbas Jackson,True,pemeran,6,Rapi Films
+Dear Nathan: Hello Salma,2018,[di bawah umur],True,pemeran,6,Rapi Films
 Dear Nathan: Hello Salma,2018,Karina Suwandi,True,pemeran,7,Rapi Films
 Dear Nathan: Hello Salma,2018,Surya Saputra,True,pemeran,8,Rapi Films
 Dear Nathan: Hello Salma,2018,Miranty Dewi,True,pemeran,9,Rapi Films
@@ -216,7 +216,7 @@ Dilan 1990,2018,Vanesha Prescilla,True,pemeran,2,Max Pictures
 Dilan 1990,2018,Debo Andryos,True,pemeran,3,Max Pictures
 Dilan 1990,2018,Giulio Parengkuan,True,pemeran,4,Max Pictures
 Dilan 1990,2018,Omara Esteghlal,True,pemeran,5,Max Pictures
-Dilan 1990,2018,Yoriko Angeline,True,pemeran,6,Max Pictures
+Dilan 1990,2018,[di bawah umur],True,pemeran,6,Max Pictures
 Dilan 1990,2018,Zulfa Maharani,True,pemeran,7,Max Pictures
 Dilan 1990,2018,Brandon Salim,True,pemeran,8,Max Pictures
 Dilan 1990,2018,Ira Wibowo,True,pemeran,9,Max Pictures
@@ -232,6 +232,16 @@ Dimsum Martabak,2018,Tyas Mirasih,True,pemeran,6,RA Pictures
 Dimsum Martabak,2018,Meriam Bellina,True,pemeran,7,RA Pictures
 Dimsum Martabak,2018,Ferry Salim,True,pemeran,8,RA Pictures
 Dimsum Martabak,2018,Olga Lydia,True,pemeran,9,RA Pictures
+DOA (Doyok-Otoy-Ali Oncom): Cari Jodoh,2018,Anggy Umbara,True,sutradara,1,
+DOA (Doyok-Otoy-Ali Oncom): Cari Jodoh,2018,Fedi Nuril,True,pemeran,1,
+DOA (Doyok-Otoy-Ali Oncom): Cari Jodoh,2018,Pandji Pragiwaksono,True,pemeran,2,
+DOA (Doyok-Otoy-Ali Oncom): Cari Jodoh,2018,Dwi Sasono,True,pemeran,3,
+DOA (Doyok-Otoy-Ali Oncom): Cari Jodoh,2018,Nirina Zubir,True,pemeran,4,
+DOA (Doyok-Otoy-Ali Oncom): Cari Jodoh,2018,Titi Kamal,True,pemeran,5,
+DOA (Doyok-Otoy-Ali Oncom): Cari Jodoh,2018,Laura Basuki,True,pemeran,6,
+DOA (Doyok-Otoy-Ali Oncom): Cari Jodoh,2018,[di bawah umur],True,pemeran,7,
+DOA (Doyok-Otoy-Ali Oncom): Cari Jodoh,2018,Brianna Simorangkir,True,pemeran,8,
+DOA (Doyok-Otoy-Ali Oncom): Cari Jodoh,2018,Opie Kumis,True,pemeran,9,
 Dongeng Mistis,2018,Ihsan Fadhli,False,sutradara,1,
 Dongeng Mistis,2018,Orizon Astonia,False,sutradara,2,
 Dongeng Mistis,2018,Andra Fembrianto,False,sutradara,3,
@@ -262,7 +272,7 @@ Flight 555,2018,Mikha Tambayong,True,pemeran,2,Citra Visual Sinema
 Flight 555,2018,Samuel Zylgwyn,True,pemeran,3,Citra Visual Sinema
 Flight 555,2018,Gisella Anastasia,True,pemeran,4,Citra Visual Sinema
 Flight 555,2018,Meriza Febriani,True,pemeran,5,Citra Visual Sinema
-Flight 555,2018,Anodya Shula Neona Ayu,True,pemeran,6,Citra Visual Sinema
+Flight 555,2018,[di bawah umur],True,pemeran,6,Citra Visual Sinema
 Flight 555,2018,Beddu,True,pemeran,7,Citra Visual Sinema
 Flight 555,2018,Julius Sitanggang,True,pemeran,8,Citra Visual Sinema
 Flight 555,2018,Mathias Muchus,True,pemeran,9,Citra Visual Sinema
@@ -302,10 +312,10 @@ Flight 555,2018,Frilly Doeni,True,pemeran,42,Citra Visual Sinema
 Flight 555,2018,Marsya Doeni,True,pemeran,43,Citra Visual Sinema
 Forever Holiday in Bali,2018,Ody C. Harahap,True,sutradara,1,Sinamu Cine House
 Forever Holiday in Bali,2018,Thunder (penyanyi),True,pemeran,1,Sinamu Cine House
-Forever Holiday in Bali,2018,Caitlin Halderman,True,pemeran,2,Sinamu Cine House
+Forever Holiday in Bali,2018,[di bawah umur],True,pemeran,2,Sinamu Cine House
 Forever Holiday in Bali,2018,Reza Aditya,True,pemeran,3,Sinamu Cine House
 Forever Holiday in Bali,2018,Sonia Alyssa,True,pemeran,4,Sinamu Cine House
-Forever Holiday in Bali,2018,Laura Abbas Jackson,True,pemeran,5,Sinamu Cine House
+Forever Holiday in Bali,2018,[di bawah umur],True,pemeran,5,Sinamu Cine House
 Generasi Micin vs Kevin,2018,Fajar Nugros,True,sutradara,1,Kharisma Starvision Plus
 Generasi Micin vs Kevin,2018,Kevin Anggara,True,pemeran,1,Kharisma Starvision Plus
 Generasi Micin vs Kevin,2018,Clairine Clay,True,pemeran,2,Kharisma Starvision Plus
@@ -314,7 +324,7 @@ Generasi Micin vs Kevin,2018,Teuku Ryzki,True,pemeran,4,Kharisma Starvision Plus
 Generasi Micin vs Kevin,2018,Kamasean Matthews,True,pemeran,5,Kharisma Starvision Plus
 Generasi Micin vs Kevin,2018,Morgan Oey,True,pemeran,6,Kharisma Starvision Plus
 Generasi Micin vs Kevin,2018,Ari Irham,True,pemeran,7,Kharisma Starvision Plus
-Generasi Micin vs Kevin,2018,Jennifer Coppen,True,pemeran,8,Kharisma Starvision Plus
+Generasi Micin vs Kevin,2018,[di bawah umur],True,pemeran,8,Kharisma Starvision Plus
 Generasi Micin vs Kevin,2018,Ferry Salim,True,pemeran,9,Kharisma Starvision Plus
 Generasi Micin vs Kevin,2018,Melissa Karim,True,pemeran,10,Kharisma Starvision Plus
 Generasi Micin vs Kevin,2018,Mathias Muchus,True,pemeran,11,Kharisma Starvision Plus
@@ -334,7 +344,7 @@ Gila Lu Ndro!,2018,Herwin Novianto,True,sutradara,1,
 Gila Lu Ndro!,2018,Tora Sudiro,True,pemeran,1,
 Gila Lu Ndro!,2018,Indro (pelawak),True,pemeran,2,
 Gila Lu Ndro!,2018,Mieke Amalia,True,pemeran,3,
-Gila Lu Ndro!,2018,Muhammad Adhiyat,True,pemeran,4,
+Gila Lu Ndro!,2018,[di bawah umur],True,pemeran,4,
 Guru Ngaji,2018,Erwin Arnada,True,sutradara,1,
 Guru Ngaji,2018,Donny Damara,True,pemeran,1,
 Guru Ngaji,2018,Andania Suri,True,pemeran,2,
@@ -378,11 +388,11 @@ Jaga Pocong,2018,Hadrah Daeng Ratu,True,sutradara,1,Spectrum Film
 Jaga Pocong,2018,Acha Septriasa,True,pemeran,1,Spectrum Film
 Jaga Pocong,2018,Zack Lee,True,pemeran,2,Spectrum Film
 Jaga Pocong,2018,Jajang C. Noer,True,pemeran,3,Spectrum Film
-Jaga Pocong,2018,Aqila Herby,True,pemeran,4,Spectrum Film
+Jaga Pocong,2018,[di bawah umur],True,pemeran,4,Spectrum Film
 Jailangkung 2,2018,Jose Poernomo,True,sutradara,1,Screenplay Films
 Jailangkung 2,2018,Rizal Mantovani,True,sutradara,2,Screenplay Films
 Jailangkung 2,2018,Jefri Nichol,True,pemeran,1,Screenplay Films
-Jailangkung 2,2018,Amanda Rawles,True,pemeran,2,Screenplay Films
+Jailangkung 2,2018,[di bawah umur],True,pemeran,2,Screenplay Films
 Jailangkung 2,2018,Hannah Al Rashid,True,pemeran,3,Screenplay Films
 Jailangkung 2,2018,Lukman Sardi,True,pemeran,4,Screenplay Films
 Jailangkung 2,2018,Gabriella Quinlyn,True,pemeran,5,Screenplay Films
@@ -405,7 +415,7 @@ Jejak Cinta,2018,Mathias Muchus,True,pemeran,4,Trazz Picture
 Jelita Sejuba: Mencintai Kesatria Negara,2018,Ray Nayoan,False,sutradara,1,Drelin Amagra Pictures
 Jelita Sejuba: Mencintai Kesatria Negara,2018,Wafda Saifan,True,pemeran,1,Drelin Amagra Pictures
 Jelita Sejuba: Mencintai Kesatria Negara,2018,Putri Marino,True,pemeran,2,Drelin Amagra Pictures
-Jelita Sejuba: Mencintai Kesatria Negara,2018,Alvaro Maldini Siregar,True,pemeran,3,Drelin Amagra Pictures
+Jelita Sejuba: Mencintai Kesatria Negara,2018,[di bawah umur],True,pemeran,3,Drelin Amagra Pictures
 Jelita Sejuba: Mencintai Kesatria Negara,2018,Nena Rosier,True,pemeran,4,Drelin Amagra Pictures
 Kado (film),2018,Aditya Ahmad,False,sutradara,1,Miles Films
 Kado (film),2018,Isfira Febiana,False,pemeran,1,Miles Films
@@ -421,24 +431,24 @@ Kafir: Bersekutu dengan Setan,2018,Nova Eliza,True,pemeran,7,Kharisma Starvision
 Kasinem is Coming,2018,Hasto Broto,False,sutradara,1,Bidar Batavia Films
 Kasinem is Coming,2018,Naysila Mirdad,True,pemeran,1,Bidar Batavia Films
 Kasinem is Coming,2018,Nadya Pasha,True,pemeran,2,Bidar Batavia Films
-Kasinem is Coming,2018,Agatha Chelsea,True,pemeran,3,Bidar Batavia Films
+Kasinem is Coming,2018,[di bawah umur],True,pemeran,3,Bidar Batavia Films
 "Keira, Kisah Gadis dengan Tujuh Kepribadian",2018,Harry Dagoe Suharyadi,True,sutradara,1,Tu7uh
 Keluarga Cemara (film),2018,Yandy Laurens,True,sutradara,1,Visinema Pictures
 Keluarga Cemara (film),2018,Ringgo Agus Rahman,True,pemeran,1,Visinema Pictures
 Keluarga Cemara (film),2018,Nirina Zubir,True,pemeran,2,Visinema Pictures
-Keluarga Cemara (film),2018,Adhisty Zara,True,pemeran,3,Visinema Pictures
-Keluarga Cemara (film),2018,Widuri Putri Sasono,True,pemeran,4,Visinema Pictures
+Keluarga Cemara (film),2018,[di bawah umur],True,pemeran,3,Visinema Pictures
+Keluarga Cemara (film),2018,[di bawah umur],True,pemeran,4,Visinema Pictures
 Keluarga Cemara (film),2018,Ariyo Wahab,True,pemeran,5,Visinema Pictures
 Keluarga Cemara (film),2018,Asri Welas,True,pemeran,6,Visinema Pictures
 Keluarga Cemara (film),2018,Maudy Koesnaedi,True,pemeran,7,Visinema Pictures
 Keluarga Cemara (film),2018,Gading Marten,True,pemeran,8,Visinema Pictures
-Keluarga Cemara (film),2018,Yasamin Jasem,True,pemeran,9,Visinema Pictures
+Keluarga Cemara (film),2018,[di bawah umur],True,pemeran,9,Visinema Pictures
 Keluarga Cemara (film),2018,Abdurrahman Arif,True,pemeran,10,Visinema Pictures
 Kembang Kantil,2018,Ubay Fox,False,sutradara,1,MD Pictures
 Kembang Kantil,2018,Irish Bella,True,pemeran,1,MD Pictures
 Kembang Kantil,2018,Sarwendah Tan,True,pemeran,2,MD Pictures
 Kembang Kantil,2018,Fadika Royandi,False,pemeran,3,MD Pictures
-Kembang Kantil,2018,Richelle Skornicki,True,pemeran,4,MD Pictures
+Kembang Kantil,2018,[di bawah umur],True,pemeran,4,MD Pictures
 Kembang Kantil,2018,Nafa Urbach,True,pemeran,5,MD Pictures
 Kesempatan Keduda,2018,Awi Suryadi,True,sutradara,1,RA Pictures
 Kesempatan Keduda,2018,Raffi Ahmad,True,pemeran,1,RA Pictures
@@ -450,32 +460,32 @@ Kesempatan Keduda,2018,Marsha Aruan,True,pemeran,6,RA Pictures
 Kesempatan Keduda,2018,Bastian Steel,True,pemeran,7,RA Pictures
 Koki-Koki Cilik,2018,Ifa Isfansyah,True,sutradara,1,MNC Pictures
 Koki-Koki Cilik,2018,Morgan Oey,True,pemeran,1,MNC Pictures
-Koki-Koki Cilik,2018,Farras Fatik,True,pemeran,2,MNC Pictures
+Koki-Koki Cilik,2018,[di bawah umur],True,pemeran,2,MNC Pictures
 Koki-Koki Cilik,2018,Chloe X,False,pemeran,3,MNC Pictures
 Koki-Koki Cilik,2018,Ringgo Agus Rahman,True,pemeran,4,MNC Pictures
 Koki-Koki Cilik,2018,Aura Kasih,True,pemeran,5,MNC Pictures
 Koki-Koki Cilik,2018,Adi Kurdi,True,pemeran,6,MNC Pictures
 Koki-Koki Cilik,2018,Fanny Fabriana,True,pemeran,7,MNC Pictures
 Koki-Koki Cilik,2018,Clarice Cutie,False,pemeran,8,MNC Pictures
-Koki-Koki Cilik,2018,Alifa,True,pemeran,9,MNC Pictures
-Koki-Koki Cilik,2018,Romaria Magdalena Simbolon,True,pemeran,10,MNC Pictures
-Koki-Koki Cilik,2018,Marcello,True,pemeran,11,MNC Pictures
-Koki-Koki Cilik,2018,Ali Fikry,True,pemeran,12,MNC Pictures
+Koki-Koki Cilik,2018,[di bawah umur],True,pemeran,9,MNC Pictures
+Koki-Koki Cilik,2018,[di bawah umur],True,pemeran,10,MNC Pictures
+Koki-Koki Cilik,2018,[di bawah umur],True,pemeran,11,MNC Pictures
+Koki-Koki Cilik,2018,[di bawah umur],True,pemeran,12,MNC Pictures
 Koki-Koki Cilik,2018,Patrick Milligan,True,pemeran,13,MNC Pictures
-Koki-Koki Cilik,2018,Cole Gribble,True,pemeran,14,MNC Pictures
-Koki-Koki Cilik,2018,Clay Gribble,True,pemeran,15,MNC Pictures
+Koki-Koki Cilik,2018,[di bawah umur],True,pemeran,14,MNC Pictures
+Koki-Koki Cilik,2018,[di bawah umur],True,pemeran,15,MNC Pictures
 Kulari ke Pantai,2018,Riri Riza,True,sutradara,1,Miles Films
-Kulari ke Pantai,2018,Maisha Kanna,True,pemeran,1,Miles Films
+Kulari ke Pantai,2018,[di bawah umur],True,pemeran,1,Miles Films
 Kulari ke Pantai,2018,Lil’li Latisha,True,pemeran,2,Miles Films
 Kulari ke Pantai,2018,Marsha Timothy,True,pemeran,3,Miles Films
 Kulari ke Pantai,2018,Ibnu Jamil,True,pemeran,4,Miles Films
 Kulari ke Pantai,2018,Suku Dani,True,pemeran,5,Miles Films
 Kuntilanak (film 2018),2018,Rizal Mantovani,True,sutradara,1,Tripar MVP
-Kuntilanak (film 2018),2018,Sandrinna Michelle,True,pemeran,1,Tripar MVP
-Kuntilanak (film 2018),2018,Andryan Bima,True,pemeran,2,Tripar MVP
+Kuntilanak (film 2018),2018,[di bawah umur],True,pemeran,1,Tripar MVP
+Kuntilanak (film 2018),2018,[di bawah umur],True,pemeran,2,Tripar MVP
 Kuntilanak (film 2018),2018,Adlu Fahrezy,True,pemeran,3,Tripar MVP
-Kuntilanak (film 2018),2018,Ali Fikry,True,pemeran,4,Tripar MVP
-Kuntilanak (film 2018),2018,Ciara Nadine Brosnan,True,pemeran,5,Tripar MVP
+Kuntilanak (film 2018),2018,[di bawah umur],True,pemeran,4,Tripar MVP
+Kuntilanak (film 2018),2018,[di bawah umur],True,pemeran,5,Tripar MVP
 Kuntilanak (film 2018),2018,Aurelie Moeremans,True,pemeran,6,Tripar MVP
 Kuntilanak (film 2018),2018,Fero Walandouw,True,pemeran,7,Tripar MVP
 Kuntilanak (film 2018),2018,Nena Rosier,True,pemeran,8,Tripar MVP
@@ -512,11 +522,11 @@ Lima Penjuru Masjid,2018,M Taufik Akbar,True,pemeran,6,Bedasinema
 Lima Penjuru Masjid,2018,Ahmad Syarief,True,pemeran,7,Bedasinema
 Lima Penjuru Masjid,2018,Ressa Rere,True,pemeran,8,Bedasinema
 Lima Penjuru Masjid,2018,Arafah Riyanti,True,pemeran,9,Bedasinema
-Lima Penjuru Masjid,2018,Syakir Daulay,True,pemeran,10,Bedasinema
+Lima Penjuru Masjid,2018,[di bawah umur],True,pemeran,10,Bedasinema
 Lima Penjuru Masjid,2018,Eliza Saaduddin Djamal,True,pemeran,11,Bedasinema
 Lima Penjuru Masjid,2018,Andi Bersama,True,pemeran,12,Bedasinema
 Lima Penjuru Masjid,2018,Irfan Muhamad,True,pemeran,13,Bedasinema
-Lima Penjuru Masjid,2018,Junior Roberts,True,pemeran,14,Bedasinema
+Lima Penjuru Masjid,2018,[di bawah umur],True,pemeran,14,Bedasinema
 Love for Sale (film 2018),2018,Andibachtiar Yusuf,True,sutradara,1,Visinema Pictures
 Love for Sale (film 2018),2018,Gading Marten,True,pemeran,1,Visinema Pictures
 Love for Sale (film 2018),2018,Della Dartyan,True,pemeran,2,Visinema Pictures
@@ -543,7 +553,7 @@ Mama Mama Jagoan,2018,Nadine Alexandra,True,pemeran,6,Buddy Buddy Pictures
 Mata Dewa (film),2018,Andibachtiar Yusuf,True,sutradara,1,Sinema Imaji
 Mata Dewa (film),2018,Kenny Austin,True,pemeran,1,Sinema Imaji
 Mata Dewa (film),2018,Brandon Salim,True,pemeran,2,Sinema Imaji
-Mata Dewa (film),2018,Agatha Chelsea,True,pemeran,3,Sinema Imaji
+Mata Dewa (film),2018,[di bawah umur],True,pemeran,3,Sinema Imaji
 Mata Dewa (film),2018,Nino Fernandez,True,pemeran,4,Sinema Imaji
 Matchalatte,2018,Rein Maychaelson,True,sutradara,1,Gritte Agatha
 Matchalatte,2018,Brisia Jodie,True,pemeran,1,Gritte Agatha
@@ -554,7 +564,7 @@ Matchalatte 2,2018,Brisia Jodie,True,pemeran,1,Gritte Agatha
 Matchalatte 2,2018,Kevin Hendrawan,True,pemeran,2,Gritte Agatha
 Matchalatte 2,2018,Hanggini Purinda Retto,True,pemeran,3,Gritte Agatha
 Meet Me After Sunset,2018,Danial Rifki,True,sutradara,1,MNC Pictures
-Meet Me After Sunset,2018,Agatha Chelsea,True,pemeran,1,MNC Pictures
+Meet Me After Sunset,2018,[di bawah umur],True,pemeran,1,MNC Pictures
 Meet Me After Sunset,2018,Billy Davidson,True,pemeran,2,MNC Pictures
 Meet Me After Sunset,2018,Maxime Bouttier,True,pemeran,3,MNC Pictures
 Meet Me After Sunset,2018,Iszur Muchtar,True,pemeran,4,MNC Pictures
@@ -595,7 +605,7 @@ Nini Thowok,2018,Inggrid Widjanarko,True,pemeran,3,
 Nini Thowok,2018,Jajang C. Noer,True,pemeran,4,
 Nini Thowok,2018,Gesata Stella,True,pemeran,5,
 Nini Thowok,2018,Slamet Ambari,True,pemeran,6,
-Nini Thowok,2018,Nicole Rossi,True,pemeran,7,
+Nini Thowok,2018,[di bawah umur],True,pemeran,7,
 Nini Thowok,2018,Rasyid Albuqhary,True,pemeran,8,
 Nini Thowok,2018,Reza Rusandi,True,pemeran,9,
 Nini Thowok,2018,Reni Arumsari,True,pemeran,10,
@@ -626,14 +636,14 @@ Partikelir (film),2018,Lala Karmela,True,pemeran,4,Kharisma Starvision Plus
 Partikelir (film),2018,Ardit Erwandha,True,pemeran,5,Kharisma Starvision Plus
 Partikelir (film),2018,Cornelio Sunny,True,pemeran,6,Kharisma Starvision Plus
 Petualangan Menangkap Petir,2018,Kuntz Agus,True,sutradara,1,Fourcolours Films
-Petualangan Menangkap Petir,2018,Bima Azriel,True,pemeran,1,Fourcolours Films
-Petualangan Menangkap Petir,2018,Zara Leola,True,pemeran,2,Fourcolours Films
-Petualangan Menangkap Petir,2018,Fatih Unru,True,pemeran,3,Fourcolours Films
+Petualangan Menangkap Petir,2018,[di bawah umur],True,pemeran,1,Fourcolours Films
+Petualangan Menangkap Petir,2018,[di bawah umur],True,pemeran,2,Fourcolours Films
+Petualangan Menangkap Petir,2018,[di bawah umur],True,pemeran,3,Fourcolours Films
 Petualangan Menangkap Petir,2018,Abimana Aryasatya,True,pemeran,4,Fourcolours Films
 Petualangan Menangkap Petir,2018,Arie Kriting,True,pemeran,5,Fourcolours Films
 "R: Raja, Ratu & Rahasia",2018,Findo Purwono HW,True,sutradara,1,Starvision Plus
 "R: Raja, Ratu & Rahasia",2018,Brandon Salim,True,pemeran,1,Starvision Plus
-"R: Raja, Ratu & Rahasia",2018,Aurora Ribero,True,pemeran,2,Starvision Plus
+"R: Raja, Ratu & Rahasia",2018,[di bawah umur],True,pemeran,2,Starvision Plus
 "R: Raja, Ratu & Rahasia",2018,Ira Wibowo,True,pemeran,3,Starvision Plus
 "R: Raja, Ratu & Rahasia",2018,Dimas Beck,True,pemeran,4,Starvision Plus
 "R: Raja, Ratu & Rahasia",2018,Sheila Dara Aisha,True,pemeran,5,Starvision Plus
@@ -658,14 +668,14 @@ Reuni Z,2018,Tora Sudiro,True,pemeran,2,Rapi Films
 Reuni Z,2018,Ayushita,True,pemeran,3,Rapi Films
 Reuni Z,2018,Dinda Kanya Dewi,True,pemeran,4,Rapi Films
 Reuni Z,2018,Surya Saputra,True,pemeran,5,Rapi Films
-Reuni Z,2018,Cassandra Lee,True,pemeran,6,Rapi Films
-Reuni Z,2018,Beby Tsabina,True,pemeran,7,Rapi Films
+Reuni Z,2018,[di bawah umur],True,pemeran,6,Rapi Films
+Reuni Z,2018,[di bawah umur],True,pemeran,7,Rapi Films
 Reuni Z,2018,Eric Kairupan,True,pemeran,8,Rapi Films
 Reuni Z,2018,Dian Nitami,True,pemeran,9,Rapi Films
 Reuni Z,2018,Anjasmara,True,pemeran,10,Rapi Films
 Reuni Z,2018,Verdi Solaiman,True,pemeran,11,Rapi Films
 Revan & Reina,2018,Andreas Sullivan,False,sutradara,1,Lingkar Pictures
-Revan & Reina,2018,Bryan Domani,True,pemeran,1,Lingkar Pictures
+Revan & Reina,2018,[di bawah umur],True,pemeran,1,Lingkar Pictures
 Revan & Reina,2018,Angela Gilsha,True,pemeran,2,Lingkar Pictures
 Revan & Reina,2018,Irsyadillah,True,pemeran,3,Lingkar Pictures
 Revan & Reina,2018,Ajun Perwira,True,pemeran,4,Lingkar Pictures
@@ -680,8 +690,8 @@ Rocker Balik Kampung,2018,Cleita Ariella,False,pemeran,6,MSH Films
 Rompis (film),2018,Monty Tiwa,True,sutradara,1,MNC Pictures
 Rompis (film),2018,Arbani Yasiz,True,pemeran,1,MNC Pictures
 Rompis (film),2018,Adinda Azani,True,pemeran,2,MNC Pictures
-Rompis (film),2018,Umay Shahab,True,pemeran,3,MNC Pictures
-Rompis (film),2018,Beby Tsabina,True,pemeran,4,MNC Pictures
+Rompis (film),2018,[di bawah umur],True,pemeran,3,MNC Pictures
+Rompis (film),2018,[di bawah umur],True,pemeran,4,MNC Pictures
 Rumah Belanda,2018,Hedy Suryawan,True,sutradara,1,
 Rumah Belanda,2018,Agung Udijana,True,pemeran,1,
 Rumah Belanda,2018,Kelly Tandiono,True,pemeran,2,
@@ -693,21 +703,21 @@ Sabrina (film 2018),2018,Christian Sugiono,True,pemeran,2,
 Sabrina (film 2018),2018,Sara Wijayanto,True,pemeran,3,
 Sabrina (film 2018),2018,Jeremy Thomas,True,pemeran,4,
 Sabrina (film 2018),2018,Rizky Hanggono,True,pemeran,5,
-Sabrina (film 2018),2018,Richelle Skornicki,True,pemeran,6,
+Sabrina (film 2018),2018,[di bawah umur],True,pemeran,6,
 Sabrina (film 2018),2018,Vidya Ully,False,pemeran,7,
 Sajen (film),2018,Hanny R. Saputra,True,sutradara,1,Starvision Plus
 Sajen (film),2018,Amanda Manopo,True,pemeran,1,Starvision Plus
-Sajen (film),2018,Angga Yunanda,True,pemeran,2,Starvision Plus
-Sajen (film),2018,Steffi Zamora,True,pemeran,3,Starvision Plus
+Sajen (film),2018,[di bawah umur],True,pemeran,2,Starvision Plus
+Sajen (film),2018,[di bawah umur],True,pemeran,3,Starvision Plus
 Sajen (film),2018,Jeff Smith,True,pemeran,4,Starvision Plus
-Sajen (film),2018,Chantiq Schagerl,True,pemeran,5,Starvision Plus
+Sajen (film),2018,[di bawah umur],True,pemeran,5,Starvision Plus
 Sajen (film),2018,Rachel Amanda,True,pemeran,6,Starvision Plus
 Sajen (film),2018,Aliff Alli,True,pemeran,7,Starvision Plus
 Sajen (film),2018,Nova Soraya,True,pemeran,8,Starvision Plus
 Sakral (film),2018,Tema Patrosza,False,sutradara,1,MD Pictures
 Sakral (film),2018,Olla Ramlan,True,pemeran,1,MD Pictures
 Sakral (film),2018,Teuku Zacky,True,pemeran,2,MD Pictures
-Sakral (film),2018,Makayla Rose,True,pemeran,3,MD Pictures
+Sakral (film),2018,[di bawah umur],True,pemeran,3,MD Pictures
 Sakral (film),2018,Erika Carlina,True,pemeran,4,MD Pictures
 Sakral (film),2018,Raquel Katie Larkin,True,pemeran,5,MD Pictures
 Sakral (film),2018,Ninok Wiryono,True,pemeran,6,MD Pictures
@@ -715,6 +725,17 @@ Sakral (film),2018,Billy Boedjanger,True,pemeran,7,MD Pictures
 Sara & Fei: Stadhuis Schandaal,2018,Adisoerya Abdy,True,sutradara,1,PT Xela Film
 Sara & Fei: Stadhuis Schandaal,2018,Amanda Rigby,True,pemeran,1,PT Xela Film
 Sara & Fei: Stadhuis Schandaal,2018,Tara Adia,True,pemeran,2,PT Xela Film
+Sebelum Iblis Menjemput,2018,Timo Tjahjanto,True,sutradara,1,Screenplay Films
+Sebelum Iblis Menjemput,2018,Chelsea Islan,True,pemeran,1,Screenplay Films
+Sebelum Iblis Menjemput,2018,Pevita Pearce,True,pemeran,2,Screenplay Films
+Sebelum Iblis Menjemput,2018,Samo Rafael,True,pemeran,3,Screenplay Films
+Sebelum Iblis Menjemput,2018,[di bawah umur],True,pemeran,4,Screenplay Films
+Sebelum Iblis Menjemput,2018,Karina Suwandi,True,pemeran,5,Screenplay Films
+Sebelum Iblis Menjemput,2018,Ray Sahetapy,True,pemeran,6,Screenplay Films
+Sebelum Iblis Menjemput,2018,Ruth Marini,True,pemeran,7,Screenplay Films
+Sebelum Iblis Menjemput,2018,Kinaryosih,True,pemeran,8,Screenplay Films
+Sebelum Iblis Menjemput,2018,Clara Bernadeth,True,pemeran,9,Screenplay Films
+Sebelum Iblis Menjemput,2018,[di bawah umur],True,pemeran,10,Screenplay Films
 Sekala Niskala,2018,Kamila Andini,True,sutradara,1,Fourcolours Films
 Sekala Niskala,2018,Ayu Laksmi,True,pemeran,1,Fourcolours Films
 Sekala Niskala,2018,Ida Bagus Putu Radithya Mahijasena,True,pemeran,2,Fourcolours Films
@@ -722,14 +743,14 @@ Sekala Niskala,2018,Ni Kadek Thaly Titi Kasih,True,pemeran,3,Fourcolours Films
 Sekala Niskala,2018,I Ketut Rina,True,pemeran,4,Fourcolours Films
 Sekala Niskala,2018,Happy Salma,True,pemeran,5,Fourcolours Films
 Serendipity (film 2018),2018,Indra Gunawan (sutradara),True,sutradara,1,Virgo Putra Films
-Serendipity (film 2018),2018,Mawar de Jongh,True,pemeran,1,Virgo Putra Films
+Serendipity (film 2018),2018,[di bawah umur],True,pemeran,1,Virgo Putra Films
 Serendipity (film 2018),2018,Maxime Bouttier,True,pemeran,2,Virgo Putra Films
 Serendipity (film 2018),2018,Kenny Austin,True,pemeran,3,Virgo Putra Films
 Sesat (film),2018,Sammaria Simanjuntak,True,sutradara,1,Rapi Films
 Sesat (film),2018,Laura Theux,True,pemeran,1,Rapi Films
-Sesat (film),2018,Rebecca Klopper,True,pemeran,2,Rapi Films
+Sesat (film),2018,[di bawah umur],True,pemeran,2,Rapi Films
 Sesat (film),2018,Vonny Cornellya,True,pemeran,3,Rapi Films
-Sesat (film),2018,Endy Arfian,True,pemeran,4,Rapi Films
+Sesat (film),2018,[di bawah umur],True,pemeran,4,Rapi Films
 Sesat (film),2018,Arswendi Nasution,True,pemeran,5,Rapi Films
 Sesat (film),2018,Jajang C. Noer,True,pemeran,6,Rapi Films
 Sesat (film),2018,Valerie Tifanka,True,pemeran,7,Rapi Films
@@ -750,7 +771,7 @@ Si Doel the Movie,2018,Rano Karno,True,pemeran,1,Falcon Pictures
 Si Doel the Movie,2018,Cornelia Agatha,True,pemeran,2,Falcon Pictures
 Si Doel the Movie,2018,Maudy Koesnaedi,True,pemeran,3,Falcon Pictures
 Si Doel the Movie,2018,Mandra,True,pemeran,4,Falcon Pictures
-Si Doel the Movie,2018,Rey Bong,True,pemeran,5,Falcon Pictures
+Si Doel the Movie,2018,[di bawah umur],True,pemeran,5,Falcon Pictures
 Si Doel the Movie,2018,Aminah Cendrakasih,True,pemeran,6,Falcon Pictures
 Si Doel the Movie,2018,Suti Karno,True,pemeran,7,Falcon Pictures
 Siap Gan!,2018,Ody C. Harahap,False,sutradara,1,Muara Prima Entertainment
@@ -764,21 +785,21 @@ Siap Gan!,2018,Indra Birowo,True,pemeran,7,Muara Prima Entertainment
 Siap Gan!,2018,Taskya Namya,True,pemeran,8,Muara Prima Entertainment
 Siap Gan!,2018,Rudolf Puspa,True,pemeran,9,Muara Prima Entertainment
 Silam (film),2018,Jose Poernomo,True,sutradara,1,Pichouse Films
-Silam (film),2018,Zidane Khalid,True,pemeran,1,Pichouse Films
+Silam (film),2018,[di bawah umur],True,pemeran,1,Pichouse Films
 Silam (film),2018,Surya Saputra,True,pemeran,2,Pichouse Films
 Silam (film),2018,Wulan Guritno,True,pemeran,3,Pichouse Films
 Silam (film),2018,Nova Eliza,True,pemeran,4,Pichouse Films
 Silam (film),2018,Anna Tairas,True,pemeran,5,Pichouse Films
-Silam (film),2018,Richelle Georgette Skornicki,True,pemeran,6,Pichouse Films
+Silam (film),2018,[di bawah umur],True,pemeran,6,Pichouse Films
 Silam (film),2018,Dania Michelle,True,pemeran,7,Pichouse Films
 Silam (film),2018,Rasyid Albuqhari,True,pemeran,8,Pichouse Films
-Silam (film),2018,Rafael Putra Ismy,True,pemeran,9,Pichouse Films
+Silam (film),2018,[di bawah umur],True,pemeran,9,Pichouse Films
 Silariang: Cinta yang (Tak) Direstui,2018,Wisnu Adi,False,sutradara,1,Inipasti Communika
 Silariang: Cinta yang (Tak) Direstui,2018,Bisma Karisma,True,pemeran,1,Inipasti Communika
 Silariang: Cinta yang (Tak) Direstui,2018,Andania Suri,True,pemeran,2,Inipasti Communika
 Something in Between,2018,Asep Kusdinar,True,sutradara,1,Screenplay Films
 Something in Between,2018,Jefri Nichol,True,pemeran,1,Screenplay Films
-Something in Between,2018,Amanda Rawles,True,pemeran,2,Screenplay Films
+Something in Between,2018,[di bawah umur],True,pemeran,2,Screenplay Films
 Something in Between,2018,Naufal Samudra,True,pemeran,3,Screenplay Films
 Something in Between,2018,Junior Liem,True,pemeran,4,Screenplay Films
 Something in Between,2018,Febby Rastanty,True,pemeran,5,Screenplay Films
@@ -832,9 +853,9 @@ Target (film 2018),2018,Anggika Bölsterli,True,pemeran,9,Soraya Intercine Films
 Teman tapi Menikah,2018,Rako Prijanto,True,sutradara,1,Falcon Pictures
 Teman tapi Menikah,2018,Adipati Dolken,True,pemeran,1,Falcon Pictures
 Teman tapi Menikah,2018,Vanesha Prescilla,True,pemeran,2,Falcon Pictures
-Teman tapi Menikah,2018,Cut Beby Tshabina,True,pemeran,3,Falcon Pictures
+Teman tapi Menikah,2018,[di bawah umur],True,pemeran,3,Falcon Pictures
 Teman tapi Menikah,2018,Denira Wiraguna,True,pemeran,4,Falcon Pictures
-Teman tapi Menikah,2018,Diandra Agatha,True,pemeran,5,Falcon Pictures
+Teman tapi Menikah,2018,[di bawah umur],True,pemeran,5,Falcon Pictures
 Teman tapi Menikah,2018,Rendi Jhon Pratama,True,pemeran,6,Falcon Pictures
 Teman tapi Menikah,2018,Shara Virrisya,True,pemeran,7,Falcon Pictures
 Teman tapi Menikah,2018,Sari Nila,True,pemeran,8,Falcon Pictures
@@ -874,7 +895,7 @@ The Origin of Santet,2018,Ayu Dyah Pasha,True,pemeran,3,Skylar Pictures
 The Origin of Santet,2018,Ray Sahetapy,True,pemeran,4,Skylar Pictures
 The Perfect Husband,2018,Rudi Aryanto,True,sutradara,1,Screenplay Films
 The Perfect Husband,2018,Dimas Anggara,True,pemeran,1,Screenplay Films
-The Perfect Husband,2018,Amanda Rawles,True,pemeran,2,Screenplay Films
+The Perfect Husband,2018,[di bawah umur],True,pemeran,2,Screenplay Films
 The Perfect Husband,2018,Maxime Bouttier,True,pemeran,3,Screenplay Films
 The Perfect Husband,2018,Slamet Rahardjo,True,pemeran,4,Screenplay Films
 The Perfect Husband,2018,Tanta Ginting,True,pemeran,5,Screenplay Films
@@ -888,10 +909,10 @@ The Perfect Husband,2018,Carmela Van der Kruk,True,pemeran,12,Screenplay Films
 The Returning,2018,Witra Asliga,True,sutradara,1,Kaninga Pictures
 The Returning,2018,Ario Bayu,True,pemeran,1,Kaninga Pictures
 The Returning,2018,Laura Basuki,True,pemeran,2,Kaninga Pictures
-The Returning,2018,Tissa Biani,True,pemeran,3,Kaninga Pictures
-The Returning,2018,Muzakki Ramdhan,True,pemeran,4,Kaninga Pictures
-The Returning,2018,Bryan Domani,True,pemeran,5,Kaninga Pictures
-The Returning,2018,Bryant Santoso,True,pemeran,6,Kaninga Pictures
+The Returning,2018,[di bawah umur],True,pemeran,3,Kaninga Pictures
+The Returning,2018,[di bawah umur],True,pemeran,4,Kaninga Pictures
+The Returning,2018,[di bawah umur],True,pemeran,5,Kaninga Pictures
+The Returning,2018,[di bawah umur],True,pemeran,6,Kaninga Pictures
 The Secret: Suster Ngesot Urban Legend,2018,Raffi Ahmad,True,sutradara,1,RA Pictures
 The Secret: Suster Ngesot Urban Legend,2018,Arie Azis,True,sutradara,2,RA Pictures
 The Secret: Suster Ngesot Urban Legend,2018,Nagita Slavina,True,pemeran,1,RA Pictures
@@ -935,7 +956,7 @@ Tujuh Bidadari,2018,Salini Rengganis,False,pemeran,7,Triple A Films
 Tujuh Bidadari,2018,William D. Mclennan,False,pemeran,8,Triple A Films
 Tujuh Bidadari,2018,Peter Barron,False,pemeran,9,Triple A Films
 Tumbal: The Ritual,2018,Tema Patrosza,True,sutradara,1,
-Tumbal: The Ritual,2018,Mawar Eva de Jongh,True,pemeran,1,
+Tumbal: The Ritual,2018,[di bawah umur],True,pemeran,1,
 Tumbal: The Ritual,2018,Rayn Wijaya,True,pemeran,2,
 Tumbal: The Ritual,2018,Shenina Cinnamon,True,pemeran,3,
 Tumbal: The Ritual,2018,Karel Susanteo,True,pemeran,4,
@@ -943,7 +964,7 @@ Tusuk Jelangkung di Lubang Buaya,2018,Erwin Arnada,True,sutradara,1,Max Pictures
 Tusuk Jelangkung di Lubang Buaya,2018,Nina Kozok,True,pemeran,1,Max Pictures
 Tusuk Jelangkung di Lubang Buaya,2018,Anya Geraldine,True,pemeran,2,Max Pictures
 Tusuk Jelangkung di Lubang Buaya,2018,Rayn Wijaya,True,pemeran,3,Max Pictures
-Tusuk Jelangkung di Lubang Buaya,2018,Bima Azriel,True,pemeran,4,Max Pictures
+Tusuk Jelangkung di Lubang Buaya,2018,[di bawah umur],True,pemeran,4,Max Pictures
 Udah Putusin Aja! (film),2018,Rolly Subhandani,False,sutradara,1,Max Pictures
 Udah Putusin Aja! (film),2018,Audi Marissa,True,pemeran,1,Max Pictures
 Udah Putusin Aja! (film),2018,Billy Davidson,True,pemeran,2,Max Pictures

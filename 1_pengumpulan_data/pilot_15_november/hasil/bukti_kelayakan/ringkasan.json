@@ -1,0 +1,29 @@
+{
+  "tanggal_ambil": "2026-11-15",
+  "user_agent": "TubesAJS-Kelompok10/1.0 (tugas kuliah SNA; https://github.com/RanzyahAdinata/Kelompok10-JejaringFilmIndonesia-TUBES_AJS)",
+  "jeda_detik": 2.0,
+  "tahun": [
+    2021,
+    2022,
+    2023,
+    2024,
+    2025
+  ],
+  "film_per_tahun": 10,
+  "seed": 42,
+  "maks_pemeran": 5,
+  "judul_dicek": 57,
+  "film_ber_infobox": 50,
+  "film_tanpa_infobox": 7,
+  "judul_disamakan_redirect": 11,
+  "orang_dikeluarkan_di_bawah_umur": 12,
+  "orang_tidak_bisa_dicek_umurnya": 65,
+  "simpul": 228,
+  "sisi": 523,
+  "syarat_min_50_simpul": true,
+  "peran": {
+    "pemeran": 183,
+    "sutradara": 41,
+    "keduanya": 4
+  }
+}

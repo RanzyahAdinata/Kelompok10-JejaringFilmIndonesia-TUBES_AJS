@@ -130,6 +130,15 @@ def figur_jembatan(df, G, partisi, n=10, batas=50, simpan=True):
     return jembatan
 
 
+def peringkat_tanpa_film(G, tokoh, film):
+    """Peringkat betweenness `tokoh` bila keterlibatannya di satu film dihapus. Yang dihapus hanya
+    sisi yang seluruhnya berasal dari film itu; sisi dari film lain tetap ada."""
+    H = G.copy()
+    H.remove_edges_from([(tokoh, r) for r in G[tokoh] if G[tokoh][r]["film_bersama"] == film])
+    betweenness = pd.Series(nx.betweenness_centrality(H))
+    return int(betweenness.rank(ascending=False, method="min")[tokoh])
+
+
 def plot_degree_betweenness(df, jembatan):
     """Plot degree vs betweenness dengan figur jembatan ditandai."""
     fig, ax = plt.subplots(figsize=(10, 7))

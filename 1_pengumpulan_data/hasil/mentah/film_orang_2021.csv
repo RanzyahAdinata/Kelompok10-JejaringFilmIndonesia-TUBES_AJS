@@ -28,7 +28,7 @@ Ada Dewa di Sisiku the Movie,2021,Yuna Silva,False,pemeran,4,MNC Pictures
 Ada Dewa di Sisiku the Movie,2021,Ajil Ditto,True,pemeran,5,MNC Pictures
 Adit Sopo Jarwo the Movie,2021,Hanung Bramantyo,True,sutradara,1,MD Animation
 Adit Sopo Jarwo the Movie,2021,Eki N.F.,False,sutradara,2,MD Animation
-Adit Sopo Jarwo the Movie,2021,Muzakki Ramdhan,True,pemeran,1,MD Animation
+Adit Sopo Jarwo the Movie,2021,[di bawah umur],True,pemeran,1,MD Animation
 Adit Sopo Jarwo the Movie,2021,Musripah,False,pemeran,2,MD Animation
 Adit Sopo Jarwo the Movie,2021,Hanung Bramantyo,False,pemeran,3,MD Animation
 Adit Sopo Jarwo the Movie,2021,Surawijaya,False,pemeran,4,MD Animation
@@ -58,7 +58,7 @@ Aku Bukan Jodohnya,2021,Ica Maysha,True,pemeran,2,Tawaf TV
 Aku Bukan Jodohnya,2021,Donny Alamsyah,True,pemeran,3,Tawaf TV
 Aku Bukan Jodohnya,2021,Cut Mini Theo,True,pemeran,4,Tawaf TV
 Aku Bukan Jodohnya,2021,Zikri Daulay,True,pemeran,5,Tawaf TV
-Aku Bukan Jodohnya,2021,Cut Ashifa,True,pemeran,6,Tawaf TV
+Aku Bukan Jodohnya,2021,[di bawah umur],True,pemeran,6,Tawaf TV
 Aku Bukan Jodohnya,2021,Rahmet Ababil,True,pemeran,7,Tawaf TV
 Aku Bukan Jodohnya,2021,Arry Febrian,False,pemeran,8,Tawaf TV
 Aku Bukan Jodohnya,2021,Hesti Putri,True,pemeran,9,Tawaf TV
@@ -75,7 +75,7 @@ Ali & Ratu Ratu Queens,2021,Nirina Zubir,True,pemeran,2,Palari Films
 Ali & Ratu Ratu Queens,2021,Asri Welas,True,pemeran,3,Palari Films
 Ali & Ratu Ratu Queens,2021,Tika Panggabean,True,pemeran,4,Palari Films
 Ali & Ratu Ratu Queens,2021,Happy Salma,True,pemeran,5,Palari Films
-Ali & Ratu Ratu Queens,2021,Aurora Ribero,True,pemeran,6,Palari Films
+Ali & Ratu Ratu Queens,2021,[di bawah umur],True,pemeran,6,Palari Films
 Ali & Ratu Ratu Queens,2021,Marissa Anita,True,pemeran,7,Palari Films
 Ali & Ratu Ratu Queens,2021,Bayu Skak,True,pemeran,8,Palari Films
 Ali & Ratu Ratu Queens,2021,Cut Mini Theo,True,pemeran,9,Palari Films
@@ -151,8 +151,8 @@ Dear Imamku,2021,David Chalik,True,pemeran,3,Main Pictures
 Dear Imamku,2021,Andi Fadly Arifuddin,True,pemeran,4,Main Pictures
 Dear Imamku,2021,Dievy Nasution,True,pemeran,5,Main Pictures
 Dear Imamku,2021,Aida Nurmala,True,pemeran,6,Main Pictures
-Dear Imamku,2021,Zsa Zsa Utari,True,pemeran,7,Main Pictures
-Dear Imamku,2021,Cut Ashifa,True,pemeran,8,Main Pictures
+Dear Imamku,2021,[di bawah umur],True,pemeran,7,Main Pictures
+Dear Imamku,2021,[di bawah umur],True,pemeran,8,Main Pictures
 Dear Imamku,2021,Dimaz Andrean,True,pemeran,9,Main Pictures
 Dear Imamku,2021,Melly Saripah,True,pemeran,10,Main Pictures
 Dear to Me,2021,Monica Vanesa Tedja,False,sutradara,1,Konrad Wolf Film University of Babelsberg
@@ -204,7 +204,7 @@ Gelora Magnumentary: Saparua,2021,Suar,True,pemeran,5,Rich Music
 Ghibah (film),2021,Monty Tiwa,True,sutradara,1,MD Pictures
 Ghibah (film),2021,Anggika Bölsterli,True,pemeran,1,MD Pictures
 Ghibah (film),2021,Verrell Bramasta,True,pemeran,2,MD Pictures
-Ghibah (film),2021,Zsa Zsa Utari,True,pemeran,3,MD Pictures
+Ghibah (film),2021,[di bawah umur],True,pemeran,3,MD Pictures
 Ghibah (film),2021,Arafah Rianti,True,pemeran,4,MD Pictures
 Ghibah (film),2021,Opie Kumis,True,pemeran,5,MD Pictures
 Ghibah (film),2021,Asri Welas,True,pemeran,6,MD Pictures
@@ -220,7 +220,7 @@ Ghostbuser: Misteri Desa Penari,2021,Annette Edoarda,True,pemeran,5,Lingkar Film
 Hari yang Dijanjikan,2021,Fajar Bustomi,True,sutradara,1,KlikFilm Productions
 Hari yang Dijanjikan,2021,Vino G. Bastian,True,pemeran,1,KlikFilm Productions
 Hari yang Dijanjikan,2021,Agla Artalidia,True,pemeran,2,KlikFilm Productions
-Hari yang Dijanjikan,2021,Graciella Abigail,True,pemeran,3,KlikFilm Productions
+Hari yang Dijanjikan,2021,[di bawah umur],True,pemeran,3,KlikFilm Productions
 Hompimpa (film),2021,Arie Azis,True,sutradara,1,KlikFilm Productions
 Hompimpa (film),2021,Kenny Austin,True,pemeran,1,KlikFilm Productions
 Hompimpa (film),2021,Zoe Jackson,True,pemeran,2,KlikFilm Productions
@@ -229,11 +229,11 @@ Hompimpa (film),2021,Yuriska Patricia,True,pemeran,4,KlikFilm Productions
 Hompimpa (film),2021,Sebryan Yosvien,False,pemeran,5,KlikFilm Productions
 Hompimpa (film),2021,Cakrawala Airawan,False,pemeran,6,KlikFilm Productions
 Hompimpa (film),2021,Monica Oemardi,True,pemeran,7,KlikFilm Productions
-Hompimpa (film),2021,Ciara Brosnan,True,pemeran,8,KlikFilm Productions
-Hompimpa (film),2021,Makayla Rose,True,pemeran,9,KlikFilm Productions
+Hompimpa (film),2021,[di bawah umur],True,pemeran,8,KlikFilm Productions
+Hompimpa (film),2021,[di bawah umur],True,pemeran,9,KlikFilm Productions
 Hujan di Balik Jendela,2021,Dyan Sunu Prastowo,False,sutradara,1,KlikFilm Productions
 Hujan di Balik Jendela,2021,Bio One,True,pemeran,1,KlikFilm Productions
-Hujan di Balik Jendela,2021,Yasamin Jasem,True,pemeran,2,KlikFilm Productions
+Hujan di Balik Jendela,2021,[di bawah umur],True,pemeran,2,KlikFilm Productions
 Hujan di Balik Jendela,2021,Clara Bernadeth,True,pemeran,3,KlikFilm Productions
 I (film),2021,Anggy Umbara,True,sutradara,1,KlikFilm Productions
 I (film),2021,Amanda Rigby,True,pemeran,1,KlikFilm Productions
@@ -267,7 +267,7 @@ Jangan Sendirian,2021,Robby Sugara,True,pemeran,5,Lensadewa Production
 June & Kopi,2021,Noviandra Santosa,False,sutradara,1,Aurora Films
 June & Kopi,2021,Acha Septriasa,True,pemeran,1,Aurora Films
 June & Kopi,2021,Ryan Delon,True,pemeran,2,Aurora Films
-June & Kopi,2021,Makayla Rose Hilli,True,pemeran,3,Aurora Films
+June & Kopi,2021,[di bawah umur],True,pemeran,3,Aurora Films
 Just Mom,2021,Jeihan Angga,True,sutradara,1,Dapur Film
 Just Mom,2021,Christine Hakim,True,pemeran,1,Dapur Film
 Just Mom,2021,Ayushita Nugraha,True,pemeran,2,Dapur Film
@@ -292,20 +292,20 @@ Kadet 1947,2021,Fajar Nugra,True,pemeran,6,Temata
 Kadet 1947,2021,Chicco Kurniawan,True,pemeran,7,Temata
 Kalo Gak Ada Ramadhan,2021,Umank Ady,True,sutradara,1,Size Entertainment
 Kalo Gak Ada Ramadhan,2021,Dallas Pratama,True,pemeran,1,Size Entertainment
-Kalo Gak Ada Ramadhan,2021,Muzakki Ramdhan,True,pemeran,2,Size Entertainment
+Kalo Gak Ada Ramadhan,2021,[di bawah umur],True,pemeran,2,Size Entertainment
 Kalo Gak Ada Ramadhan,2021,Arief Didu,True,pemeran,3,Size Entertainment
 Kamu Tidak Sendiri,2021,Arwin T. Wardhana,False,sutradara,1,MNC Pictures
 Kamu Tidak Sendiri,2021,Adinia Wirasti,True,pemeran,1,MNC Pictures
 Kamu Tidak Sendiri,2021,Rio Dewanto,True,pemeran,2,MNC Pictures
 Kamu Tidak Sendiri,2021,Ganindra Bimo,True,pemeran,3,MNC Pictures
-Kamu Tidak Sendiri,2021,Aisyah Aqilah,True,pemeran,4,MNC Pictures
+Kamu Tidak Sendiri,2021,[di bawah umur],True,pemeran,4,MNC Pictures
 Kamu Tidak Sendiri,2021,Sintya Marisca,True,pemeran,5,MNC Pictures
 Kapan Pindah Rumah,2021,Herwin Novianto,True,sutradara,1,KlikFilm Productions
 Kapan Pindah Rumah,2021,Cut Mini Theo,True,pemeran,1,KlikFilm Productions
 Kapan Pindah Rumah,2021,Clara Bernadeth,True,pemeran,2,KlikFilm Productions
 Kapan Pindah Rumah,2021,Mahalini Raharja,True,pemeran,3,KlikFilm Productions
 Kapan Pindah Rumah,2021,Indro (pelawak),True,pemeran,4,KlikFilm Productions
-Kapan Pindah Rumah,2021,Abun Sungkar,True,pemeran,5,KlikFilm Productions
+Kapan Pindah Rumah,2021,[di bawah umur],True,pemeran,5,KlikFilm Productions
 Karena Kamu Cuma Satu,2021,Indra Gunawan (sutradara),True,sutradara,1,KlikFilm Productions
 Karena Kamu Cuma Satu,2021,Kevin Ardilova,True,pemeran,1,KlikFilm Productions
 Karena Kamu Cuma Satu,2021,Ayushita,True,pemeran,2,KlikFilm Productions
@@ -313,19 +313,19 @@ Karena Kamu Cuma Satu,2021,Joe Project P,True,pemeran,3,KlikFilm Productions
 Karena Kamu Cuma Satu,2021,Asrul Dahlan,True,pemeran,4,KlikFilm Productions
 Karena Kamu Cuma Satu,2021,Oded Kravitz,True,pemeran,5,KlikFilm Productions
 Kau & Dia,2021,Ivan Bandhito,False,sutradara,1,Volks Creative
-Kau & Dia,2021,Anneth Delliecia,True,pemeran,1,Volks Creative
-Kau & Dia,2021,Zara Leola,True,pemeran,2,Volks Creative
+Kau & Dia,2021,[di bawah umur],True,pemeran,1,Volks Creative
+Kau & Dia,2021,[di bawah umur],True,pemeran,2,Volks Creative
 Kau & Dia,2021,Ari Irham,True,pemeran,3,Volks Creative
 Kau & Dia,2021,Rheno Poetiray,True,pemeran,4,Volks Creative
 Kau & Dia,2021,Wulan Guritno,True,pemeran,5,Volks Creative
 Kau & Dia,2021,Enda,True,pemeran,6,Volks Creative
 Kau & Dia,2021,Endhita,True,pemeran,7,Volks Creative
-Kau & Dia,2021,Bima Azriel,True,pemeran,8,Volks Creative
+Kau & Dia,2021,[di bawah umur],True,pemeran,8,Volks Creative
 KNK: Santa Claus dari Jakarta?,2021,Jay Sukmo,True,sutradara,1,PIM Pictures
 KNK: Santa Claus dari Jakarta?,2021,Dirly,True,pemeran,1,PIM Pictures
-KNK: Santa Claus dari Jakarta?,2021,Deven Christiandi Putra,True,pemeran,2,PIM Pictures
+KNK: Santa Claus dari Jakarta?,2021,[di bawah umur],True,pemeran,2,PIM Pictures
 KNK: Santa Claus dari Jakarta?,2021,Aurelie Moeremans,True,pemeran,3,PIM Pictures
-KNK: Santa Claus dari Jakarta?,2021,Anneth Delliecia Nasution,True,pemeran,4,PIM Pictures
+KNK: Santa Claus dari Jakarta?,2021,[di bawah umur],True,pemeran,4,PIM Pictures
 Kukira Kau Rumah,2021,Umay Shahab,True,sutradara,1,MD Pictures
 Kukira Kau Rumah,2021,Prilly Latuconsina,True,pemeran,1,MD Pictures
 Kukira Kau Rumah,2021,Jourdy Pranata,True,pemeran,2,MD Pictures
@@ -354,8 +354,8 @@ Layla Majnun,2021,Natasha Rizki,True,pemeran,7,Starvision Plus
 Layla Majnun,2021,Eriska Rein,True,pemeran,8,Starvision Plus
 Layla Majnun,2021,Landung Simatupang,True,pemeran,9,Starvision Plus
 Layla Majnun,2021,August Melasz,True,pemeran,10,Starvision Plus
-Layla Majnun,2021,Chantiq Schagerl,True,pemeran,11,Starvision Plus
-Layla Majnun,2021,Cut Ashifa,True,pemeran,12,Starvision Plus
+Layla Majnun,2021,[di bawah umur],True,pemeran,11,Starvision Plus
+Layla Majnun,2021,[di bawah umur],True,pemeran,12,Starvision Plus
 Layla Majnun,2021,Aida Cabieva,False,pemeran,13,Starvision Plus
 Layla Majnun,2021,Angelia Livie,True,pemeran,14,Starvision Plus
 Layla Majnun,2021,Murad Ismayil,False,pemeran,15,Starvision Plus
@@ -421,11 +421,11 @@ Notebook (film 2021),2021,Ira Wibowo,True,pemeran,4,Screenmedia Films
 Notebook (film 2021),2021,Dominique Sanda,True,pemeran,5,Screenmedia Films
 Notebook (film 2021),2021,Eko Mulyadi,True,pemeran,6,Screenmedia Films
 Nussa (film),2021,Bony Wirasmono,False,sutradara,1,The Little Giantz
-Nussa (film),2021,Muzakki Ramdhan,True,pemeran,1,The Little Giantz
+Nussa (film),2021,[di bawah umur],True,pemeran,1,The Little Giantz
 Nussa (film),2021,Aysha Raazana Ocean Fajar,False,pemeran,2,The Little Giantz
-Nussa (film),2021,Ali Fikry,True,pemeran,3,The Little Giantz
+Nussa (film),2021,[di bawah umur],True,pemeran,3,The Little Giantz
 Nussa (film),2021,Malka Hayfa Asy'ari,False,pemeran,4,The Little Giantz
-Nussa (film),2021,Widuri Putri Sasono,True,pemeran,5,The Little Giantz
+Nussa (film),2021,[di bawah umur],True,pemeran,5,The Little Giantz
 Nussa (film),2021,Fenita Arie,True,pemeran,6,The Little Giantz
 Nussa (film),2021,Alex Abbad,True,pemeran,7,The Little Giantz
 Nussa (film),2021,Maudy Koesnaedi,True,pemeran,8,The Little Giantz
@@ -461,7 +461,7 @@ Penyalin Cahaya,2021,Chicco Kurniawan,True,pemeran,3,Rekata Studio
 Penyalin Cahaya,2021,Dea Panendra,True,pemeran,4,Rekata Studio
 Penyalin Cahaya,2021,Jerome Kurnia,True,pemeran,5,Rekata Studio
 Perjalanan Pertama,2021,Arief Malinmudo,True,sutradara,1,Mahakarya Pictures
-Perjalanan Pertama,2021,Muzakki Ramdhan,True,pemeran,1,Mahakarya Pictures
+Perjalanan Pertama,2021,[di bawah umur],True,pemeran,1,Mahakarya Pictures
 Perjalanan Pertama,2021,Ahmad Tarmimi Siregar,True,pemeran,2,Mahakarya Pictures
 Perjalanan Pertama,2021,Adinda Thomas,True,pemeran,3,Mahakarya Pictures
 Perjalanan Pertama,2021,Randy Pangalila,True,pemeran,4,Mahakarya Pictures
@@ -469,7 +469,7 @@ Perjalanan Pertama,2021,Gilang Dirga,True,pemeran,5,Mahakarya Pictures
 Perjalanan Pertama,2021,Komo Ricky,True,pemeran,6,Mahakarya Pictures
 Perjalanan Pertama,2021,Angelica Petra,False,pemeran,7,Mahakarya Pictures
 Persahabatan Bagai Kepompong,2021,Sentot Sahid,False,sutradara,1,Frame Ritz
-Persahabatan Bagai Kepompong,2021,Yasmin Napper,True,pemeran,1,Frame Ritz
+Persahabatan Bagai Kepompong,2021,[di bawah umur],True,pemeran,1,Frame Ritz
 Persahabatan Bagai Kepompong,2021,Bio One,True,pemeran,2,Frame Ritz
 Persahabatan Bagai Kepompong,2021,Cut Beby Tsabina,True,pemeran,3,Frame Ritz
 Persahabatan Bagai Kepompong,2021,Shanice Margaretha,True,pemeran,4,Frame Ritz
@@ -500,8 +500,8 @@ Positif (film),2021,Sekar Sari,True,pemeran,2,Komite Penanganan COVID-19 dan Pem
 Positif (film),2021,Broto Wijayanto,True,pemeran,3,Komite Penanganan COVID-19 dan Pemulihan Ekonomi Nasional
 Preman (film 2021),2021,Randolph Zaini,True,sutradara,1,Introversy
 Preman (film 2021),2021,Khiva Iskak,True,pemeran,1,Introversy
-Preman (film 2021),2021,Farell Akbar,True,pemeran,2,Introversy
-Preman (film 2021),2021,Muzakki Ramdhan,True,pemeran,3,Introversy
+Preman (film 2021),2021,[di bawah umur],True,pemeran,2,Introversy
+Preman (film 2021),2021,[di bawah umur],True,pemeran,3,Introversy
 Preman (film 2021),2021,Kiki Narendra,True,pemeran,4,Introversy
 Preman (film 2021),2021,Salvita Decorte,True,pemeran,5,Introversy
 Preman (film 2021),2021,Revaldo,True,pemeran,6,Introversy
@@ -549,7 +549,7 @@ Saidjah dan Adinda (film),2021,Claudio,True,pemeran,10,Kementerian Pendidikan da
 Sampai Jadi Debu,2021,Eman Pradipta,False,sutradara,1,KlikFilm
 Sampai Jadi Debu,2021,Cut Mini Theo,True,pemeran,1,KlikFilm
 Sampai Jadi Debu,2021,Wafda Saifan,True,pemeran,2,KlikFilm
-Sampai Jadi Debu,2021,Yasamin Jasem,True,pemeran,3,KlikFilm
+Sampai Jadi Debu,2021,[di bawah umur],True,pemeran,3,KlikFilm
 Sampai Jadi Debu,2021,Ully Triani,True,pemeran,4,KlikFilm
 Sampai Jadi Debu,2021,Eduwart Manalu,True,pemeran,5,KlikFilm
 Selesai (film),2021,Tompi,True,sutradara,1,Beyoutiful Pictures
@@ -616,8 +616,8 @@ Surga yang Tak Dirindukan 3,2021,Pritagita Arianegara,True,sutradara,1,MD Pictur
 Surga yang Tak Dirindukan 3,2021,Fedi Nuril,True,pemeran,1,MD Pictures
 Surga yang Tak Dirindukan 3,2021,Marsha Timothy,True,pemeran,2,MD Pictures
 Surga yang Tak Dirindukan 3,2021,Reza Rahadian,True,pemeran,3,MD Pictures
-Surga yang Tak Dirindukan 3,2021,Zara Leola,True,pemeran,4,MD Pictures
-Surga yang Tak Dirindukan 3,2021,Ali Fikry,True,pemeran,5,MD Pictures
+Surga yang Tak Dirindukan 3,2021,[di bawah umur],True,pemeran,4,MD Pictures
+Surga yang Tak Dirindukan 3,2021,[di bawah umur],True,pemeran,5,MD Pictures
 Surga yang Tak Dirindukan 3,2021,Lydia Kandou,True,pemeran,6,MD Pictures
 Surga yang Tak Dirindukan 3,2021,Kemal Palevi,True,pemeran,7,MD Pictures
 Surga yang Tak Dirindukan 3,2021,Tanta Ginting,True,pemeran,8,MD Pictures
@@ -657,7 +657,7 @@ Tenang (film),2021,Gamaliel Eleazar,True,pemeran,4,Cerita Films
 Tenang (film),2021,Zozo,False,pemeran,5,Cerita Films
 Tentang Rindu,2021,Dyan Sunu Prastowo,False,sutradara,1,KlikFilm Productions
 Tentang Rindu,2021,Omar Daniel,True,pemeran,1,KlikFilm Productions
-Tentang Rindu,2021,Aurora Ribero,True,pemeran,2,KlikFilm Productions
+Tentang Rindu,2021,[di bawah umur],True,pemeran,2,KlikFilm Productions
 Tentang Rindu,2021,Ayu Dyah Pasha,True,pemeran,3,KlikFilm Productions
 Tentang Rindu,2021,Dennis Adhiswara,True,pemeran,4,KlikFilm Productions
 "Terima Kasih Emak, Terima Kasih Abah",2021,Dedi Setiadi,True,sutradara,1,Alimi Pictures
@@ -721,8 +721,8 @@ X&Y (film),2021,Giovanno Dhivaldi,False,pemeran,5,Studio Antelope
 Yang Tak Tergantikan,2021,Herwin Novianto,True,sutradara,1,Falcon Pictures
 Yang Tak Tergantikan,2021,Lulu Tobing,True,pemeran,1,Falcon Pictures
 Yang Tak Tergantikan,2021,Dewa Dayana,True,pemeran,2,Falcon Pictures
-Yang Tak Tergantikan,2021,Yasamin Jasem,True,pemeran,3,Falcon Pictures
-Yang Tak Tergantikan,2021,Maisha Kanna,True,pemeran,4,Falcon Pictures
+Yang Tak Tergantikan,2021,[di bawah umur],True,pemeran,3,Falcon Pictures
+Yang Tak Tergantikan,2021,[di bawah umur],True,pemeran,4,Falcon Pictures
 Yowis Ben 3,2021,Fajar Nugros,True,sutradara,1,Starvision Plus
 Yowis Ben 3,2021,Bayu Skak,True,sutradara,2,Starvision Plus
 Yowis Ben 3,2021,Bayu Skak,True,pemeran,1,Starvision Plus
@@ -753,10 +753,9 @@ Yuni (film),2021,Arawinda Kirana,True,pemeran,1,Fourcolours Films
 Yuni (film),2021,Kevin Ardilova,True,pemeran,2,Fourcolours Films
 Yuni (film),2021,Dimas Aditya,True,pemeran,3,Fourcolours Films
 Zerre: Pendekar Ufuk Timur,2021,R. Jiwo Kusumo,True,sutradara,1,Kalchakra Multi Sinema
-Zerre: Pendekar Ufuk Timur,2021,KP. Sutrisno Sastroadiningrat,True,sutradara,2,Kalchakra Multi Sinema
 Zerre: Pendekar Ufuk Timur,2021,Yudas Alep Itlay,False,pemeran,1,Kalchakra Multi Sinema
 Zerre: Pendekar Ufuk Timur,2021,Aditya Zoni,True,pemeran,2,Kalchakra Multi Sinema
-Zerre: Pendekar Ufuk Timur,2021,Aisyah Aqilah,True,pemeran,3,Kalchakra Multi Sinema
+Zerre: Pendekar Ufuk Timur,2021,[di bawah umur],True,pemeran,3,Kalchakra Multi Sinema
 Zerre: Pendekar Ufuk Timur,2021,Verdi Solaiman,True,pemeran,4,Kalchakra Multi Sinema
 Zerre: Pendekar Ufuk Timur,2021,Yama Carlos,True,pemeran,5,Kalchakra Multi Sinema
 Zerre: Pendekar Ufuk Timur,2021,Ditha Samantha,True,pemeran,6,Kalchakra Multi Sinema

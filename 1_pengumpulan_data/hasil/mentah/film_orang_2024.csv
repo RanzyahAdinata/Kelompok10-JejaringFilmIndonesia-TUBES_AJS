@@ -3,17 +3,17 @@ film,tahun,nama,ada_link,peran,urutan,studio
 1 Kakak 7 Ponakan (film),2024,Chicco Kurniawan,True,pemeran,1,Mandela Pictures
 1 Kakak 7 Ponakan (film),2024,Amanda Rawles,True,pemeran,2,Mandela Pictures
 1 Kakak 7 Ponakan (film),2024,Fatih Unru,True,pemeran,3,Mandela Pictures
-1 Kakak 7 Ponakan (film),2024,Freya Jayawardana,True,pemeran,4,Mandela Pictures
+1 Kakak 7 Ponakan (film),2024,[di bawah umur],True,pemeran,4,Mandela Pictures
 1 Kakak 7 Ponakan (film),2024,"name=""Freya""",False,pemeran,5,Mandela Pictures
 1 Kakak 7 Ponakan (film),2024,"Freya Jayawardana dikreditkan sebagai ""Freya JKT48"".",False,pemeran,6,Mandela Pictures
 1 Kakak 7 Ponakan (film),2024,Ahmad Nadif,False,pemeran,7,Mandela Pictures
-1 Kakak 7 Ponakan (film),2024,Kawai Labiba,False,pemeran,8,Mandela Pictures
+1 Kakak 7 Ponakan (film),2024,Kawai Labiba,True,pemeran,8,Mandela Pictures
 1 Kakak 7 Ponakan (film),2024,Ringgo Agus Rahman,True,pemeran,9,Mandela Pictures
 1 Kakak 7 Ponakan (film),2024,Niken Anjani,True,pemeran,10,Mandela Pictures
 1 Kakak 7 Ponakan (film),2024,Kiki Narendra,True,pemeran,11,Mandela Pictures
 1 Kakak 7 Ponakan (film),2024,Maudy Koesnaedy,True,pemeran,12,Mandela Pictures
 2nd Miracle in Cell No. 7,2024,Herwin Novianto,True,sutradara,1,Falcon Pictures
-2nd Miracle in Cell No. 7,2024,Graciella Abigail,True,pemeran,1,Falcon Pictures
+2nd Miracle in Cell No. 7,2024,[di bawah umur],True,pemeran,1,Falcon Pictures
 2nd Miracle in Cell No. 7,2024,Denny Sumargo,True,pemeran,2,Falcon Pictures
 2nd Miracle in Cell No. 7,2024,Indro (pelawak),True,pemeran,3,Falcon Pictures
 2nd Miracle in Cell No. 7,2024,Tora Sudiro,True,pemeran,4,Falcon Pictures
@@ -22,12 +22,12 @@ film,tahun,nama,ada_link,peran,urutan,studio
 2nd Miracle in Cell No. 7,2024,Bryan Domani,True,pemeran,7,Falcon Pictures
 2nd Miracle in Cell No. 7,2024,Marsha Timothy,True,pemeran,8,Falcon Pictures
 2nd Miracle in Cell No. 7,2024,Vino G. Bastian,True,pemeran,9,Falcon Pictures
-Agak Laen,2024,Muhadkly Acho,True,sutradara,1,Imajinari Pictures
-Agak Laen,2024,Bene Dion,True,pemeran,1,Imajinari Pictures
-Agak Laen,2024,Oki Rengga,True,pemeran,2,Imajinari Pictures
-Agak Laen,2024,Indra Jegel,True,pemeran,3,Imajinari Pictures
-Agak Laen,2024,Boris Bokir,True,pemeran,4,Imajinari Pictures
-Agak Laen,2024,Tissa Biani,True,pemeran,5,Imajinari Pictures
+Agak Laen,2024,Muhadkly Acho,True,sutradara,1,Imajinari
+Agak Laen,2024,Bene Dion,True,pemeran,1,Imajinari
+Agak Laen,2024,Oki Rengga,True,pemeran,2,Imajinari
+Agak Laen,2024,Indra Jegel,True,pemeran,3,Imajinari
+Agak Laen,2024,Boris Bokir,True,pemeran,4,Imajinari
+Agak Laen,2024,Tissa Biani,True,pemeran,5,Imajinari
 Air Mata Buaya (film 2024),2024,Tumpal Tampubolon,True,sutradara,1,Talamedia
 Air Mata Buaya (film 2024),2024,Yusuf Mahardika,True,pemeran,1,Talamedia
 Air Mata Buaya (film 2024),2024,Zulfa Maharani,True,pemeran,2,Talamedia
@@ -154,11 +154,11 @@ Dealova (film 2024),2024,Vania Valencia,True,pemeran,4,Flix Pictures
 Dealova (film 2024),2024,Riafinola Ifani Sari,True,pemeran,5,Flix Pictures
 Dilan 1983: Wo Ai Ni,2024,Fajar Bustomi,True,sutradara,1,Falcon Pictures
 Dilan 1983: Wo Ai Ni,2024,Pidi Baiq,True,sutradara,2,Falcon Pictures
-Dilan 1983: Wo Ai Ni,2024,Muhammad Adhiyat,True,pemeran,1,Falcon Pictures
-Dilan 1983: Wo Ai Ni,2024,Malea Emma,True,pemeran,2,Falcon Pictures
+Dilan 1983: Wo Ai Ni,2024,[di bawah umur],True,pemeran,1,Falcon Pictures
+Dilan 1983: Wo Ai Ni,2024,[di bawah umur],True,pemeran,2,Falcon Pictures
 Dilan 1983: Wo Ai Ni,2024,Ira Wibowo,True,pemeran,3,Falcon Pictures
 Dilan 1983: Wo Ai Ni,2024,Bucek Depp,True,pemeran,4,Falcon Pictures
-Dilan 1983: Wo Ai Ni,2024,Graciella Abigail,True,pemeran,5,Falcon Pictures
+Dilan 1983: Wo Ai Ni,2024,[di bawah umur],True,pemeran,5,Falcon Pictures
 Dinda (film),2024,Monty Tiwa,True,sutradara,1,MD Pictures
 Dinda (film),2024,Syifa Hadju,True,pemeran,1,MD Pictures
 Dinda (film),2024,Angga Yunanda,True,pemeran,2,MD Pictures
@@ -202,7 +202,7 @@ Hidup Ini Terlalu Banyak Kamu,2024,Adinia Wirasti,True,pemeran,1,Multivision Plu
 Hidup Ini Terlalu Banyak Kamu,2024,Ajil Ditto,True,pemeran,2,Multivision Plus
 Hidup Ini Terlalu Banyak Kamu,2024,Hanggini,True,pemeran,3,Multivision Plus
 Hidup Ini Terlalu Banyak Kamu,2024,Shania Gracia,True,pemeran,4,Multivision Plus
-Hidup Ini Terlalu Banyak Kamu,2024,Ciara Nadine Brosnan,True,pemeran,5,Multivision Plus
+Hidup Ini Terlalu Banyak Kamu,2024,[di bawah umur],True,pemeran,5,Multivision Plus
 Home Sweet Loan,2024,Sabrina Rochelle Kalangie,True,sutradara,1,Visinema Pictures
 Home Sweet Loan,2024,Yunita Siregar,True,pemeran,1,Visinema Pictures
 Home Sweet Loan,2024,Derby Romero,True,pemeran,2,Visinema Pictures
@@ -221,7 +221,7 @@ Ipar adalah Maut,2024,Hanung Bramantyo,True,sutradara,1,MD Pictures
 Ipar adalah Maut,2024,Michelle Ziudith,True,pemeran,1,MD Pictures
 Ipar adalah Maut,2024,Deva Mahenra,True,pemeran,2,MD Pictures
 Ipar adalah Maut,2024,Davina Karamoy,True,pemeran,3,MD Pictures
-Ipar adalah Maut,2024,Alesha Fadillah,True,pemeran,4,MD Pictures
+Ipar adalah Maut,2024,[di bawah umur],True,pemeran,4,MD Pictures
 Ipar adalah Maut,2024,Dewi Irawan,True,pemeran,5,MD Pictures
 Jagat Alam Gaib: Sinden Gaib,2024,Faozan Rizal,True,sutradara,1,Kharisma Starvision Plus
 Jagat Alam Gaib: Sinden Gaib,2024,Sara Fajira,True,pemeran,1,Kharisma Starvision Plus
@@ -262,7 +262,7 @@ Kaka Boss,2024,Abdur Arsyad,True,pemeran,6,Imajinari Pictures
 Kaka Boss,2024,Nowela Elizabeth Auparay,True,pemeran,7,Imajinari Pictures
 Kaka Boss,2024,Elsa Japasal,True,pemeran,8,Imajinari Pictures
 Kaka Boss,2024,YoRI,True,pemeran,9,Imajinari Pictures
-Kaka Boss,2024,Bima Azriel,True,pemeran,10,Imajinari Pictures
+Kaka Boss,2024,[di bawah umur],True,pemeran,10,Imajinari Pictures
 Kaka Boss,2024,Teddy Adhitya,True,pemeran,11,Imajinari Pictures
 Kaka Boss,2024,Ge Pamungkas,True,pemeran,12,Imajinari Pictures
 Kaka Boss,2024,Priska Baru Segu,True,pemeran,13,Imajinari Pictures
@@ -276,13 +276,13 @@ Kang Mak from Pee Mak,2024,Indra Jegel,True,pemeran,5,Falcon Pictures
 Kang Mak from Pee Mak,2024,Rigen Rakelna,True,pemeran,6,Falcon Pictures
 Kemah Terlarang: Kesurupan Massal,2024,Ginanti Rona,True,sutradara,1,Rapi Films
 Kemah Terlarang: Kesurupan Massal,2024,Callista Arum,True,pemeran,1,Rapi Films
-Kemah Terlarang: Kesurupan Massal,2024,Nayla D. Purnama,True,pemeran,2,Rapi Films
+Kemah Terlarang: Kesurupan Massal,2024,[di bawah umur],True,pemeran,2,Rapi Films
 Kemah Terlarang: Kesurupan Massal,2024,Derby Romero,True,pemeran,3,Rapi Films
 Kemah Terlarang: Kesurupan Massal,2024,Fatih Unru,True,pemeran,4,Rapi Films
 Kemah Terlarang: Kesurupan Massal,2024,Zenia Zein,False,pemeran,5,Rapi Films
 Kereta Berdarah,2024,Rizal Mantovani,True,sutradara,1,Multivision Plus
 Kereta Berdarah,2024,Hana Malasan,True,pemeran,1,Multivision Plus
-Kereta Berdarah,2024,Zara Leola,True,pemeran,2,Multivision Plus
+Kereta Berdarah,2024,[di bawah umur],True,pemeran,2,Multivision Plus
 Kereta Berdarah,2024,Kiki Narendra,True,pemeran,3,Multivision Plus
 Kereta Berdarah,2024,Putri Ayudya,True,pemeran,4,Multivision Plus
 Kereta Berdarah,2024,Yama Carlos,True,pemeran,5,Multivision Plus
@@ -301,8 +301,8 @@ Kuasa Gelap,2024,Bobby Prasetyo,True,sutradara,1,Paragon Pictures
 Kuasa Gelap,2024,Jerome Kurnia,True,pemeran,1,Paragon Pictures
 Kuasa Gelap,2024,Lukman Sardi,True,pemeran,2,Paragon Pictures
 Kuasa Gelap,2024,Astrid Tiar,True,pemeran,3,Paragon Pictures
-Kuasa Gelap,2024,Lea Ciarachel,True,pemeran,4,Paragon Pictures
-Kuasa Gelap,2024,Freya Jayawardana,True,pemeran,5,Paragon Pictures
+Kuasa Gelap,2024,[di bawah umur],True,pemeran,4,Paragon Pictures
+Kuasa Gelap,2024,[di bawah umur],True,pemeran,5,Paragon Pictures
 Kukejar Mimpi,2024,Indra Gunawan (sutradara),True,sutradara,1,KG Pictures
 Kukejar Mimpi,2024,Aisyah Aqilah,True,pemeran,1,KG Pictures
 Kukejar Mimpi,2024,Oka Antara,True,pemeran,2,KG Pictures
@@ -373,7 +373,7 @@ Melodate,2024,Jourdy Pranata,True,pemeran,1,Clock Work Films
 Melodate,2024,Caitlin Halderman,True,pemeran,2,Clock Work Films
 Melodate,2024,Aida Nurmala,True,pemeran,3,Clock Work Films
 Melodate,2024,Raia Wahab,True,pemeran,4,Clock Work Films
-Melodate,2024,Greesella Adhalia,True,pemeran,5,Clock Work Films
+Melodate,2024,[di bawah umur],True,pemeran,5,Clock Work Films
 Mendung Tanpo Udan,2024,Kris Budiman,False,sutradara,1,Nan Entertainment
 Mendung Tanpo Udan,2024,Yunita Siregar,True,pemeran,1,Nan Entertainment
 Mendung Tanpo Udan,2024,Erick Estrada,True,pemeran,2,Nan Entertainment
@@ -391,7 +391,7 @@ Modal Nekad,2024,Gading Marten,True,pemeran,1,Starvision
 Munkar (film),2024,Anggy Umbara,True,sutradara,1,Pichouse Films
 Munkar (film),2024,Adhisty Zara,True,pemeran,1,Pichouse Films
 Munkar (film),2024,Ratu Sofya,True,pemeran,2,Pichouse Films
-Munkar (film),2024,Saskia Chadwick,True,pemeran,3,Pichouse Films
+Munkar (film),2024,[di bawah umur],True,pemeran,3,Pichouse Films
 Munkar (film),2024,Kaneishia Yusuf,True,pemeran,4,Pichouse Films
 Munkar (film),2024,Khadijah Aruma,False,pemeran,5,Pichouse Films
 OOTD: Outfit of the Designer,2024,Dimas Anggara,True,sutradara,1,NIH Pictures
@@ -442,23 +442,23 @@ Perjalanan Pembuktian Cinta,2024,"Teuku Ryan (pemeran, lahir 1994)",True,pemeran
 Perjalanan Pembuktian Cinta,2024,Donny Damara,True,pemeran,3,FMM Studios
 Perjalanan Pembuktian Cinta,2024,Yayu Unru,True,pemeran,4,FMM Studios
 Perjalanan Pembuktian Cinta,2024,Elma Theana,True,pemeran,5,FMM Studios
-Perjanjian Setan,2024,Farid Dermawan,False,sutradara,1,
-Perjanjian Setan,2024,Callista Arum,True,pemeran,1,
-Perjanjian Setan,2024,Kenny Austin,True,pemeran,2,
-Perjanjian Setan,2024,Gemi Nastiti,False,pemeran,3,
-Perjanjian Setan,2024,Jessica Shaina,True,pemeran,4,
-Perjanjian Setan,2024,Surya Rangga Kusumah,False,pemeran,5,
-Perjanjian Setan,2024,TJ Ruth,True,pemeran,6,
+Perjanjian Setan,2024,Farid Dermawan,False,sutradara,1,MPS Pictures
+Perjanjian Setan,2024,Callista Arum,True,pemeran,1,MPS Pictures
+Perjanjian Setan,2024,Kenny Austin,True,pemeran,2,MPS Pictures
+Perjanjian Setan,2024,Gemi Nastiti,True,pemeran,3,MPS Pictures
+Perjanjian Setan,2024,Jessica Shaina,True,pemeran,4,MPS Pictures
+Perjanjian Setan,2024,TJ Ruth,True,pemeran,5,MPS Pictures
+Perjanjian Setan,2024,Surya Rangga Kusumah,False,pemeran,6,MPS Pictures
 Petak Umpet (film),2024,Rizal Mantovani,True,sutradara,1,MD Pictures
 Petak Umpet (film),2024,Randy Martin,True,pemeran,1,MD Pictures
-Petak Umpet (film),2024,Saskia Chadwick,True,pemeran,2,MD Pictures
-Petak Umpet (film),2024,Alesha Fadillah,True,pemeran,3,MD Pictures
+Petak Umpet (film),2024,[di bawah umur],True,pemeran,2,MD Pictures
+Petak Umpet (film),2024,[di bawah umur],True,pemeran,3,MD Pictures
 Petak Umpet (film),2024,Adam Farrel,True,pemeran,4,MD Pictures
 Petak Umpet (film),2024,Jared Ali,False,pemeran,5,MD Pictures
 Petualangan Anak Penangkap Hantu,2024,Jose Poernomo,True,sutradara,1,MNC Pictures
-Petualangan Anak Penangkap Hantu,2024,Muhammad Adhiyat,True,pemeran,1,MNC Pictures
-Petualangan Anak Penangkap Hantu,2024,Muzakki Ramdhan,True,pemeran,2,MNC Pictures
-Petualangan Anak Penangkap Hantu,2024,Giselle Tambunan,True,pemeran,3,MNC Pictures
+Petualangan Anak Penangkap Hantu,2024,[di bawah umur],True,pemeran,1,MNC Pictures
+Petualangan Anak Penangkap Hantu,2024,[di bawah umur],True,pemeran,2,MNC Pictures
+Petualangan Anak Penangkap Hantu,2024,[di bawah umur],True,pemeran,3,MNC Pictures
 Petualangan Anak Penangkap Hantu,2024,Andy Boim,False,pemeran,4,MNC Pictures
 Petualangan Anak Penangkap Hantu,2024,Adinda Thomas,True,pemeran,5,MNC Pictures
 Possession: Kerasukan,2024,Ertanto Robby Soediskam,True,sutradara,1,Falcon Pictures
@@ -537,7 +537,7 @@ Samsara (film),2024,Ario Bayu,True,pemeran,1,Cineria Films
 Samsara (film),2024,Juliet Widyasari Burnett,False,pemeran,2,Cineria Films
 Santet Segoro Pitu,2024,Tommy Dewo,False,sutradara,1,Hitmaker Studios
 Santet Segoro Pitu,2024,Ari Irham,True,pemeran,1,Hitmaker Studios
-Santet Segoro Pitu,2024,Sandrinna Michelle,True,pemeran,2,Hitmaker Studios
+Santet Segoro Pitu,2024,[di bawah umur],True,pemeran,2,Hitmaker Studios
 Santet Segoro Pitu,2024,Christian Sugiono,True,pemeran,3,Hitmaker Studios
 Santet Segoro Pitu,2024,Sara Wijayanto,True,pemeran,4,Hitmaker Studios
 Sehidup Semati,2024,Upi Avianto,True,sutradara,1,Kharisma Starvision Plus
@@ -555,7 +555,7 @@ Sekawan Limo,2024,Benidictivity,True,pemeran,5,Kharisma Starvision Plus
 Sengkolo: Malam Satu Suro,2024,Hanny R. Saputra,True,sutradara,1,Multivision Plus
 Sengkolo: Malam Satu Suro,2024,Donny Alamsyah,True,pemeran,1,Multivision Plus
 Sengkolo: Malam Satu Suro,2024,Fauzan Nasrul,True,pemeran,2,Multivision Plus
-Sengkolo: Malam Satu Suro,2024,Anantya Kirana,True,pemeran,3,Multivision Plus
+Sengkolo: Malam Satu Suro,2024,[di bawah umur],True,pemeran,3,Multivision Plus
 Sengkolo: Malam Satu Suro,2024,Kenya Nindia,False,pemeran,4,Multivision Plus
 Sengkolo: Malam Satu Suro,2024,Nesia Weroza Puspa,False,pemeran,5,Multivision Plus
 Seni Memahami Kekasih,2024,Jeihan Angga,True,sutradara,1,IDN Pictures
@@ -582,8 +582,8 @@ Si Juki the Movie: Harta Pulau Monyet,2024,Megan Domani,True,pemeran,5,Falcon Pi
 Siksa Kubur (film),2024,Joko Anwar,True,sutradara,1,Come and See Pictures
 Siksa Kubur (film),2024,Faradina Mufti,True,pemeran,1,Come and See Pictures
 Siksa Kubur (film),2024,Reza Rahadian,True,pemeran,2,Come and See Pictures
-Siksa Kubur (film),2024,Widuri Puteri,True,pemeran,3,Come and See Pictures
-Siksa Kubur (film),2024,Muzakki Ramdhan,True,pemeran,4,Come and See Pictures
+Siksa Kubur (film),2024,[di bawah umur],True,pemeran,3,Come and See Pictures
+Siksa Kubur (film),2024,[di bawah umur],True,pemeran,4,Come and See Pictures
 Siksa Kubur (film),2024,Christine Hakim,True,pemeran,5,Come and See Pictures
 Sorop,2024,Upi,True,sutradara,1,MD Pictures
 Sorop,2024,Hana Malasan,True,pemeran,1,MD Pictures
@@ -599,7 +599,7 @@ Suami yang Lain,2024,Alex Abbad,True,pemeran,5,Bawana Entertainment
 Sumala,2024,Rizal Mantovani,True,sutradara,1,Hitmaker Studios
 Sumala,2024,Luna Maya,True,pemeran,1,Hitmaker Studios
 Sumala,2024,Darius Sinathrya,True,pemeran,2,Hitmaker Studios
-Sumala,2024,Makayla Rose,True,pemeran,3,Hitmaker Studios
+Sumala,2024,[di bawah umur],True,pemeran,3,Hitmaker Studios
 Tanduk Setan,2024,Amriy R. Suwardi,False,sutradara,1,Kharisma Starvision Plus
 Tanduk Setan,2024,Bobby Prasetyo,False,sutradara,2,Kharisma Starvision Plus
 Tanduk Setan,2024,Boy Muhammad,False,pemeran,1,Kharisma Starvision Plus
@@ -640,7 +640,7 @@ The Shadow Strays,2024,Chew Kin Wah,True,pemeran,6,Frontier Pictures
 Titip Surat untuk Tuhan,2024,Karsono Hadi,False,sutradara,1,Clock Work Films
 Titip Surat untuk Tuhan,2024,Marsha Timothy,True,pemeran,1,Clock Work Films
 Titip Surat untuk Tuhan,2024,Donny Damara,True,pemeran,2,Clock Work Films
-Titip Surat untuk Tuhan,2024,Muhammad Adhiyat,True,pemeran,3,Clock Work Films
+Titip Surat untuk Tuhan,2024,[di bawah umur],True,pemeran,3,Clock Work Films
 Titip Surat untuk Tuhan,2024,Olivia Morrison,True,pemeran,4,Clock Work Films
 Titip Surat untuk Tuhan,2024,Verdi Solaiman,True,pemeran,5,Clock Work Films
 Trinil: Kembalikan Tubuhku,2024,Hanung Bramantyo,True,sutradara,1,Dapur Film
@@ -660,7 +660,7 @@ Tulang Belulang Tulang,2024,Ratu Tika Bravani,True,pemeran,8,Adhya Pictures
 Tulang Belulang Tulang,2024,Eduwart Manalu,True,pemeran,9,Adhya Pictures
 Tulang Belulang Tulang,2024,Jajang C. Noer,True,pemeran,10,Adhya Pictures
 Vina: Sebelum 7 Hari,2024,Anggy Umbara,True,sutradara,1,Dee Company
-Vina: Sebelum 7 Hari,2024,Nayla D. Purnama,True,pemeran,1,Dee Company
+Vina: Sebelum 7 Hari,2024,[di bawah umur],True,pemeran,1,Dee Company
 Vina: Sebelum 7 Hari,2024,Lydia Kandou,True,pemeran,2,Dee Company
 Vina: Sebelum 7 Hari,2024,Gisellma Firmansyah,True,pemeran,3,Dee Company
 Vina: Sebelum 7 Hari,2024,Pritt Timothy,True,pemeran,4,Dee Company

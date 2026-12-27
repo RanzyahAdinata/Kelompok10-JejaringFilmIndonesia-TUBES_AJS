@@ -6,9 +6,9 @@
   "berarah": false,
   "berbobot": true,
   "bertanggal": true,
-  "jumlah_simpul": 2128,
-  "jumlah_sisi": 13455,
-  "jumlah_film": 1092,
+  "jumlah_simpul": 2134,
+  "jumlah_sisi": 13554,
+  "jumlah_film": 1102,
   "rentang_waktu": {
     "awal": 2016,
     "akhir": 2025
@@ -16,20 +16,20 @@
   "periode": {
     "sebelum_pandemi": {
       "tahun": "2016-2019",
-      "jumlah_film": 474,
-      "jumlah_simpul": 1291,
-      "jumlah_sisi": 6174
+      "jumlah_film": 483,
+      "jumlah_simpul": 1303,
+      "jumlah_sisi": 6279
     },
     "selama_pandemi": {
       "tahun": "2020-2021",
-      "jumlah_film": 178,
-      "jumlah_simpul": 671,
-      "jumlah_sisi": 2370
+      "jumlah_film": 179,
+      "jumlah_simpul": 669,
+      "jumlah_sisi": 2369
     },
     "sesudah_pandemi": {
       "tahun": "2022-2025",
       "jumlah_film": 440,
-      "jumlah_simpul": 1064,
+      "jumlah_simpul": 1063,
       "jumlah_sisi": 5306
     }
   },
@@ -56,40 +56,43 @@
   ],
   "lisensi": "CC BY-SA 4.0",
   "pembersihan": {
-    "baris_masukan": 7361,
-    "orang_unik_masukan": 2839,
-    "baris_bukan_orang_dibuang": 3,
+    "baris_masukan": 7437,
+    "orang_unik_masukan": 2851,
+    "baris_bukan_orang_dibuang": 2,
     "nilai_bukan_orang": [
       "<small>(production controller)</small>",
-      "name=\"Freya\"",
-      "producer=Oswin Bonifanz"
+      "name=\"Freya\""
     ],
     "nama_kurung_terpotong_dirapikan": [],
     "nama_ganda_dipecah": [],
-    "id_nama_digabung_ke_wiki": 132,
+    "id_nama_digabung_ke_wiki": 134,
     "id_nama_digabung_ke_varian_nama": 2,
     "alias_manual_diterapkan": [
       "nama:abu",
-      "nama:gareth_evans",
-      "nama:irham_acho_bahtiar",
-      "nama:muhammad_yusuf",
+      "nama:arwin_t._wardhana",
+      "nama:fergie_giovanna_brittany",
+      "nama:iip_s._hanan",
+      "nama:macho_hungan",
       "nama:ody_c._harahap",
+      "nama:surya_r._kusumah",
       "nama:tumming",
       "wiki:abu_(aktor)",
       "wiki:dominique_sanda",
-      "wiki:mario_lawalata_(pemeran)",
+      "wiki:joe_p._project",
+      "wiki:mario_lawalata",
       "wiki:nunung",
+      "wiki:tarzan",
       "wiki:tumming"
     ],
     "id_nama_ambigu_tidak_digabung": [],
     "baris_digabung_perlu_cek_umur": 209,
-    "baris_dibuang_di_bawah_umur_setelah_penyatuan": 1,
-    "orang_dibuang_di_bawah_umur_setelah_penyatuan": 1,
-    "baris_akhir": 7357,
-    "orang_unik_akhir": 2695,
+    "baris_dibuang_di_bawah_umur_setelah_penyatuan": 2,
+    "orang_dibuang_di_bawah_umur_setelah_penyatuan": 2,
+    "baris_akhir": 7433,
+    "orang_unik_akhir": 2699,
     "batas_pemeran": 6,
-    "baris_pemeran_di_luar_batas": 1399
+    "baris_pemeran_di_luar_batas": 1413
   },
-  "tanggal_dibuat": "2026-12-12",
+  "tanggal_dibuat": "2026-12-27",
   "pembuat": "Kelompok 10 Analisis Jejaring Sosial, S1 Informatika Telkom University"
 }

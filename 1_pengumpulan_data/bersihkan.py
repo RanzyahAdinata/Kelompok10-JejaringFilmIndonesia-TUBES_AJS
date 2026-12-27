@@ -8,7 +8,7 @@ Langkah:
   2. Rapikan nama yang kurungnya terpotong dan pecah "A dan B" menjadi dua orang.
   3. Penyatuan entitas: satu orang di dunia nyata = satu id.
        - otomatis: id 'nama:' digabung ke id 'wiki:' yang namanya sama
-       - alias manual: kasus yang tidak bisa digabung otomatis (14 alias)
+       - alias manual: kasus yang tidak bisa digabung otomatis, dicari dengan cari_alias.py
   4. Cek ulang usia orang yang baru digabung ke id 'wiki:'.
   5. Batas pemeran: semua sutradara + 6 pemeran teratas per film.
 
@@ -26,12 +26,12 @@ import pandas as pd
 
 import ambil_data as ad
 
-BATAS_PEMERAN = 6   # rata-rata pemeran di infobox (6,22 dari 1.055 film), lihat hitung_rata_pemeran.py
+BATAS_PEMERAN = 6   # rata-rata pemeran di infobox (6,22) dibulatkan, lihat hitung_rata_pemeran.py
 
 FILE_MASUKAN = os.path.join(ad.BERSIH, "film_orang.csv")
 FILE_KELUARAN = os.path.join(ad.BERSIH, "film_orang_siap.csv")
 FILE_LOG = os.path.join(ad.BERSIH, "log_penyatuan_entitas.json")
-CACHE_UMUR = os.path.join(ad.BERSIH, "cek_umur_penyatuan.json")   # tahun lahir hasil cek, agar tidak ambil ulang
+CACHE_UMUR = os.path.join(ad.BERSIH, "cek_umur_penyatuan.json")   # tahun lahir; hanya disimpan lokal (.gitignore)
 
 # "Nama" yang sebenarnya sisa templat atau kebocoran kolom lain
 POLA_BUKAN_ORANG = re.compile(
@@ -42,22 +42,27 @@ POLA_BUKAN_ORANG = re.compile(
 POLA_KURUNG_TERPOTONG = re.compile(r"\s*\([^)]*$")      # "Teuku Ryan (pemeran"  -> "Teuku Ryan"
 POLA_KETERANGAN = re.compile(r"\s*\([^)]*\)\s*$")       # "Polo (pelawak)"       -> "Polo"
 
-# Alias manual: dua id yang ternyata orang yang sama, dicek dari peran, judul film, studio, dan rekan main.
+# Alias manual: dua id yang ternyata orang yang sama. Calonnya dicari dengan cari_alias.py,
+# lalu diputuskan manusia dari halaman Wikipedia, peran, judul film, studio, dan rekan main.
 ALIAS_MANUAL = {
-    "wiki:gareth_evans_(disambiguasi)": "wiki:gareth_evans_(sutradara)",   # sutradara The Raid
-    "nama:gareth_evans": "wiki:gareth_evans_(sutradara)",
-    "wiki:irhamachobahtiar": "wiki:irham_acho_bahtiar",
-    "nama:irham_acho_bahtiar": "wiki:irham_acho_bahtiar",
-    "wiki:mario_lawalata_(pemeran)": "wiki:mario_lawalata",
-    "nama:muhammad_yusuf": "wiki:muhammad_yusuf_(sutradara)",             # sutradara horor Triple A Films
-    "wiki:muhammad_yusuf": "wiki:muhammad_yusuf_(sutradara)",
+    # tautan ke halaman yang bukan halaman orangnya (disambiguasi, tokoh fiksi, atau belum ada)
+    "wiki:dominique_sanda": "wiki:dominique_sanda_(pemeran,_lahir_1976)",
+    "wiki:mario_lawalata": "wiki:mario_lawalata_(pemeran)",
     "wiki:nunung": "wiki:nunung_(pelawak)",
-    "nama:ody_c._harahap": "wiki:ody_harahap",
-    "nama:abu": "wiki:abu_(artis_makassar)",                              # Abu & Tumming selalu main bersama
-    "wiki:abu_(aktor)": "wiki:abu_(artis_makassar)",
-    "nama:tumming": "wiki:tumming_(artis_makassar)",
+    "wiki:tarzan": "wiki:tarzan_(pelawak)",                                # "Tarzan" = tokoh fiksi
+    "wiki:joe_p._project": "wiki:joe_p_project",
+    "wiki:abu_(aktor)": "wiki:abu_(artis_makassar)",                       # Abu dan Tumming selalu main bersama
     "wiki:tumming": "wiki:tumming_(artis_makassar)",
-    "wiki:dominique_sanda": "wiki:dominique_sanda_(pemeran,_lahir_1976)",  # halaman disambiguasi; filmnya film Indonesia
+    # ditulis tanpa tautan, padahal orangnya sama dengan yang bertautan
+    "nama:abu": "wiki:abu_(artis_makassar)",
+    "nama:tumming": "wiki:tumming_(artis_makassar)",
+    "nama:ody_c._harahap": "wiki:ody_harahap",                             # Ody Chandra Harahap
+    "nama:fergie_giovanna_brittany": "wiki:fergie_brittany",
+    "nama:macho_hungan": "wiki:macho_virgonta_hungan",
+    # nama tengah disingkat
+    "nama:iip_s._hanan": "nama:iip_sariful_hanan",                         # sama-sama sutradara MNC Pictures
+    "nama:arwin_t._wardhana": "nama:arwin_tri_wardhana",
+    "nama:surya_r._kusumah": "nama:surya_rangga_kusumah",
 }
 
 
@@ -141,38 +146,15 @@ def satukan_entitas(data, log):
 
 
 # ---------------------------------------------------------------- langkah 4
-def ambil_lahir_online(data, belum):
-    """Tahun lahir (Wikidata P569) untuk id yang belum ada di cache."""
+def ambil_lahir(data, daftar_id):
+    """Tahun lahir (Wikidata) untuk setiap id 'wiki:', lewat judul halaman yang ditautkan di infobox."""
     judul = {}
-    for i in belum:   # judul halaman = nama yang ditautkan pada baris 'wiki:' asli orang tersebut
-        asli = data[data["id_asal"] == i]["nama"]
-        judul[i] = asli.mode().iloc[0] if len(asli) else i[5:].replace("_", " ")
-    daftar = list(judul.items())
-    ke_qid = {}
-    for j in range(0, len(daftar), 50):
-        potong = daftar[j:j + 50]
-        hasil = ad.minta_api({"action": "query", "prop": "pageprops", "ppprop": "wikibase_item", "redirects": 1,
-                              "titles": "|".join(t for _, t in potong), "format": "json", "formatversion": 2})
-        if not hasil:
-            continue
-        alih = {r["from"]: r["to"] for r in hasil["query"].get("normalized", []) + hasil["query"].get("redirects", [])}
-        qid_judul = {h["title"]: h.get("pageprops", {}).get("wikibase_item") for h in hasil["query"]["pages"]}
-        for i, t in potong:
-            while t in alih and alih[t] != t:
-                t = alih[t]
-            ke_qid[i] = qid_judul.get(t)
-    qids = sorted({q for q in ke_qid.values() if q})
-    lahir = {}
-    for j in range(0, len(qids), 50):
-        hasil = ad.minta_api({"action": "wbgetentities", "ids": "|".join(qids[j:j + 50]), "props": "claims",
-                              "format": "json"}, url=ad.URL_WIKIDATA)
-        for q, entitas in (hasil or {}).get("entities", {}).items():
-            for klaim in entitas.get("claims", {}).get("P569", []):
-                waktu = klaim["mainsnak"].get("datavalue", {}).get("value", {}).get("time", "")
-                if re.match(r"^\+\d{4}", waktu):
-                    lahir[q] = int(waktu[1:5])
-                    break
-    return {i: lahir.get(ke_qid.get(i)) for i in belum}
+    for i in daftar_id:
+        nama = data.loc[data["id_asal"] == i, "nama"]
+        judul[i] = nama.iloc[0] if len(nama) else i[5:].replace("_", " ")
+    halaman = ad.samakan_redirect(judul.values())
+    lahir = ad.ambil_tahun_lahir(set(halaman.values()))
+    return {i: lahir.get(halaman[j]) for i, j in judul.items()}
 
 
 def cek_umur_setelah_penyatuan(data, log):
@@ -187,7 +169,7 @@ def cek_umur_setelah_penyatuan(data, log):
             cache = json.load(f)
     belum = sorted(set(perlu["id"]) - set(cache))
     if belum:
-        cache.update(ambil_lahir_online(data, belum))
+        cache.update(ambil_lahir(data, belum))
         with open(CACHE_UMUR, "w", encoding="utf-8") as f:
             json.dump(cache, f, indent=1, ensure_ascii=False)
     tahun_lahir = data["id"].map(cache)

@@ -40,12 +40,11 @@ def gambar_alur():
     prapros = baca_json(os.path.join(ad.BERSIH, "prapemrosesan.json"))
     log = baca_json(bs.FILE_LOG)
     meta = baca_json(os.path.join(os.path.dirname(ad.FOLDER), "metadata.json"))
-    total_judul = prapros["film_ber_infobox"] + prapros["film_tanpa_infobox"]   # 1.092 + 167 = 1.259
 
     kotak = [
         ("Sumber data (API resmi)", "MediaWiki API Wikipedia bahasa Indonesia\nWikidata API (tahun lahir)"),
         ("Pengumpulan - ambil_data.py",
-         f"{ribu(total_judul)} judul film 2016-2025\n{ribu(prapros['film_ber_infobox'])} film ber-infobox"),
+         f"{ribu(prapros['judul_unik'])} judul film 2016-2025\n{ribu(prapros['film_ber_infobox'])} film ber-infobox"),
         ("Pembersihan dan etika - ambil_data.py",
          f"{prapros['judul_disamakan_redirect']} nama disamakan lewat redirect\n"
          f"{prapros['orang_dikeluarkan_di_bawah_umur']} orang di bawah 19 tahun dikeluarkan"),

@@ -1,9 +1,9 @@
 Metrik,Nilai
-Jumlah simpul (nodes),2128.0
-Jumlah sisi (edges),13455.0
-Density,0.005945
-Derajat rata-rata,12.6457
+Jumlah simpul (nodes),2134.0
+Jumlah sisi (edges),13554.0
+Density,0.005955
+Derajat rata-rata,12.7029
 Jumlah komponen terhubung,44.0
-Ukuran komponen terbesar (simpul),1994.0
-Porsi komponen terbesar (%),93.7
+Ukuran komponen terbesar (simpul),1998.0
+Porsi komponen terbesar (%),93.63
 Diameter komponen terbesar,9.0

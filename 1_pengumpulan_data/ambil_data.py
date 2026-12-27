@@ -9,12 +9,12 @@ Langkah:
   C. Samakan nama lewat redirect, keluarkan orang di bawah 19 tahun (Wikidata),
      lalu hapus baris ganda.
 
-Setiap langkah dilewati bila hasilnya sudah ada, jadi data 6 Desember 2026
-di folder hasil/ dipakai ulang dan angkanya tetap sama.
+Bila hasil/bersih/film_orang.csv sudah ada, data itu dipakai ulang dan tidak ada yang diambil
+dari internet. Untuk mengambil data baru, hapus berkas itu lalu jalankan ulang (sekitar 10 menit).
 
 Keluaran:
   hasil/mentah/judul_per_tahun.csv
-  hasil/mentah/film_orang_<tahun>.csv     (orang per film, sebelum dibersihkan)
+  hasil/mentah/film_orang_<tahun>.csv     (orang per film; nama orang di bawah umur disamarkan)
   hasil/mentah/film_dilewati_<tahun>.csv  (film tanpa infobox)
   hasil/bersih/film_orang.csv
   hasil/bersih/prapemrosesan.json         (ringkasan angka)
@@ -42,6 +42,7 @@ TAHUN_AWAL, TAHUN_AKHIR = 2016, 2025
 # Batasnya 19, bukan 18, karena Wikidata hanya memberi TAHUN lahir: orang dengan selisih
 # tahun 18 bisa saja masih berumur 17 saat film rilis. Batas 19 memastikan tidak ada anak yang lolos.
 BATAS_UMUR = 19
+SAMARAN = "[di bawah umur]"    # pengganti nama mereka di data mentah
 
 KOLOM_SUTRADARA = ["director", "sutradara"]
 KOLOM_PEMERAN = ["starring", "pemeran"]
@@ -52,6 +53,8 @@ BUKAN_NAMA = {"ill", "interlanguage link", "nowrap", "small", "hlist", "flatlist
               "plainlist", "plain list", "start plainlist", "end plainlist", "endplainlist",
               "ubl", "unbulleted list", "bulleted list", "br", "tba", "tbd", "en", "id"}
 
+# Awal infobox film. Wikipedia bahasa Indonesia memakai tiga nama templat untuk film.
+POLA_INFOBOX = re.compile(r"\{\{\s*(infobox[ _](film|movie)|kotak info film)", re.IGNORECASE)
 # Templat daftar dengan semua variasi tulisannya: {{Plainlist|, {{Plain list|, {{ubl| ...
 POLA_TEMPLAT_DAFTAR = re.compile(
     r"\{\{\s*(start\s*plain\s*list|end\s*plain\s*list|plain\s*list|flat\s*list|h\s*list|"
@@ -62,11 +65,13 @@ POLA_TAUTAN = re.compile(r"\[\[([^\]|#]+)(#[^\]|]*)?(\|[^\]]*)?\]\]")
 FOLDER = os.path.dirname(os.path.abspath(__file__))
 MENTAH = os.path.join(FOLDER, "hasil", "mentah")
 BERSIH = os.path.join(FOLDER, "hasil", "bersih")
+FILE_HASIL = os.path.join(BERSIH, "film_orang.csv")
 
 
 # ---------------------------------------------------------------- akses API
 def minta_api(params, url=URL_WIKIPEDIA):
-    """Kirim satu permintaan ke API. Bila kena batas akses (HTTP 429), tunggu lalu coba lagi."""
+    """Kirim satu permintaan ke API. Bila kena batas akses (HTTP 429), tunggu lalu coba lagi.
+    Bila tetap gagal, skrip berhenti dengan error supaya tidak ada data yang hilang tanpa diketahui."""
     for percobaan in range(1, 6):
         try:
             res = requests.get(url, params=params, headers=HEADERS, timeout=30)
@@ -75,8 +80,7 @@ def minta_api(params, url=URL_WIKIPEDIA):
             time.sleep(5)
             continue
         if res.status_code == 429:
-            saran = res.headers.get("Retry-After", "")
-            tunggu = int(saran) if saran.isdigit() else 5 * percobaan
+            tunggu = 30 * percobaan
             print(f"  kena batas akses (429), tunggu {tunggu} detik")
             time.sleep(tunggu)
             continue
@@ -84,11 +88,9 @@ def minta_api(params, url=URL_WIKIPEDIA):
         time.sleep(JEDA)
         data = res.json()
         if "error" in data:
-            print("  API error:", data["error"].get("info", data["error"]))
-            return None
+            raise RuntimeError(f"API error: {data['error']}")
         return data
-    print("  gagal setelah 5 percobaan")
-    return None
+    raise RuntimeError("API tidak bisa diakses setelah 5 percobaan")
 
 
 # ---------------------------------------------------------------- langkah A
@@ -101,8 +103,6 @@ def ambil_judul(tahun):
     judul = []
     while True:
         hasil = minta_api(params)
-        if hasil is None:
-            break
         judul += [h["title"] for h in hasil["query"]["categorymembers"]]
         if "continue" not in hasil:
             break
@@ -111,22 +111,55 @@ def ambil_judul(tahun):
 
 
 # ---------------------------------------------------------------- langkah B
-def ambil_wikitext(judul):
-    """Teks sumber bagian awal halaman film (tempat infobox berada)."""
-    hasil = minta_api({"action": "parse", "page": judul, "prop": "wikitext",
-                       "section": 0, "format": "json", "formatversion": 2})
-    if hasil is None or "parse" not in hasil:
-        return ""
-    return hasil["parse"]["wikitext"]
+def ambil_wikitext(daftar_judul):
+    """Peta judul -> teks sumber halaman film."""
+    daftar_judul = list(daftar_judul)
+    teks = {}
+    for i in range(0, len(daftar_judul), 50):          # API menerima 50 judul sekaligus
+        hasil = minta_api({"action": "query", "prop": "revisions", "rvprop": "content", "rvslots": "main",
+                           "titles": "|".join(daftar_judul[i:i + 50]), "format": "json", "formatversion": 2})
+        for halaman in hasil["query"]["pages"]:
+            if "revisions" in halaman:
+                teks[halaman["title"]] = halaman["revisions"][0]["slots"]["main"]["content"]
+    return teks
 
 
-def ambil_kolom(wikitext, daftar_kolom):
-    """Isi satu kolom infobox, misalnya '| pemeran = ...'."""
-    for nama in daftar_kolom:
-        pola = r"\|\s*" + nama + r"\s*=(.*?)(?=\n\s*\|\s*\w+\s*=|\n\}\})"
-        cocok = re.search(pola, wikitext, re.DOTALL | re.IGNORECASE)
-        if cocok:
-            return cocok.group(1)
+def baca_infobox(teks):
+    """Ubah infobox film menjadi {nama_kolom: isi}. None bila halaman tidak punya infobox film.
+
+    Kolom infobox dipisah tanda |, tetapi tanda | juga dipakai di dalam tautan [[A|B]] dan
+    templat lain {{A|B}}. Karena itu kedalaman kurung dihitung: | hanya dianggap pemisah kolom
+    bila kedalamannya 1, artinya berada langsung di dalam infobox."""
+    awal = POLA_INFOBOX.search(teks)
+    if awal is None:
+        return None
+
+    bagian, kedalaman = [""], 0
+    for potongan in re.split(r"(\{\{|\}\}|\[\[|\]\]|\|)", teks[awal.start():]):
+        if potongan in ("{{", "[["):
+            kedalaman += 1
+        elif potongan in ("}}", "]]"):
+            kedalaman -= 1
+            if kedalaman == 0:                         # kurung penutup infobox
+                break
+        if potongan == "|" and kedalaman == 1:
+            bagian.append("")                          # mulai kolom baru
+        else:
+            bagian[-1] += potongan
+
+    kolom = {}
+    for b in bagian:
+        nama, _, isi = b.partition("=")
+        if isi.strip():
+            kolom.setdefault(nama.strip().lower(), isi)
+    return kolom
+
+
+def ambil_kolom(kolom, daftar_nama):
+    """Isi kolom pertama yang terisi, misalnya 'starring' atau 'pemeran'."""
+    for nama in daftar_nama:
+        if nama in kolom:
+            return kolom[nama]
     return ""
 
 
@@ -164,14 +197,14 @@ def pecah_nama(isi):
     return orang
 
 
-def baca_film(judul):
+def baca_film(teks):
     """Sutradara, pemeran, dan studio dari infobox. None bila film tidak punya infobox."""
-    teks = ambil_wikitext(judul)
-    if not re.search(r"\{\{\s*(infobox[ _]film|kotak info film)", teks, re.IGNORECASE):
+    kolom = baca_infobox(teks)
+    if kolom is None:
         return None
-    sutradara = pecah_nama(ambil_kolom(teks, KOLOM_SUTRADARA))
-    pemeran = pecah_nama(ambil_kolom(teks, KOLOM_PEMERAN))
-    studio = pecah_nama(ambil_kolom(teks, KOLOM_STUDIO))
+    sutradara = pecah_nama(ambil_kolom(kolom, KOLOM_SUTRADARA))
+    pemeran = pecah_nama(ambil_kolom(kolom, KOLOM_PEMERAN))
+    studio = pecah_nama(ambil_kolom(kolom, KOLOM_STUDIO))
     return sutradara, pemeran, (studio[0][0] if studio else "")
 
 
@@ -183,8 +216,6 @@ def samakan_redirect(daftar_judul):
     for i in range(0, len(daftar_judul), 50):          # API menerima 50 judul sekaligus
         hasil = minta_api({"action": "query", "titles": "|".join(daftar_judul[i:i + 50]),
                            "redirects": 1, "format": "json"})
-        if hasil is None:
-            continue
         for r in hasil["query"].get("normalized", []) + hasil["query"].get("redirects", []):
             peta[r["from"]] = r["to"]
     akhir = {}
@@ -203,8 +234,6 @@ def ambil_tahun_lahir(daftar_judul):
     for i in range(0, len(daftar_judul), 50):
         hasil = minta_api({"action": "query", "prop": "pageprops", "ppprop": "wikibase_item",
                            "titles": "|".join(daftar_judul[i:i + 50]), "format": "json", "formatversion": 2})
-        if hasil is None:
-            continue
         for halaman in hasil["query"]["pages"]:
             qid = halaman.get("pageprops", {}).get("wikibase_item")
             if qid:
@@ -215,8 +244,6 @@ def ambil_tahun_lahir(daftar_judul):
     for i in range(0, len(semua_qid), 50):
         hasil = minta_api({"action": "wbgetentities", "ids": "|".join(semua_qid[i:i + 50]),
                            "props": "claims", "format": "json"}, url=URL_WIKIDATA)
-        if hasil is None:
-            continue
         for qid, entitas in hasil.get("entities", {}).items():
             for klaim in entitas.get("claims", {}).get("P569", []):
                 waktu = klaim["mainsnak"].get("datavalue", {}).get("value", {}).get("time", "")
@@ -235,30 +262,23 @@ def buat_id(nama, judul_wiki, ada_tautan):
 
 # ---------------------------------------------------------------- jalankan
 def langkah_a():
-    file = os.path.join(MENTAH, "judul_per_tahun.csv")
-    if os.path.exists(file):
-        print("Langkah A: daftar judul sudah ada, dipakai ulang")
-        return pd.read_csv(file)
     baris = []
     for tahun in range(TAHUN_AWAL, TAHUN_AKHIR + 1):
         judul = ambil_judul(tahun)
-        print(f"{tahun}: {len(judul)} judul")
+        print(f"Langkah A {tahun}: {len(judul)} judul")
         baris += [[tahun, j, str(date.today())] for j in judul]
     tabel = pd.DataFrame(baris, columns=["tahun", "judul", "tanggal_ambil"])
-    tabel.to_csv(file, index=False)
+    tabel.to_csv(os.path.join(MENTAH, "judul_per_tahun.csv"), index=False)
     return tabel
 
 
 def langkah_b(tabel_judul):
+    semua_orang, semua_lewat = [], []
     for tahun, daftar in tabel_judul.groupby("tahun")["judul"]:
-        file_orang = os.path.join(MENTAH, f"film_orang_{tahun}.csv")
-        file_lewat = os.path.join(MENTAH, f"film_dilewati_{tahun}.csv")
-        if os.path.exists(file_orang):
-            print(f"Langkah B {tahun}: sudah ada, dipakai ulang")
-            continue
+        teks = ambil_wikitext(daftar)
         baris, lewat = [], []
         for judul in daftar:
-            hasil = baca_film(judul)
+            hasil = baca_film(teks[judul])             # berhenti dengan error bila ada halaman yang gagal diambil
             if hasil is None:
                 lewat.append([judul, tahun])
                 continue
@@ -266,20 +286,16 @@ def langkah_b(tabel_judul):
             for peran, orang in [("sutradara", sutradara), ("pemeran", pemeran)]:
                 for urutan, (nama, ada_tautan) in enumerate(orang, start=1):
                     baris.append([judul, tahun, nama, ada_tautan, peran, urutan, studio])
-        pd.DataFrame(baris, columns=["film", "tahun", "nama", "ada_link", "peran", "urutan", "studio"]).to_csv(file_orang, index=False)
-        pd.DataFrame(lewat, columns=["film", "tahun"]).to_csv(file_lewat, index=False)
         print(f"Langkah B {tahun}: {len(daftar) - len(lewat)} ber-infobox, {len(lewat)} tanpa infobox")
+        semua_orang += baris
+        semua_lewat += lewat
+        pd.DataFrame(lewat, columns=["film", "tahun"]).to_csv(os.path.join(MENTAH, f"film_dilewati_{tahun}.csv"), index=False)
+    data = pd.DataFrame(semua_orang, columns=["film", "tahun", "nama", "ada_link", "peran", "urutan", "studio"])
+    return data, len(semua_lewat)
 
 
-def langkah_c():
-    file_hasil = os.path.join(BERSIH, "film_orang.csv")
-    if os.path.exists(file_hasil):
-        print("Langkah C: data bersih sudah ada, dipakai ulang")
-        return
-    tahun_semua = range(TAHUN_AWAL, TAHUN_AKHIR + 1)
-    data = pd.concat([pd.read_csv(os.path.join(MENTAH, f"film_orang_{t}.csv")) for t in tahun_semua], ignore_index=True)
-    lewat = pd.concat([pd.read_csv(os.path.join(MENTAH, f"film_dilewati_{t}.csv")) for t in tahun_semua], ignore_index=True)
-    data["studio"] = data["studio"].fillna("")
+def langkah_c(data, jumlah_judul, jumlah_tanpa_infobox):
+    kolom_mentah = list(data.columns)
     baris_mentah = len(data)
 
     # 1. samakan nama bertautan lewat redirect, lalu beri id
@@ -294,17 +310,24 @@ def langkah_c():
     di_bawah_umur = (data["tahun"] - lahir) < BATAS_UMUR
     orang_di_bawah_umur = data.loc[di_bawah_umur, "id"].nunique()
     orang_tanpa_data_lahir = data.loc[lahir.isna(), "id"].nunique()
+
+    # simpan data mentah dengan nama mereka disamarkan, supaya data anak tidak ikut tersebar
+    mentah = data[kolom_mentah].copy()
+    mentah.loc[di_bawah_umur, "nama"] = SAMARAN
+    for tahun, tabel in mentah.groupby("tahun"):
+        tabel.to_csv(os.path.join(MENTAH, f"film_orang_{tahun}.csv"), index=False)
     data = data[~di_bawah_umur]
 
     # 3. hapus baris ganda (tahun lahir tidak ikut disimpan)
     data = data[["film", "tahun", "id", "nama", "peran", "urutan", "studio"]]
     data = data.drop_duplicates(subset=["film", "id", "peran"]).reset_index(drop=True)
-    data.to_csv(file_hasil, index=False)
+    data.to_csv(FILE_HASIL, index=False)
 
     ringkasan = {
         "tanggal_proses": str(date.today()),
+        "judul_unik": jumlah_judul,
         "film_ber_infobox": int(data["film"].nunique()),
-        "film_tanpa_infobox": int(len(lewat)),
+        "film_tanpa_infobox": jumlah_tanpa_infobox,
         "baris_mentah": baris_mentah,
         "baris_bersih": len(data),
         "judul_disamakan_redirect": jumlah_redirect,
@@ -319,8 +342,12 @@ def langkah_c():
 def main():
     os.makedirs(MENTAH, exist_ok=True)
     os.makedirs(BERSIH, exist_ok=True)
-    langkah_b(langkah_a())
-    langkah_c()
+    if os.path.exists(FILE_HASIL):
+        print("Data sudah ada, dipakai ulang:", FILE_HASIL)
+    else:
+        judul = langkah_a()
+        data, jumlah_tanpa_infobox = langkah_b(judul)
+        langkah_c(data, judul["judul"].nunique(), jumlah_tanpa_infobox)
     with open(os.path.join(BERSIH, "prapemrosesan.json"), encoding="utf-8") as f:
         print(json.dumps(json.load(f), indent=2, ensure_ascii=False))
 

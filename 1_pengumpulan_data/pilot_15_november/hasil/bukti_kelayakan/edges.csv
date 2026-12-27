@@ -1,0 +1,524 @@
+source,target,weight,timestamp,tahun_terakhir,film_bersama
+nama:maheera_yusuf,wiki:amanda_manopo,1,2025,2025,1 Imam 2 Makmum
+nama:maheera_yusuf,wiki:fedi_nuril,1,2025,2025,1 Imam 2 Makmum
+nama:maheera_yusuf,wiki:key_mangunsong,1,2025,2025,1 Imam 2 Makmum
+nama:maheera_yusuf,wiki:revalina_s._temat,1,2025,2025,1 Imam 2 Makmum
+nama:maheera_yusuf,wiki:sari_nila,1,2025,2025,1 Imam 2 Makmum
+wiki:amanda_manopo,wiki:fedi_nuril,1,2025,2025,1 Imam 2 Makmum
+wiki:amanda_manopo,wiki:key_mangunsong,1,2025,2025,1 Imam 2 Makmum
+wiki:amanda_manopo,wiki:revalina_s._temat,1,2025,2025,1 Imam 2 Makmum
+wiki:amanda_manopo,wiki:sari_nila,1,2025,2025,1 Imam 2 Makmum
+wiki:fedi_nuril,wiki:key_mangunsong,1,2025,2025,1 Imam 2 Makmum
+wiki:fedi_nuril,wiki:revalina_s._temat,1,2025,2025,1 Imam 2 Makmum
+wiki:fedi_nuril,wiki:sari_nila,1,2025,2025,1 Imam 2 Makmum
+wiki:key_mangunsong,wiki:revalina_s._temat,1,2025,2025,1 Imam 2 Makmum
+wiki:key_mangunsong,wiki:sari_nila,1,2025,2025,1 Imam 2 Makmum
+wiki:revalina_s._temat,wiki:sari_nila,1,2025,2025,1 Imam 2 Makmum
+wiki:abidzar_al-ghifari,wiki:ardhito_pramono,1,2025,2025,A Business Proposal (film)
+wiki:abidzar_al-ghifari,wiki:ariel_tatum,1,2025,2025,A Business Proposal (film)
+wiki:abidzar_al-ghifari,wiki:caitlin_halderman,1,2025,2025,A Business Proposal (film)
+wiki:abidzar_al-ghifari,wiki:rako_prijanto,1,2025,2025,A Business Proposal (film)
+wiki:ardhito_pramono,wiki:ariel_tatum,1,2025,2025,A Business Proposal (film)
+wiki:ardhito_pramono,wiki:caitlin_halderman,1,2025,2025,A Business Proposal (film)
+wiki:ardhito_pramono,wiki:rako_prijanto,1,2025,2025,A Business Proposal (film)
+wiki:ariel_tatum,wiki:caitlin_halderman,1,2025,2025,A Business Proposal (film)
+wiki:ariel_tatum,wiki:rako_prijanto,1,2025,2025,A Business Proposal (film)
+wiki:caitlin_halderman,wiki:rako_prijanto,1,2025,2025,A Business Proposal (film)
+nama:sapta_taliwang,wiki:agnes_naomi,1,2024,2024,Air Mata Buaya (film 2024)
+nama:sapta_taliwang,wiki:marissa_anita,1,2024,2024,Air Mata Buaya (film 2024)
+nama:sapta_taliwang,wiki:tumpal_tampubolon,1,2024,2024,Air Mata Buaya (film 2024)
+nama:sapta_taliwang,wiki:yusuf_mahardika,1,2024,2024,Air Mata Buaya (film 2024)
+nama:sapta_taliwang,wiki:zulfa_maharani,1,2024,2024,Air Mata Buaya (film 2024)
+wiki:agnes_naomi,wiki:marissa_anita,1,2024,2024,Air Mata Buaya (film 2024)
+wiki:agnes_naomi,wiki:tumpal_tampubolon,1,2024,2024,Air Mata Buaya (film 2024)
+wiki:agnes_naomi,wiki:yusuf_mahardika,1,2024,2024,Air Mata Buaya (film 2024)
+wiki:agnes_naomi,wiki:zulfa_maharani,1,2024,2024,Air Mata Buaya (film 2024)
+wiki:marissa_anita,wiki:tumpal_tampubolon,1,2024,2024,Air Mata Buaya (film 2024)
+wiki:marissa_anita,wiki:yusuf_mahardika,1,2024,2024,Air Mata Buaya (film 2024)
+wiki:marissa_anita,wiki:zulfa_maharani,1,2024,2024,Air Mata Buaya (film 2024)
+wiki:tumpal_tampubolon,wiki:yusuf_mahardika,1,2024,2024,Air Mata Buaya (film 2024)
+wiki:tumpal_tampubolon,wiki:zulfa_maharani,1,2024,2024,Air Mata Buaya (film 2024)
+wiki:yusuf_mahardika,wiki:zulfa_maharani,1,2024,2024,Air Mata Buaya (film 2024)
+nama:atin,nama:bayu_siagantara,1,2025,2025,Ajian Maut
+nama:atin,nama:budi_bima,1,2025,2025,Ajian Maut
+nama:atin,nama:diana_patriana,1,2025,2025,Ajian Maut
+nama:atin,nama:toni,1,2025,2025,Ajian Maut
+nama:atin,wiki:limbad,1,2025,2025,Ajian Maut
+nama:bayu_siagantara,nama:budi_bima,1,2025,2025,Ajian Maut
+nama:bayu_siagantara,nama:diana_patriana,1,2025,2025,Ajian Maut
+nama:bayu_siagantara,nama:toni,1,2025,2025,Ajian Maut
+nama:bayu_siagantara,wiki:limbad,1,2025,2025,Ajian Maut
+nama:budi_bima,nama:diana_patriana,1,2025,2025,Ajian Maut
+nama:budi_bima,nama:toni,1,2025,2025,Ajian Maut
+nama:budi_bima,wiki:limbad,1,2025,2025,Ajian Maut
+nama:diana_patriana,nama:toni,1,2025,2025,Ajian Maut
+nama:diana_patriana,wiki:limbad,1,2025,2025,Ajian Maut
+nama:toni,wiki:limbad,1,2025,2025,Ajian Maut
+nama:sonu_s.,wiki:karenina_anderson,1,2023,2023,Alena Anak Ratu Iblis
+nama:sonu_s.,wiki:ririn_ekawati,1,2023,2023,Alena Anak Ratu Iblis
+nama:sonu_s.,wiki:temmy_rahadi,1,2023,2023,Alena Anak Ratu Iblis
+nama:sonu_s.,wiki:wulan_guritno,1,2023,2023,Alena Anak Ratu Iblis
+wiki:karenina_anderson,wiki:ririn_ekawati,1,2023,2023,Alena Anak Ratu Iblis
+wiki:karenina_anderson,wiki:temmy_rahadi,1,2023,2023,Alena Anak Ratu Iblis
+wiki:karenina_anderson,wiki:wulan_guritno,1,2023,2023,Alena Anak Ratu Iblis
+wiki:ririn_ekawati,wiki:temmy_rahadi,1,2023,2023,Alena Anak Ratu Iblis
+wiki:ririn_ekawati,wiki:wulan_guritno,1,2023,2023,Alena Anak Ratu Iblis
+wiki:temmy_rahadi,wiki:wulan_guritno,1,2023,2023,Alena Anak Ratu Iblis
+wiki:amanda_rawles,wiki:bucek,1,2025,2025,Andai Ibu Tidak Menikah dengan Ayah
+wiki:amanda_rawles,wiki:eva_celia,1,2025,2025,Andai Ibu Tidak Menikah dengan Ayah
+wiki:amanda_rawles,wiki:kuntz_agus,1,2025,2025,Andai Ibu Tidak Menikah dengan Ayah
+wiki:amanda_rawles,wiki:sha_ine_febriyanti,1,2025,2025,Andai Ibu Tidak Menikah dengan Ayah
+wiki:bucek,wiki:eva_celia,1,2025,2025,Andai Ibu Tidak Menikah dengan Ayah
+wiki:bucek,wiki:kuntz_agus,1,2025,2025,Andai Ibu Tidak Menikah dengan Ayah
+wiki:bucek,wiki:sha_ine_febriyanti,1,2025,2025,Andai Ibu Tidak Menikah dengan Ayah
+wiki:eva_celia,wiki:kuntz_agus,1,2025,2025,Andai Ibu Tidak Menikah dengan Ayah
+wiki:eva_celia,wiki:sha_ine_febriyanti,1,2025,2025,Andai Ibu Tidak Menikah dengan Ayah
+wiki:kuntz_agus,wiki:sha_ine_febriyanti,1,2025,2025,Andai Ibu Tidak Menikah dengan Ayah
+wiki:arswendy_beningswara,wiki:atta_halilintar,1,2022,2022,Ashiap Man
+wiki:arswendy_beningswara,wiki:aurel_hermansyah,1,2022,2022,Ashiap Man
+wiki:arswendy_beningswara,wiki:elma_theana,1,2022,2022,Ashiap Man
+wiki:arswendy_beningswara,wiki:nasya_marcella,1,2022,2022,Ashiap Man
+wiki:atta_halilintar,wiki:aurel_hermansyah,1,2022,2022,Ashiap Man
+wiki:atta_halilintar,wiki:elma_theana,1,2022,2022,Ashiap Man
+wiki:atta_halilintar,wiki:nasya_marcella,1,2022,2022,Ashiap Man
+wiki:aurel_hermansyah,wiki:elma_theana,1,2022,2022,Ashiap Man
+wiki:aurel_hermansyah,wiki:nasya_marcella,1,2022,2022,Ashiap Man
+wiki:elma_theana,wiki:nasya_marcella,1,2022,2022,Ashiap Man
+nama:brama_yudha_prawira,wiki:dicky_candra,1,2021,2021,Bangkitnya Mayit: The Dark Soul
+nama:brama_yudha_prawira,wiki:jennifer_rachel,1,2021,2021,Bangkitnya Mayit: The Dark Soul
+nama:brama_yudha_prawira,wiki:teuku_rifnu_wikana,1,2021,2021,Bangkitnya Mayit: The Dark Soul
+nama:brama_yudha_prawira,wiki:yati_surachman,1,2021,2021,Bangkitnya Mayit: The Dark Soul
+nama:brama_yudha_prawira,wiki:zacky_zimah,1,2021,2021,Bangkitnya Mayit: The Dark Soul
+wiki:dicky_candra,wiki:jennifer_rachel,1,2021,2021,Bangkitnya Mayit: The Dark Soul
+wiki:dicky_candra,wiki:teuku_rifnu_wikana,1,2021,2021,Bangkitnya Mayit: The Dark Soul
+wiki:dicky_candra,wiki:yati_surachman,1,2021,2021,Bangkitnya Mayit: The Dark Soul
+wiki:dicky_candra,wiki:zacky_zimah,1,2021,2021,Bangkitnya Mayit: The Dark Soul
+wiki:jennifer_rachel,wiki:teuku_rifnu_wikana,1,2021,2021,Bangkitnya Mayit: The Dark Soul
+wiki:jennifer_rachel,wiki:yati_surachman,1,2021,2021,Bangkitnya Mayit: The Dark Soul
+wiki:jennifer_rachel,wiki:zacky_zimah,1,2021,2021,Bangkitnya Mayit: The Dark Soul
+wiki:teuku_rifnu_wikana,wiki:yati_surachman,1,2021,2021,Bangkitnya Mayit: The Dark Soul
+wiki:teuku_rifnu_wikana,wiki:zacky_zimah,1,2021,2021,Bangkitnya Mayit: The Dark Soul
+wiki:yati_surachman,wiki:zacky_zimah,1,2021,2021,Bangkitnya Mayit: The Dark Soul
+wiki:benni_setiawan,wiki:mikha_tambayong,1,2023,2023,Bismillah Kunikahi Suamimu
+wiki:benni_setiawan,wiki:rizky_nazar,1,2023,2023,Bismillah Kunikahi Suamimu
+wiki:benni_setiawan,wiki:syifa_hadju,1,2023,2023,Bismillah Kunikahi Suamimu
+wiki:mikha_tambayong,wiki:rizky_nazar,1,2023,2023,Bismillah Kunikahi Suamimu
+wiki:mikha_tambayong,wiki:syifa_hadju,1,2023,2023,Bismillah Kunikahi Suamimu
+wiki:rizky_nazar,wiki:syifa_hadju,1,2023,2023,Bismillah Kunikahi Suamimu
+nama:dyan_sunu_prastowo,wiki:abun_sungkar,1,2022,2022,Clandestine
+nama:dyan_sunu_prastowo,wiki:dannia_salsabilla,1,2022,2022,Clandestine
+nama:dyan_sunu_prastowo,wiki:shareefa_daanish,1,2022,2022,Clandestine
+wiki:abun_sungkar,wiki:dannia_salsabilla,1,2022,2022,Clandestine
+wiki:abun_sungkar,wiki:shareefa_daanish,1,2022,2022,Clandestine
+wiki:dannia_salsabilla,wiki:shareefa_daanish,1,2022,2022,Clandestine
+wiki:bivitri_susanti,wiki:dandhy_laksono,1,2024,2024,Dirty Vote
+wiki:bivitri_susanti,wiki:feri_amsari,1,2024,2024,Dirty Vote
+wiki:bivitri_susanti,wiki:zainal_arifin_mochtar,1,2024,2024,Dirty Vote
+wiki:dandhy_laksono,wiki:feri_amsari,1,2024,2024,Dirty Vote
+wiki:dandhy_laksono,wiki:zainal_arifin_mochtar,1,2024,2024,Dirty Vote
+wiki:feri_amsari,wiki:zainal_arifin_mochtar,1,2024,2024,Dirty Vote
+wiki:anggika_bölsterli,wiki:arafah_rianti,1,2021,2021,Ghibah (film)
+wiki:anggika_bölsterli,wiki:monty_tiwa,1,2021,2021,Ghibah (film)
+wiki:anggika_bölsterli,wiki:opie_kumis,1,2021,2021,Ghibah (film)
+wiki:anggika_bölsterli,wiki:verrell_bramasta,1,2021,2021,Ghibah (film)
+wiki:arafah_rianti,wiki:monty_tiwa,1,2021,2021,Ghibah (film)
+wiki:arafah_rianti,wiki:opie_kumis,1,2021,2021,Ghibah (film)
+wiki:arafah_rianti,wiki:verrell_bramasta,1,2021,2021,Ghibah (film)
+wiki:monty_tiwa,wiki:opie_kumis,1,2021,2021,Ghibah (film)
+wiki:monty_tiwa,wiki:verrell_bramasta,1,2021,2021,Ghibah (film)
+wiki:opie_kumis,wiki:verrell_bramasta,1,2021,2021,Ghibah (film)
+wiki:agla_artalidia,wiki:fajar_bustomi,1,2021,2021,Hari yang Dijanjikan
+wiki:agla_artalidia,wiki:vino_g._bastian,1,2021,2021,Hari yang Dijanjikan
+wiki:fajar_bustomi,wiki:vino_g._bastian,1,2021,2021,Hari yang Dijanjikan
+wiki:enzy_storia,wiki:hesti_purwadinata,1,2023,2023,Hello Ghost (film 2023)
+wiki:enzy_storia,wiki:indra_gunawan_(sutradara),1,2023,2023,Hello Ghost (film 2023)
+wiki:enzy_storia,wiki:indro,1,2023,2023,Hello Ghost (film 2023)
+wiki:enzy_storia,wiki:onadio_leonardo,1,2023,2023,Hello Ghost (film 2023)
+wiki:enzy_storia,wiki:tora_sudiro,1,2023,2023,Hello Ghost (film 2023)
+wiki:hesti_purwadinata,wiki:indra_gunawan_(sutradara),1,2023,2023,Hello Ghost (film 2023)
+wiki:hesti_purwadinata,wiki:indro,1,2023,2023,Hello Ghost (film 2023)
+wiki:hesti_purwadinata,wiki:onadio_leonardo,1,2023,2023,Hello Ghost (film 2023)
+wiki:hesti_purwadinata,wiki:tora_sudiro,1,2023,2023,Hello Ghost (film 2023)
+wiki:indra_gunawan_(sutradara),wiki:indro,1,2023,2023,Hello Ghost (film 2023)
+wiki:indra_gunawan_(sutradara),wiki:onadio_leonardo,1,2023,2023,Hello Ghost (film 2023)
+wiki:indra_gunawan_(sutradara),wiki:tora_sudiro,1,2023,2023,Hello Ghost (film 2023)
+wiki:indro,wiki:onadio_leonardo,1,2023,2023,Hello Ghost (film 2023)
+wiki:indro,wiki:tora_sudiro,1,2023,2023,Hello Ghost (film 2023)
+wiki:onadio_leonardo,wiki:tora_sudiro,1,2023,2023,Hello Ghost (film 2023)
+wiki:adinia_wirasti,wiki:ajil_ditto,1,2024,2024,Hidup Ini Terlalu Banyak Kamu
+wiki:adinia_wirasti,wiki:hanggini,1,2024,2024,Hidup Ini Terlalu Banyak Kamu
+wiki:adinia_wirasti,wiki:kuntz_agus,1,2024,2024,Hidup Ini Terlalu Banyak Kamu
+wiki:adinia_wirasti,wiki:shania_gracia,1,2024,2024,Hidup Ini Terlalu Banyak Kamu
+wiki:ajil_ditto,wiki:hanggini,1,2024,2024,Hidup Ini Terlalu Banyak Kamu
+wiki:ajil_ditto,wiki:kuntz_agus,1,2024,2024,Hidup Ini Terlalu Banyak Kamu
+wiki:ajil_ditto,wiki:shania_gracia,1,2024,2024,Hidup Ini Terlalu Banyak Kamu
+wiki:hanggini,wiki:kuntz_agus,1,2024,2024,Hidup Ini Terlalu Banyak Kamu
+wiki:hanggini,wiki:shania_gracia,1,2024,2024,Hidup Ini Terlalu Banyak Kamu
+wiki:kuntz_agus,wiki:shania_gracia,1,2024,2024,Hidup Ini Terlalu Banyak Kamu
+nama:cuk_fk,wiki:cut_keke,1,2022,2022,I Need You Baby
+nama:cuk_fk,wiki:dea_panendra,1,2022,2022,I Need You Baby
+nama:cuk_fk,wiki:gading_marten,1,2022,2022,I Need You Baby
+nama:cuk_fk,wiki:joshua_pandelaki,1,2022,2022,I Need You Baby
+nama:cuk_fk,wiki:shandy_aulia,1,2022,2022,I Need You Baby
+wiki:cut_keke,wiki:dea_panendra,1,2022,2022,I Need You Baby
+wiki:cut_keke,wiki:gading_marten,1,2022,2022,I Need You Baby
+wiki:cut_keke,wiki:joshua_pandelaki,1,2022,2022,I Need You Baby
+wiki:cut_keke,wiki:shandy_aulia,1,2022,2022,I Need You Baby
+wiki:dea_panendra,wiki:gading_marten,1,2022,2022,I Need You Baby
+wiki:dea_panendra,wiki:joshua_pandelaki,1,2022,2022,I Need You Baby
+wiki:dea_panendra,wiki:shandy_aulia,1,2022,2022,I Need You Baby
+wiki:gading_marten,wiki:joshua_pandelaki,1,2022,2022,I Need You Baby
+wiki:gading_marten,wiki:shandy_aulia,1,2022,2022,I Need You Baby
+wiki:joshua_pandelaki,wiki:shandy_aulia,1,2022,2022,I Need You Baby
+nama:yannie_sukarya,wiki:cut_ashifa,1,2023,2023,Iblis dalam Darah
+nama:yannie_sukarya,wiki:michelle_joan,1,2023,2023,Iblis dalam Darah
+nama:yannie_sukarya,wiki:ryaas_randa,1,2023,2023,Iblis dalam Darah
+wiki:cut_ashifa,wiki:michelle_joan,1,2023,2023,Iblis dalam Darah
+wiki:cut_ashifa,wiki:ryaas_randa,1,2023,2023,Iblis dalam Darah
+wiki:michelle_joan,wiki:ryaas_randa,1,2023,2023,Iblis dalam Darah
+nama:halisa_naura,nama:m_dicky_syafii,1,2023,2023,Jendela Seribu Sungai
+nama:halisa_naura,nama:sheryl_drisanna_kuntadi,1,2023,2023,Jendela Seribu Sungai
+nama:halisa_naura,wiki:agla_artalidia,1,2023,2023,Jendela Seribu Sungai
+nama:halisa_naura,wiki:bima_sena,1,2023,2023,Jendela Seribu Sungai
+nama:halisa_naura,wiki:jay_sukmo,1,2023,2023,Jendela Seribu Sungai
+nama:m_dicky_syafii,nama:sheryl_drisanna_kuntadi,1,2023,2023,Jendela Seribu Sungai
+nama:m_dicky_syafii,wiki:agla_artalidia,1,2023,2023,Jendela Seribu Sungai
+nama:m_dicky_syafii,wiki:bima_sena,1,2023,2023,Jendela Seribu Sungai
+nama:m_dicky_syafii,wiki:jay_sukmo,1,2023,2023,Jendela Seribu Sungai
+nama:sheryl_drisanna_kuntadi,wiki:agla_artalidia,1,2023,2023,Jendela Seribu Sungai
+nama:sheryl_drisanna_kuntadi,wiki:bima_sena,1,2023,2023,Jendela Seribu Sungai
+nama:sheryl_drisanna_kuntadi,wiki:jay_sukmo,1,2023,2023,Jendela Seribu Sungai
+wiki:agla_artalidia,wiki:bima_sena,1,2023,2023,Jendela Seribu Sungai
+wiki:agla_artalidia,wiki:jay_sukmo,1,2023,2023,Jendela Seribu Sungai
+wiki:bima_sena,wiki:jay_sukmo,1,2023,2023,Jendela Seribu Sungai
+nama:niloufer_bahalwan,wiki:adhisty_zara,1,2022,2022,Keluarga Cemara 2
+nama:niloufer_bahalwan,wiki:ismail_basbeth,1,2022,2022,Keluarga Cemara 2
+nama:niloufer_bahalwan,wiki:nirina_zubir,1,2022,2022,Keluarga Cemara 2
+nama:niloufer_bahalwan,wiki:ringgo_agus_rahman,1,2022,2022,Keluarga Cemara 2
+wiki:adhisty_zara,wiki:ismail_basbeth,1,2022,2022,Keluarga Cemara 2
+wiki:adhisty_zara,wiki:nirina_zubir,1,2022,2022,Keluarga Cemara 2
+wiki:adhisty_zara,wiki:ringgo_agus_rahman,1,2022,2022,Keluarga Cemara 2
+wiki:ismail_basbeth,wiki:nirina_zubir,1,2022,2022,Keluarga Cemara 2
+wiki:ismail_basbeth,wiki:ringgo_agus_rahman,1,2022,2022,Keluarga Cemara 2
+wiki:nirina_zubir,wiki:ringgo_agus_rahman,1,2022,2022,Keluarga Cemara 2
+nama:bobby_prasetyo,wiki:fadi_alaydrus,1,2023,2023,Kultus Iblis (film)
+nama:bobby_prasetyo,wiki:yasamin_jasem,1,2023,2023,Kultus Iblis (film)
+wiki:fadi_alaydrus,wiki:yasamin_jasem,1,2023,2023,Kultus Iblis (film)
+nama:samo_rafael,wiki:amanda_manopo,1,2024,2024,Kupu-Kupu Kertas (film)
+nama:samo_rafael,wiki:chicco_kurniawan,1,2024,2024,Kupu-Kupu Kertas (film)
+nama:samo_rafael,wiki:emil_heradi,1,2024,2024,Kupu-Kupu Kertas (film)
+nama:samo_rafael,wiki:iwa_k,1,2024,2024,Kupu-Kupu Kertas (film)
+nama:samo_rafael,wiki:reza_oktovian,1,2024,2024,Kupu-Kupu Kertas (film)
+wiki:amanda_manopo,wiki:chicco_kurniawan,1,2024,2024,Kupu-Kupu Kertas (film)
+wiki:amanda_manopo,wiki:emil_heradi,1,2024,2024,Kupu-Kupu Kertas (film)
+wiki:amanda_manopo,wiki:iwa_k,1,2024,2024,Kupu-Kupu Kertas (film)
+wiki:amanda_manopo,wiki:reza_oktovian,1,2024,2024,Kupu-Kupu Kertas (film)
+wiki:chicco_kurniawan,wiki:emil_heradi,1,2024,2024,Kupu-Kupu Kertas (film)
+wiki:chicco_kurniawan,wiki:iwa_k,1,2024,2024,Kupu-Kupu Kertas (film)
+wiki:chicco_kurniawan,wiki:reza_oktovian,1,2024,2024,Kupu-Kupu Kertas (film)
+wiki:emil_heradi,wiki:iwa_k,1,2024,2024,Kupu-Kupu Kertas (film)
+wiki:emil_heradi,wiki:reza_oktovian,1,2024,2024,Kupu-Kupu Kertas (film)
+wiki:iwa_k,wiki:reza_oktovian,1,2024,2024,Kupu-Kupu Kertas (film)
+nama:archie_hekagery,wiki:aliando_syarief,1,2024,2024,Laut Tengah (film)
+nama:archie_hekagery,wiki:anna_jobling,1,2024,2024,Laut Tengah (film)
+nama:archie_hekagery,wiki:gabriel_prince,1,2024,2024,Laut Tengah (film)
+nama:archie_hekagery,wiki:ibrahim_risyad,1,2024,2024,Laut Tengah (film)
+nama:archie_hekagery,wiki:yoriko_angeline,1,2024,2024,Laut Tengah (film)
+wiki:aliando_syarief,wiki:anna_jobling,1,2024,2024,Laut Tengah (film)
+wiki:aliando_syarief,wiki:gabriel_prince,1,2024,2024,Laut Tengah (film)
+wiki:aliando_syarief,wiki:ibrahim_risyad,1,2024,2024,Laut Tengah (film)
+wiki:aliando_syarief,wiki:yoriko_angeline,1,2024,2024,Laut Tengah (film)
+wiki:anna_jobling,wiki:gabriel_prince,1,2024,2024,Laut Tengah (film)
+wiki:anna_jobling,wiki:ibrahim_risyad,1,2024,2024,Laut Tengah (film)
+wiki:anna_jobling,wiki:yoriko_angeline,1,2024,2024,Laut Tengah (film)
+wiki:gabriel_prince,wiki:ibrahim_risyad,1,2024,2024,Laut Tengah (film)
+wiki:gabriel_prince,wiki:yoriko_angeline,1,2024,2024,Laut Tengah (film)
+wiki:ibrahim_risyad,wiki:yoriko_angeline,1,2024,2024,Laut Tengah (film)
+nama:anika_marani,wiki:beby_tsabina,1,2021,2021,Love Knots
+nama:anika_marani,wiki:brisia_jodie,1,2021,2021,Love Knots
+nama:anika_marani,wiki:rizky_nazar,1,2021,2021,Love Knots
+nama:anika_marani,wiki:vladimir_rama,1,2021,2021,Love Knots
+wiki:beby_tsabina,wiki:brisia_jodie,1,2021,2021,Love Knots
+wiki:beby_tsabina,wiki:rizky_nazar,1,2021,2021,Love Knots
+wiki:beby_tsabina,wiki:vladimir_rama,1,2021,2021,Love Knots
+wiki:brisia_jodie,wiki:rizky_nazar,1,2021,2021,Love Knots
+wiki:brisia_jodie,wiki:vladimir_rama,1,2021,2021,Love Knots
+wiki:rizky_nazar,wiki:vladimir_rama,1,2021,2021,Love Knots
+wiki:azhar_kinoi_lubis,wiki:djenar_maesa_ayu,1,2023,2023,Mangkujiwo 2
+wiki:azhar_kinoi_lubis,wiki:karina_suwandi,1,2023,2023,Mangkujiwo 2
+wiki:azhar_kinoi_lubis,wiki:sujiwo_tejo,1,2023,2023,Mangkujiwo 2
+wiki:azhar_kinoi_lubis,wiki:yasamin_jasem,1,2023,2023,Mangkujiwo 2
+wiki:djenar_maesa_ayu,wiki:karina_suwandi,1,2023,2023,Mangkujiwo 2
+wiki:djenar_maesa_ayu,wiki:sujiwo_tejo,1,2023,2023,Mangkujiwo 2
+wiki:djenar_maesa_ayu,wiki:yasamin_jasem,1,2023,2023,Mangkujiwo 2
+wiki:karina_suwandi,wiki:sujiwo_tejo,1,2023,2023,Mangkujiwo 2
+wiki:karina_suwandi,wiki:yasamin_jasem,1,2023,2023,Mangkujiwo 2
+wiki:sujiwo_tejo,wiki:yasamin_jasem,1,2023,2023,Mangkujiwo 2
+nama:shakeel_fauzi,wiki:caitlin_halderman,1,2024,2024,Menjelang Ajal
+nama:shakeel_fauzi,wiki:daffa_wardhana,1,2024,2024,Menjelang Ajal
+nama:shakeel_fauzi,wiki:hadrah_daeng_ratu,1,2024,2024,Menjelang Ajal
+nama:shakeel_fauzi,wiki:ruth_marini,1,2024,2024,Menjelang Ajal
+nama:shakeel_fauzi,wiki:shareefa_daanish,1,2024,2024,Menjelang Ajal
+wiki:caitlin_halderman,wiki:daffa_wardhana,1,2024,2024,Menjelang Ajal
+wiki:caitlin_halderman,wiki:hadrah_daeng_ratu,1,2024,2024,Menjelang Ajal
+wiki:caitlin_halderman,wiki:ruth_marini,1,2024,2024,Menjelang Ajal
+wiki:caitlin_halderman,wiki:shareefa_daanish,1,2024,2024,Menjelang Ajal
+wiki:daffa_wardhana,wiki:hadrah_daeng_ratu,1,2024,2024,Menjelang Ajal
+wiki:daffa_wardhana,wiki:ruth_marini,1,2024,2024,Menjelang Ajal
+wiki:daffa_wardhana,wiki:shareefa_daanish,1,2024,2024,Menjelang Ajal
+wiki:hadrah_daeng_ratu,wiki:ruth_marini,1,2024,2024,Menjelang Ajal
+wiki:hadrah_daeng_ratu,wiki:shareefa_daanish,1,2024,2024,Menjelang Ajal
+wiki:ruth_marini,wiki:shareefa_daanish,1,2024,2024,Menjelang Ajal
+nama:bima_azriel,nama:lukman_sardi,1,2025,2025,Mungkin Kita Perlu Waktu
+nama:bima_azriel,nama:tissa_biani,1,2025,2025,Mungkin Kita Perlu Waktu
+nama:bima_azriel,wiki:sha_ine_febriyanti,1,2025,2025,Mungkin Kita Perlu Waktu
+nama:bima_azriel,wiki:teddy_soeriaatmadja,1,2025,2025,Mungkin Kita Perlu Waktu
+nama:lukman_sardi,nama:tissa_biani,1,2025,2025,Mungkin Kita Perlu Waktu
+nama:lukman_sardi,wiki:sha_ine_febriyanti,1,2025,2025,Mungkin Kita Perlu Waktu
+nama:lukman_sardi,wiki:teddy_soeriaatmadja,1,2025,2025,Mungkin Kita Perlu Waktu
+nama:tissa_biani,wiki:sha_ine_febriyanti,1,2025,2025,Mungkin Kita Perlu Waktu
+nama:tissa_biani,wiki:teddy_soeriaatmadja,1,2025,2025,Mungkin Kita Perlu Waktu
+wiki:sha_ine_febriyanti,wiki:teddy_soeriaatmadja,1,2025,2025,Mungkin Kita Perlu Waktu
+wiki:danial_rifki,wiki:dea_annisa,1,2021,2021,Nikah Duluan
+wiki:danial_rifki,wiki:della_dartyan,1,2021,2021,Nikah Duluan
+wiki:danial_rifki,wiki:kenny_austin,1,2021,2021,Nikah Duluan
+wiki:danial_rifki,wiki:sidik_eduard,1,2021,2021,Nikah Duluan
+wiki:danial_rifki,wiki:tissa_biani,1,2021,2021,Nikah Duluan
+wiki:dea_annisa,wiki:della_dartyan,1,2021,2021,Nikah Duluan
+wiki:dea_annisa,wiki:kenny_austin,1,2021,2021,Nikah Duluan
+wiki:dea_annisa,wiki:sidik_eduard,1,2021,2021,Nikah Duluan
+wiki:dea_annisa,wiki:tissa_biani,1,2021,2021,Nikah Duluan
+wiki:della_dartyan,wiki:kenny_austin,1,2021,2021,Nikah Duluan
+wiki:della_dartyan,wiki:sidik_eduard,1,2021,2021,Nikah Duluan
+wiki:della_dartyan,wiki:tissa_biani,1,2021,2021,Nikah Duluan
+wiki:kenny_austin,wiki:sidik_eduard,1,2021,2021,Nikah Duluan
+wiki:kenny_austin,wiki:tissa_biani,1,2021,2021,Nikah Duluan
+wiki:sidik_eduard,wiki:tissa_biani,1,2021,2021,Nikah Duluan
+wiki:bobby_prasetyo,wiki:marthino_lio,1,2022,2022,Pamali (film)
+wiki:bobby_prasetyo,wiki:putri_ayudya,1,2022,2022,Pamali (film)
+wiki:bobby_prasetyo,wiki:rukman_rosadi,1,2022,2022,Pamali (film)
+wiki:bobby_prasetyo,wiki:taskya_namya,1,2022,2022,Pamali (film)
+wiki:bobby_prasetyo,wiki:unique_priscilla,1,2022,2022,Pamali (film)
+wiki:marthino_lio,wiki:putri_ayudya,1,2022,2022,Pamali (film)
+wiki:marthino_lio,wiki:rukman_rosadi,1,2022,2022,Pamali (film)
+wiki:marthino_lio,wiki:taskya_namya,1,2022,2022,Pamali (film)
+wiki:marthino_lio,wiki:unique_priscilla,1,2022,2022,Pamali (film)
+wiki:putri_ayudya,wiki:rukman_rosadi,1,2022,2022,Pamali (film)
+wiki:putri_ayudya,wiki:taskya_namya,1,2022,2022,Pamali (film)
+wiki:putri_ayudya,wiki:unique_priscilla,1,2022,2022,Pamali (film)
+wiki:rukman_rosadi,wiki:taskya_namya,1,2022,2022,Pamali (film)
+wiki:rukman_rosadi,wiki:unique_priscilla,1,2022,2022,Pamali (film)
+wiki:taskya_namya,wiki:unique_priscilla,1,2022,2022,Pamali (film)
+wiki:adriyanto_dewo,wiki:daffa_wardhana,1,2023,2023,Panduan Mempersiapkan Perpisahan
+wiki:adriyanto_dewo,wiki:lutesha,1,2023,2023,Panduan Mempersiapkan Perpisahan
+wiki:daffa_wardhana,wiki:lutesha,1,2023,2023,Panduan Mempersiapkan Perpisahan
+wiki:adipati_dolken,wiki:hanggini,1,2023,2023,Para Betina Pengikut Iblis
+wiki:adipati_dolken,wiki:mawar_eva_de_jongh,1,2023,2023,Para Betina Pengikut Iblis
+wiki:adipati_dolken,wiki:rako_prijanto,1,2023,2023,Para Betina Pengikut Iblis
+wiki:adipati_dolken,wiki:sara_fajira,1,2023,2023,Para Betina Pengikut Iblis
+wiki:hanggini,wiki:mawar_eva_de_jongh,1,2023,2023,Para Betina Pengikut Iblis
+wiki:hanggini,wiki:rako_prijanto,1,2023,2023,Para Betina Pengikut Iblis
+wiki:hanggini,wiki:sara_fajira,1,2023,2023,Para Betina Pengikut Iblis
+wiki:mawar_eva_de_jongh,wiki:rako_prijanto,1,2023,2023,Para Betina Pengikut Iblis
+wiki:mawar_eva_de_jongh,wiki:sara_fajira,1,2023,2023,Para Betina Pengikut Iblis
+wiki:rako_prijanto,wiki:sara_fajira,1,2023,2023,Para Betina Pengikut Iblis
+nama:dedy_mercy,wiki:emil_kusumo,1,2023,2023,Pelet Tali Pocong
+nama:dedy_mercy,wiki:emma_warokka,1,2023,2023,Pelet Tali Pocong
+nama:dedy_mercy,wiki:keira_shabira,1,2023,2023,Pelet Tali Pocong
+wiki:emil_kusumo,wiki:emma_warokka,1,2023,2023,Pelet Tali Pocong
+wiki:emil_kusumo,wiki:keira_shabira,1,2023,2023,Pelet Tali Pocong
+wiki:emma_warokka,wiki:keira_shabira,1,2023,2023,Pelet Tali Pocong
+wiki:ariyo_wahab,wiki:aurora_ribero,1,2025,2025,Pembantaian Dukun Santet
+wiki:ariyo_wahab,wiki:azhar_kinoi_lubis,1,2025,2025,Pembantaian Dukun Santet
+wiki:ariyo_wahab,wiki:kaneishia_yusuf,1,2025,2025,Pembantaian Dukun Santet
+wiki:ariyo_wahab,wiki:kevin_ardilova,1,2025,2025,Pembantaian Dukun Santet
+wiki:aurora_ribero,wiki:azhar_kinoi_lubis,1,2025,2025,Pembantaian Dukun Santet
+wiki:aurora_ribero,wiki:kaneishia_yusuf,1,2025,2025,Pembantaian Dukun Santet
+wiki:aurora_ribero,wiki:kevin_ardilova,1,2025,2025,Pembantaian Dukun Santet
+wiki:azhar_kinoi_lubis,wiki:kaneishia_yusuf,1,2025,2025,Pembantaian Dukun Santet
+wiki:azhar_kinoi_lubis,wiki:kevin_ardilova,1,2025,2025,Pembantaian Dukun Santet
+wiki:kaneishia_yusuf,wiki:kevin_ardilova,1,2025,2025,Pembantaian Dukun Santet
+wiki:bront_palarae,wiki:endy_arfian,1,2022,2022,Pengabdi Setan 2: Communion
+wiki:bront_palarae,wiki:joko_anwar,1,2022,2022,Pengabdi Setan 2: Communion
+wiki:bront_palarae,wiki:tara_basro,1,2022,2022,Pengabdi Setan 2: Communion
+wiki:endy_arfian,wiki:joko_anwar,1,2022,2022,Pengabdi Setan 2: Communion
+wiki:endy_arfian,wiki:tara_basro,1,2022,2022,Pengabdi Setan 2: Communion
+wiki:joko_anwar,wiki:tara_basro,1,2022,2022,Pengabdi Setan 2: Communion
+nama:athar_barakbah,nama:farhana_zahara_haddad,1,2025,2025,Pintu Pintu Surga
+nama:athar_barakbah,wiki:adis_kayl_yurahmah,1,2025,2025,Pintu Pintu Surga
+nama:athar_barakbah,wiki:agla_artalidia,1,2025,2025,Pintu Pintu Surga
+nama:athar_barakbah,wiki:arya_saloka,1,2025,2025,Pintu Pintu Surga
+nama:athar_barakbah,wiki:susan_sameh,1,2025,2025,Pintu Pintu Surga
+nama:farhana_zahara_haddad,wiki:adis_kayl_yurahmah,1,2025,2025,Pintu Pintu Surga
+nama:farhana_zahara_haddad,wiki:agla_artalidia,1,2025,2025,Pintu Pintu Surga
+nama:farhana_zahara_haddad,wiki:arya_saloka,1,2025,2025,Pintu Pintu Surga
+nama:farhana_zahara_haddad,wiki:susan_sameh,1,2025,2025,Pintu Pintu Surga
+wiki:adis_kayl_yurahmah,wiki:agla_artalidia,1,2025,2025,Pintu Pintu Surga
+wiki:adis_kayl_yurahmah,wiki:arya_saloka,1,2025,2025,Pintu Pintu Surga
+wiki:adis_kayl_yurahmah,wiki:susan_sameh,1,2025,2025,Pintu Pintu Surga
+wiki:agla_artalidia,wiki:arya_saloka,1,2025,2025,Pintu Pintu Surga
+wiki:agla_artalidia,wiki:susan_sameh,1,2025,2025,Pintu Pintu Surga
+wiki:arya_saloka,wiki:susan_sameh,1,2025,2025,Pintu Pintu Surga
+wiki:khiva_iskak,wiki:kiki_narendra,1,2021,2021,Preman (film 2021)
+wiki:khiva_iskak,wiki:randolph_zaini,1,2021,2021,Preman (film 2021)
+wiki:khiva_iskak,wiki:salvita_decorte,1,2021,2021,Preman (film 2021)
+wiki:kiki_narendra,wiki:randolph_zaini,1,2021,2021,Preman (film 2021)
+wiki:kiki_narendra,wiki:salvita_decorte,1,2021,2021,Preman (film 2021)
+wiki:randolph_zaini,wiki:salvita_decorte,1,2021,2021,Preman (film 2021)
+wiki:elly_d._luthan,wiki:fahad_haydra,1,2024,2024,Racun Sangga: Santet Pemisah Rumah Tangga
+wiki:elly_d._luthan,wiki:frederika_cull,1,2024,2024,Racun Sangga: Santet Pemisah Rumah Tangga
+wiki:elly_d._luthan,wiki:julian_kunto,1,2024,2024,Racun Sangga: Santet Pemisah Rumah Tangga
+wiki:elly_d._luthan,wiki:rizal_mantovani,1,2024,2024,Racun Sangga: Santet Pemisah Rumah Tangga
+wiki:elly_d._luthan,wiki:zidan_el_hafiz,1,2024,2024,Racun Sangga: Santet Pemisah Rumah Tangga
+wiki:fahad_haydra,wiki:frederika_cull,1,2024,2024,Racun Sangga: Santet Pemisah Rumah Tangga
+wiki:fahad_haydra,wiki:julian_kunto,1,2024,2024,Racun Sangga: Santet Pemisah Rumah Tangga
+wiki:fahad_haydra,wiki:rizal_mantovani,1,2024,2024,Racun Sangga: Santet Pemisah Rumah Tangga
+wiki:fahad_haydra,wiki:zidan_el_hafiz,1,2024,2024,Racun Sangga: Santet Pemisah Rumah Tangga
+wiki:frederika_cull,wiki:julian_kunto,1,2024,2024,Racun Sangga: Santet Pemisah Rumah Tangga
+wiki:frederika_cull,wiki:rizal_mantovani,1,2024,2024,Racun Sangga: Santet Pemisah Rumah Tangga
+wiki:frederika_cull,wiki:zidan_el_hafiz,1,2024,2024,Racun Sangga: Santet Pemisah Rumah Tangga
+wiki:julian_kunto,wiki:rizal_mantovani,1,2024,2024,Racun Sangga: Santet Pemisah Rumah Tangga
+wiki:julian_kunto,wiki:zidan_el_hafiz,1,2024,2024,Racun Sangga: Santet Pemisah Rumah Tangga
+wiki:rizal_mantovani,wiki:zidan_el_hafiz,1,2024,2024,Racun Sangga: Santet Pemisah Rumah Tangga
+wiki:davina_karamoy,wiki:debo_andryos,1,2022,2022,Ratu Dansa
+wiki:davina_karamoy,wiki:dennis_adhiswara,1,2022,2022,Ratu Dansa
+wiki:davina_karamoy,wiki:dyan_sunu_prastowo,1,2022,2022,Ratu Dansa
+wiki:davina_karamoy,wiki:marsha_aruan,1,2022,2022,Ratu Dansa
+wiki:davina_karamoy,wiki:sandy_pradana,1,2022,2022,Ratu Dansa
+wiki:debo_andryos,wiki:dennis_adhiswara,1,2022,2022,Ratu Dansa
+wiki:debo_andryos,wiki:dyan_sunu_prastowo,1,2022,2022,Ratu Dansa
+wiki:debo_andryos,wiki:marsha_aruan,1,2022,2022,Ratu Dansa
+wiki:debo_andryos,wiki:sandy_pradana,1,2022,2022,Ratu Dansa
+wiki:dennis_adhiswara,wiki:dyan_sunu_prastowo,1,2022,2022,Ratu Dansa
+wiki:dennis_adhiswara,wiki:marsha_aruan,1,2022,2022,Ratu Dansa
+wiki:dennis_adhiswara,wiki:sandy_pradana,1,2022,2022,Ratu Dansa
+wiki:dyan_sunu_prastowo,wiki:marsha_aruan,1,2022,2022,Ratu Dansa
+wiki:dyan_sunu_prastowo,wiki:sandy_pradana,1,2022,2022,Ratu Dansa
+wiki:marsha_aruan,wiki:sandy_pradana,1,2022,2022,Ratu Dansa
+wiki:ari_irham,wiki:cassandra_lee,1,2025,2025,Rego Nyowo
+wiki:ari_irham,wiki:diah_permatasari,1,2025,2025,Rego Nyowo
+wiki:ari_irham,wiki:rizal_mantovani,1,2025,2025,Rego Nyowo
+wiki:cassandra_lee,wiki:diah_permatasari,1,2025,2025,Rego Nyowo
+wiki:cassandra_lee,wiki:rizal_mantovani,1,2025,2025,Rego Nyowo
+wiki:diah_permatasari,wiki:rizal_mantovani,1,2025,2025,Rego Nyowo
+nama:ahyani,nama:muhajir,1,2022,2022,Rumi (film)
+nama:ahyani,nama:mutia_vera_azzahra,1,2022,2022,Rumi (film)
+nama:ahyani,nama:rifki_wardana,1,2022,2022,Rumi (film)
+nama:ahyani,nama:rizki_indra_permana,1,2022,2022,Rumi (film)
+nama:ahyani,wiki:darwin_mahesa,1,2022,2022,Rumi (film)
+nama:muhajir,nama:mutia_vera_azzahra,1,2022,2022,Rumi (film)
+nama:muhajir,nama:rifki_wardana,1,2022,2022,Rumi (film)
+nama:muhajir,nama:rizki_indra_permana,1,2022,2022,Rumi (film)
+nama:muhajir,wiki:darwin_mahesa,1,2022,2022,Rumi (film)
+nama:mutia_vera_azzahra,nama:rifki_wardana,1,2022,2022,Rumi (film)
+nama:mutia_vera_azzahra,nama:rizki_indra_permana,1,2022,2022,Rumi (film)
+nama:mutia_vera_azzahra,wiki:darwin_mahesa,1,2022,2022,Rumi (film)
+nama:rifki_wardana,nama:rizki_indra_permana,1,2022,2022,Rumi (film)
+nama:rifki_wardana,wiki:darwin_mahesa,1,2022,2022,Rumi (film)
+nama:rizki_indra_permana,wiki:darwin_mahesa,1,2022,2022,Rumi (film)
+wiki:bayu_skak,wiki:benidictus_siregar,1,2024,2024,Sekawan Limo
+wiki:bayu_skak,wiki:dono_pradana,1,2024,2024,Sekawan Limo
+wiki:bayu_skak,wiki:keisya_levronka,1,2024,2024,Sekawan Limo
+wiki:bayu_skak,wiki:nadya_arina,1,2024,2024,Sekawan Limo
+wiki:benidictus_siregar,wiki:dono_pradana,1,2024,2024,Sekawan Limo
+wiki:benidictus_siregar,wiki:keisya_levronka,1,2024,2024,Sekawan Limo
+wiki:benidictus_siregar,wiki:nadya_arina,1,2024,2024,Sekawan Limo
+wiki:dono_pradana,wiki:keisya_levronka,1,2024,2024,Sekawan Limo
+wiki:dono_pradana,wiki:nadya_arina,1,2024,2024,Sekawan Limo
+wiki:keisya_levronka,wiki:nadya_arina,1,2024,2024,Sekawan Limo
+wiki:abimana_aryasatya,wiki:ardhito_pramono,1,2021,2021,Story of Dinda: Second Chance of Happiness
+wiki:abimana_aryasatya,wiki:aurélie_moeremans,1,2021,2021,Story of Dinda: Second Chance of Happiness
+wiki:abimana_aryasatya,wiki:ginanti_rona,1,2021,2021,Story of Dinda: Second Chance of Happiness
+wiki:ardhito_pramono,wiki:aurélie_moeremans,1,2021,2021,Story of Dinda: Second Chance of Happiness
+wiki:ardhito_pramono,wiki:ginanti_rona,1,2021,2021,Story of Dinda: Second Chance of Happiness
+wiki:aurélie_moeremans,wiki:ginanti_rona,1,2021,2021,Story of Dinda: Second Chance of Happiness
+wiki:darius_sinathrya,wiki:luna_maya,1,2024,2024,Sumala
+wiki:darius_sinathrya,wiki:rizal_mantovani,1,2024,2024,Sumala
+wiki:luna_maya,wiki:rizal_mantovani,1,2024,2024,Sumala
+nama:fahmiyah,nama:g._doeh,1,2021,2021,Super Santri
+nama:fahmiyah,nama:maulana_hassanudin,1,2021,2021,Super Santri
+nama:fahmiyah,nama:tafriyadhur_risa_billah,1,2021,2021,Super Santri
+nama:fahmiyah,nama:west_alkorni,1,2021,2021,Super Santri
+nama:fahmiyah,nama:zidane_yusuf_firdian,1,2021,2021,Super Santri
+nama:g._doeh,nama:maulana_hassanudin,1,2021,2021,Super Santri
+nama:g._doeh,nama:tafriyadhur_risa_billah,1,2021,2021,Super Santri
+nama:g._doeh,nama:west_alkorni,1,2021,2021,Super Santri
+nama:g._doeh,nama:zidane_yusuf_firdian,1,2021,2021,Super Santri
+nama:maulana_hassanudin,nama:tafriyadhur_risa_billah,1,2021,2021,Super Santri
+nama:maulana_hassanudin,nama:west_alkorni,1,2021,2021,Super Santri
+nama:maulana_hassanudin,nama:zidane_yusuf_firdian,1,2021,2021,Super Santri
+nama:tafriyadhur_risa_billah,nama:west_alkorni,1,2021,2021,Super Santri
+nama:tafriyadhur_risa_billah,nama:zidane_yusuf_firdian,1,2021,2021,Super Santri
+nama:west_alkorni,nama:zidane_yusuf_firdian,1,2021,2021,Super Santri
+wiki:bryan_domani,wiki:davina_karamoy,1,2025,2025,Tak Ingin Usai di Sini
+wiki:bryan_domani,wiki:jinan_safa,1,2025,2025,Tak Ingin Usai di Sini
+wiki:bryan_domani,wiki:rayn_wijaya,1,2025,2025,Tak Ingin Usai di Sini
+wiki:bryan_domani,wiki:robert_ronny,1,2025,2025,Tak Ingin Usai di Sini
+wiki:bryan_domani,wiki:vanesha_prescilla,1,2025,2025,Tak Ingin Usai di Sini
+wiki:davina_karamoy,wiki:jinan_safa,1,2025,2025,Tak Ingin Usai di Sini
+wiki:davina_karamoy,wiki:rayn_wijaya,1,2025,2025,Tak Ingin Usai di Sini
+wiki:davina_karamoy,wiki:robert_ronny,1,2025,2025,Tak Ingin Usai di Sini
+wiki:davina_karamoy,wiki:vanesha_prescilla,1,2025,2025,Tak Ingin Usai di Sini
+wiki:jinan_safa,wiki:rayn_wijaya,1,2025,2025,Tak Ingin Usai di Sini
+wiki:jinan_safa,wiki:robert_ronny,1,2025,2025,Tak Ingin Usai di Sini
+wiki:jinan_safa,wiki:vanesha_prescilla,1,2025,2025,Tak Ingin Usai di Sini
+wiki:rayn_wijaya,wiki:robert_ronny,1,2025,2025,Tak Ingin Usai di Sini
+wiki:rayn_wijaya,wiki:vanesha_prescilla,1,2025,2025,Tak Ingin Usai di Sini
+wiki:robert_ronny,wiki:vanesha_prescilla,1,2025,2025,Tak Ingin Usai di Sini
+wiki:salshabilla_adriani,wiki:yusuf_mahardika,1,2021,2021,Tak Lagi Sama (film)
+nama:m._aldifi_tegarajasa,wiki:anggi_frisca,1,2022,2022,Tegar (film)
+nama:m._aldifi_tegarajasa,wiki:deddy_mizwar,1,2022,2022,Tegar (film)
+nama:m._aldifi_tegarajasa,wiki:sha_ine_febriyanti,1,2022,2022,Tegar (film)
+wiki:anggi_frisca,wiki:deddy_mizwar,1,2022,2022,Tegar (film)
+wiki:anggi_frisca,wiki:sha_ine_febriyanti,1,2022,2022,Tegar (film)
+wiki:deddy_mizwar,wiki:sha_ine_febriyanti,1,2022,2022,Tegar (film)
+nama:dedy_mercy,nama:farahdiba_ferreira,1,2022,2022,Teluh (film)
+nama:dedy_mercy,wiki:baron_hermanto,1,2022,2022,Teluh (film)
+nama:dedy_mercy,wiki:ferdi_ali,1,2022,2022,Teluh (film)
+nama:dedy_mercy,wiki:monique_henry,1,2022,2022,Teluh (film)
+nama:farahdiba_ferreira,wiki:baron_hermanto,1,2022,2022,Teluh (film)
+nama:farahdiba_ferreira,wiki:ferdi_ali,1,2022,2022,Teluh (film)
+nama:farahdiba_ferreira,wiki:monique_henry,1,2022,2022,Teluh (film)
+wiki:baron_hermanto,wiki:ferdi_ali,1,2022,2022,Teluh (film)
+wiki:baron_hermanto,wiki:monique_henry,1,2022,2022,Teluh (film)
+wiki:ferdi_ali,wiki:monique_henry,1,2022,2022,Teluh (film)
+nama:jimmy_kobogau,nama:yasamin_jasem,1,2025,2025,Timur (film)
+nama:jimmy_kobogau,wiki:aufa_assagaf,1,2025,2025,Timur (film)
+nama:jimmy_kobogau,wiki:fanny_ghassani,1,2025,2025,Timur (film)
+nama:jimmy_kobogau,wiki:iko_uwais,1,2025,2025,Timur (film)
+nama:yasamin_jasem,wiki:aufa_assagaf,1,2025,2025,Timur (film)
+nama:yasamin_jasem,wiki:fanny_ghassani,1,2025,2025,Timur (film)
+nama:yasamin_jasem,wiki:iko_uwais,1,2025,2025,Timur (film)
+wiki:aufa_assagaf,wiki:fanny_ghassani,1,2025,2025,Timur (film)
+wiki:aufa_assagaf,wiki:iko_uwais,1,2025,2025,Timur (film)
+wiki:fanny_ghassani,wiki:iko_uwais,1,2025,2025,Timur (film)
+nama:farishad_latjuba,wiki:alfie_alfandy,1,2024,2024,Wanita Ahli Neraka
+nama:farishad_latjuba,wiki:ashira_zamita,1,2024,2024,Wanita Ahli Neraka
+nama:farishad_latjuba,wiki:elma_theana,1,2024,2024,Wanita Ahli Neraka
+nama:farishad_latjuba,wiki:febby_rastanty,1,2024,2024,Wanita Ahli Neraka
+nama:farishad_latjuba,wiki:oka_antara,1,2024,2024,Wanita Ahli Neraka
+wiki:alfie_alfandy,wiki:ashira_zamita,1,2024,2024,Wanita Ahli Neraka
+wiki:alfie_alfandy,wiki:elma_theana,1,2024,2024,Wanita Ahli Neraka
+wiki:alfie_alfandy,wiki:febby_rastanty,1,2024,2024,Wanita Ahli Neraka
+wiki:alfie_alfandy,wiki:oka_antara,1,2024,2024,Wanita Ahli Neraka
+wiki:ashira_zamita,wiki:elma_theana,1,2024,2024,Wanita Ahli Neraka
+wiki:ashira_zamita,wiki:febby_rastanty,1,2024,2024,Wanita Ahli Neraka
+wiki:ashira_zamita,wiki:oka_antara,1,2024,2024,Wanita Ahli Neraka
+wiki:elma_theana,wiki:febby_rastanty,1,2024,2024,Wanita Ahli Neraka
+wiki:elma_theana,wiki:oka_antara,1,2024,2024,Wanita Ahli Neraka
+wiki:febby_rastanty,wiki:oka_antara,1,2024,2024,Wanita Ahli Neraka
+nama:yudas_alep_itlay,wiki:aditya_zoni,1,2021,2021,Zerre: Pendekar Ufuk Timur
+nama:yudas_alep_itlay,wiki:kp._sutrisno_sastroadiningrat,1,2021,2021,Zerre: Pendekar Ufuk Timur
+nama:yudas_alep_itlay,wiki:r._jiwo_kusumo,1,2021,2021,Zerre: Pendekar Ufuk Timur
+nama:yudas_alep_itlay,wiki:verdi_solaiman,1,2021,2021,Zerre: Pendekar Ufuk Timur
+nama:yudas_alep_itlay,wiki:yama_carlos,1,2021,2021,Zerre: Pendekar Ufuk Timur
+wiki:aditya_zoni,wiki:kp._sutrisno_sastroadiningrat,1,2021,2021,Zerre: Pendekar Ufuk Timur
+wiki:aditya_zoni,wiki:r._jiwo_kusumo,1,2021,2021,Zerre: Pendekar Ufuk Timur
+wiki:aditya_zoni,wiki:verdi_solaiman,1,2021,2021,Zerre: Pendekar Ufuk Timur
+wiki:aditya_zoni,wiki:yama_carlos,1,2021,2021,Zerre: Pendekar Ufuk Timur
+wiki:kp._sutrisno_sastroadiningrat,wiki:r._jiwo_kusumo,1,2021,2021,Zerre: Pendekar Ufuk Timur
+wiki:kp._sutrisno_sastroadiningrat,wiki:verdi_solaiman,1,2021,2021,Zerre: Pendekar Ufuk Timur
+wiki:kp._sutrisno_sastroadiningrat,wiki:yama_carlos,1,2021,2021,Zerre: Pendekar Ufuk Timur
+wiki:r._jiwo_kusumo,wiki:verdi_solaiman,1,2021,2021,Zerre: Pendekar Ufuk Timur
+wiki:r._jiwo_kusumo,wiki:yama_carlos,1,2021,2021,Zerre: Pendekar Ufuk Timur
+wiki:verdi_solaiman,wiki:yama_carlos,1,2021,2021,Zerre: Pendekar Ufuk Timur

@@ -6,7 +6,7 @@ Dihitung dari data MENTAH, karena yang ingin diketahui adalah berapa pemeran yan
 ditulis di infobox sebelum dibatasi.
 
 Hanya film yang mencantumkan minimal satu pemeran yang dihitung.
-Hasil 6 Desember 2026: 1.055 film, rata-rata 6,22 -> dibulatkan menjadi 6.
+Hasilnya 6,22, dibulatkan menjadi 6.
 
 Cara menjalankan:  python hitung_rata_pemeran.py
 """

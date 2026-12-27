@@ -33,6 +33,12 @@ def deteksi_louvain(G, seed=SEED):
     return partisi, mod
 
 
+def nomor_komunitas(partisi):
+    """Nama komunitas menurut ukurannya: K1 terbesar, K2 berikutnya, dan seterusnya (sama dengan bagian C)."""
+    ukuran = Counter(partisi.values())
+    return {cid: f"K{i}" for i, (cid, _) in enumerate(ukuran.most_common(), start=1)}
+
+
 def uji_kestabilan_louvain(G, seeds=(42, 7, 123)):
     """Memeriksa kestabilan partisi Louvain antar-seed dengan NMI."""
     partisi_list = []
@@ -122,8 +128,19 @@ def bandingkan_girvan_newman(tahun_list=(2019, 2020, 2025), root=ROOT, seed=SEED
     return df
 
 
+def film_disutradarai(root=ROOT):
+    """Jumlah film yang DISUTRADARAI tiap orang. Kolom jumlah_film di nodes.csv tidak dipakai
+    karena ikut menghitung film yang hanya diperankan."""
+    path = os.path.join(root, "1_pengumpulan_data", "hasil", "bersih", "film_orang_siap.csv")
+    df = pd.read_csv(path)
+    return df[df["peran"] == "sutradara"].groupby("id")["film"].nunique().to_dict()
+
+
 def karakterisasi_komunitas(G, partisi, top_n=10, simpan=True):
-    """Mengkarakterisasi top_n komunitas terbesar berdasarkan rumah produksi & sutradara dominan."""
+    """Mengkarakterisasi top_n komunitas terbesar berdasarkan rumah produksi & sutradara dominan.
+    Sutradara dominan = anggota komunitas yang paling banyak menyutradarai film."""
+    nomor = nomor_komunitas(partisi)
+    disutradarai = film_disutradarai()
     kelompok = {}
     for node, cid in partisi.items():
         kelompok.setdefault(cid, []).append(node)
@@ -142,20 +159,15 @@ def karakterisasi_komunitas(G, partisi, top_n=10, simpan=True):
         else:
             studio_dom, persen_studio = "-", 0.0
 
-        sutradara = [
-            n for n in anggota
-            if G.nodes[n].get("peran", "") in ("sutradara", "keduanya")
-        ]
-        sut_urut = sorted(sutradara, key=lambda n: (G.nodes[n].get("jumlah_film", 0), w_deg[n]), reverse=True)
-        sut_dom = (
-            f"{G.nodes[sut_urut[0]]['label']} ({G.nodes[sut_urut[0]]['jumlah_film']} film)"
-            if sut_urut else "-"
-        )
+        sutradara = [n for n in anggota if n in disutradarai]
+        sut_urut = sorted(sutradara, key=lambda n: (disutradarai[n], w_deg[n]), reverse=True)
+        sut_dom = f"{G.nodes[sut_urut[0]]['label']} ({disutradarai[sut_urut[0]]} film)" if sut_urut else "-"
 
         tokoh_top3 = sorted(anggota, key=lambda n: w_deg[n], reverse=True)[:3]
         tokoh_str = ", ".join(f"{G.nodes[n]['label']} ({w_deg[n]})" for n in tokoh_top3)
 
         baris.append({
+            "komunitas": nomor[cid],
             "komunitas_id": cid,
             "jumlah_simpul": len(anggota),
             "persen_jaringan": round(100 * len(anggota) / n_total, 2),

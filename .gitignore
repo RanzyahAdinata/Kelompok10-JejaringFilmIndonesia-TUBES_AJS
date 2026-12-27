@@ -3,3 +3,4 @@ __pycache__/
 *.pyc
 .DS_Store
 .ipynb_checkpoints/
+1_pengumpulan_data/hasil/bersih/cek_umur_penyatuan.json

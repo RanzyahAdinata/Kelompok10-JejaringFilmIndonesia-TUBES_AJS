@@ -66,9 +66,10 @@ def ekspor_gexf(G, partisi=None, betweenness=None, out_path=None):
     if betweenness is None:
         betweenness = nx.betweenness_centrality(G)
 
+    nomor = kr.nomor_komunitas(partisi)
     G_exp = G.copy()
     for n in G_exp.nodes():
-        G_exp.nodes[n]["community"] = int(partisi[n])
+        G_exp.nodes[n]["community"] = nomor[partisi[n]]
         G_exp.nodes[n]["betweenness"] = float(round(betweenness[n], 6))
 
     if out_path is None:
@@ -93,7 +94,8 @@ def visualisasi_jaringan(G, partisi=None, betweenness=None, out_path=None):
     pos = nx.spring_layout(H, k=0.22, iterations=60, seed=SEED)
 
     hitung_kom = Counter(partisi[n] for n in H.nodes())
-    top_kom = [cid for cid, _ in hitung_kom.most_common(len(PALET))]
+    nomor = kr.nomor_komunitas(partisi)            # K1 = komunitas terbesar
+    top_kom = list(nomor)[:len(PALET)]
     peta_warna = {cid: PALET[i] for i, cid in enumerate(top_kom)}
 
     node_colors = [peta_warna.get(partisi[n], "#cfd8dc") for n in H.nodes()]
@@ -108,8 +110,9 @@ def visualisasi_jaringan(G, partisi=None, betweenness=None, out_path=None):
         alpha=0.88, linewidths=0.35, edgecolors="white",
     )
 
+    # nama hanya untuk 20 betweenness tertinggi; yang terlalu berdekatan dilewati supaya terbaca
     placed = []
-    for n in sorted(H.nodes(), key=lambda x: betweenness[x], reverse=True):
+    for n in sorted(H.nodes(), key=lambda x: betweenness[x], reverse=True)[:20]:
         x, y = pos[n]
         if all(((x - px) ** 2 + (y - py) ** 2) ** 0.5 > 0.14 for px, py in placed):
             ax.text(
@@ -121,7 +124,7 @@ def visualisasi_jaringan(G, partisi=None, betweenness=None, out_path=None):
             if len(placed) >= 10:
                 break
 
-    handles = [mpatches.Patch(color=peta_warna[cid], label=f"Komunitas {cid} ({hitung_kom[cid]})") for cid in top_kom[:6]]
+    handles = [mpatches.Patch(color=peta_warna[cid], label=f"{nomor[cid]} ({hitung_kom[cid]} orang)") for cid in top_kom]
     handles.append(mpatches.Patch(color="#cfd8dc", label="Komunitas lain"))
     ax.legend(handles=handles, loc="lower left", fontsize=7.8, frameon=True, framealpha=0.9)
     ax.set_title(

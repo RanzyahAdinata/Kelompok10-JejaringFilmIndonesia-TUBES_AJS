@@ -177,8 +177,6 @@ def main():
     print(f"  gabungan 2016-2025: {len(simpul)} simpul, {len(sisi)} sisi")
     for nama, isi in ringkasan_periode.items():
         print(f"  {nama} ({isi['tahun']}): {isi['jumlah_film']} film, {isi['jumlah_simpul']} simpul, {isi['jumlah_sisi']} sisi")
-    print("Angka 6 Desember 2026: gabungan 2.128 simpul dan 13.455 sisi; "
-          "1.291/6.174, 671/2.370, 1.064/5.306 per periode.")
 
 
 if __name__ == "__main__":

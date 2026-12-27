@@ -2,8 +2,8 @@ film,tahun,nama,ada_link,peran,urutan,studio
 12:06 Rumah Kucing,2017,Chiska Doppert,True,sutradara,1,MD Pictures
 12:06 Rumah Kucing,2017,Masayu Anastasia,True,pemeran,1,MD Pictures
 12:06 Rumah Kucing,2017,Adi Nugroho,True,pemeran,2,MD Pictures
-12:06 Rumah Kucing,2017,Endy Arfian,True,pemeran,3,MD Pictures
-12:06 Rumah Kucing,2017,Cathy Fakandi,True,pemeran,4,MD Pictures
+12:06 Rumah Kucing,2017,[di bawah umur],True,pemeran,3,MD Pictures
+12:06 Rumah Kucing,2017,[di bawah umur],True,pemeran,4,MD Pictures
 12:06 Rumah Kucing,2017,Luna Fathia,True,pemeran,5,MD Pictures
 12:06 Rumah Kucing,2017,Christian Loho,True,pemeran,6,MD Pictures
 12:06 Rumah Kucing,2017,Anton Andreas,True,pemeran,7,MD Pictures
@@ -11,7 +11,7 @@ film,tahun,nama,ada_link,peran,urutan,studio
 12:06 Rumah Kucing,2017,Tegar Satrya,True,pemeran,9,MD Pictures
 12:06 Rumah Kucing,2017,Nicho Bryant,True,pemeran,10,MD Pictures
 12:06 Rumah Kucing,2017,Ega Olivia,True,pemeran,11,MD Pictures
-12:06 Rumah Kucing,2017,Yoriko Angeline,True,pemeran,12,MD Pictures
+12:06 Rumah Kucing,2017,[di bawah umur],True,pemeran,12,MD Pictures
 5 Cowok Jagoan: Rise of the Zombies,2017,Anggy Umbara,True,sutradara,1,
 5 Cowok Jagoan: Rise of the Zombies,2017,Ario Bayu,True,pemeran,1,
 5 Cowok Jagoan: Rise of the Zombies,2017,Dwi Sasono,True,pemeran,2,
@@ -20,29 +20,29 @@ film,tahun,nama,ada_link,peran,urutan,studio
 5 Cowok Jagoan: Rise of the Zombies,2017,Tika Bravani,True,pemeran,5,
 5 Cowok Jagoan: Rise of the Zombies,2017,Arifin Putra,True,pemeran,6,
 "A: Aku, Benci & Cinta",2017,Rizki Balki,True,sutradara,1,MD Pictures
-"A: Aku, Benci & Cinta",2017,Amanda Rawles,True,pemeran,1,MD Pictures
-"A: Aku, Benci & Cinta",2017,Jefri Nichol,True,pemeran,2,MD Pictures
+"A: Aku, Benci & Cinta",2017,[di bawah umur],True,pemeran,1,MD Pictures
+"A: Aku, Benci & Cinta",2017,[di bawah umur],True,pemeran,2,MD Pictures
 "A: Aku, Benci & Cinta",2017,Indah Permatasari,True,pemeran,3,MD Pictures
 "A: Aku, Benci & Cinta",2017,Brandon Salim,True,pemeran,4,MD Pictures
-"A: Aku, Benci & Cinta",2017,Syifa Hadju,True,pemeran,5,MD Pictures
+"A: Aku, Benci & Cinta",2017,[di bawah umur],True,pemeran,5,MD Pictures
 "A: Aku, Benci & Cinta",2017,Mario Wiericx,False,pemeran,6,MD Pictures
-"A: Aku, Benci & Cinta",2017,Naomi Paulina,True,pemeran,7,MD Pictures
+"A: Aku, Benci & Cinta",2017,[di bawah umur],True,pemeran,7,MD Pictures
 "A: Aku, Benci & Cinta",2017,Nicho Bryant,True,pemeran,8,MD Pictures
 "A: Aku, Benci & Cinta",2017,Alif Lubis,False,pemeran,9,MD Pictures
 "A: Aku, Benci & Cinta",2017,Andryos Aryanto,True,pemeran,10,MD Pictures
 "A: Aku, Benci & Cinta",2017,Richard Gibson,False,pemeran,11,MD Pictures
-"A: Aku, Benci & Cinta",2017,Devin Putra,True,pemeran,12,MD Pictures
+"A: Aku, Benci & Cinta",2017,[di bawah umur],True,pemeran,12,MD Pictures
 "A: Aku, Benci & Cinta",2017,Josephine Firmstone,True,pemeran,13,MD Pictures
 "A: Aku, Benci & Cinta",2017,Maxime Bouttier,True,pemeran,14,MD Pictures
 "A: Aku, Benci & Cinta",2017,Oline Mendeng,True,pemeran,15,MD Pictures
 "A: Aku, Benci & Cinta",2017,Shirley Margaretha,True,pemeran,16,MD Pictures
 After School Horror 2,2017,Nayato Fio Nuala,True,sutradara,1,MD Pictures
-After School Horror 2,2017,Cassandra Sheryl Lee,True,pemeran,1,MD Pictures
+After School Horror 2,2017,[di bawah umur],True,pemeran,1,MD Pictures
 After School Horror 2,2017,Randy Martin,True,pemeran,2,MD Pictures
-After School Horror 2,2017,Devin Putra,True,pemeran,3,MD Pictures
+After School Horror 2,2017,[di bawah umur],True,pemeran,3,MD Pictures
 After School Horror 2,2017,Michelle Joan,True,pemeran,4,MD Pictures
-After School Horror 2,2017,Yoriko Angeline,True,pemeran,5,MD Pictures
-After School Horror 2,2017,Amara Sophie,True,pemeran,6,MD Pictures
+After School Horror 2,2017,[di bawah umur],True,pemeran,5,MD Pictures
+After School Horror 2,2017,[di bawah umur],True,pemeran,6,MD Pictures
 After School Horror 2,2017,Indah Nicole,True,pemeran,7,MD Pictures
 After School Horror 2,2017,Maura Gabrielle,True,pemeran,8,MD Pictures
 After School Horror 2,2017,Citra Hikmah,True,pemeran,9,MD Pictures
@@ -57,14 +57,14 @@ Ayat-Ayat Cinta 2,2017,Pandji Pragiwaksono,True,pemeran,6,MD Pictures
 Ayat-Ayat Cinta 2,2017,Arie Untung,True,pemeran,7,MD Pictures
 Ayat-Ayat Cinta 2,2017,Bront Palarae,True,pemeran,8,MD Pictures
 Ayat-Ayat Cinta 2,2017,Dewi Irawan,True,pemeran,9,MD Pictures
-Ayat-Ayat Cinta 2,2017,Cole Gribble,True,pemeran,10,MD Pictures
+Ayat-Ayat Cinta 2,2017,[di bawah umur],True,pemeran,10,MD Pictures
 Ayat-Ayat Cinta 2,2017,Mathias Muchus,True,pemeran,11,MD Pictures
 Ayat-Ayat Cinta 2,2017,Millane Fernandez,True,pemeran,12,MD Pictures
 Ayat-Ayat Cinta 2,2017,Nino Fernandez,True,pemeran,13,MD Pictures
 Ayat-Ayat Cinta 2,2017,Dian Nitami,True,pemeran,14,MD Pictures
 Ayat-Ayat Cinta 2,2017,Melayu Nicole Hall,True,pemeran,15,MD Pictures
-Ayat-Ayat Cinta 2,2017,Jihane Almira,True,pemeran,16,MD Pictures
-Ayat-Ayat Cinta 2,2017,Syifa Hadju,True,pemeran,17,MD Pictures
+Ayat-Ayat Cinta 2,2017,[di bawah umur],True,pemeran,16,MD Pictures
+Ayat-Ayat Cinta 2,2017,[di bawah umur],True,pemeran,17,MD Pictures
 Balada Bala Sinema,2017,Yuda Kurniawan,True,sutradara,1,Rekam Films
 Balada Bala Sinema,2017,Bowo Leksono,True,pemeran,1,Rekam Films
 Balada Bala Sinema,2017,Nanki Nirmanto,True,pemeran,2,Rekam Films
@@ -116,19 +116,19 @@ Critical Eleven,2017,Adinia Wirasti,True,pemeran,1,Starvision Plus
 Critical Eleven,2017,Reza Rahadian,True,pemeran,2,Starvision Plus
 Danur: I Can See Ghosts,2017,Awi Suryadi,True,sutradara,1,Pichouse Films
 Danur: I Can See Ghosts,2017,Prilly Latuconsina,True,pemeran,1,Pichouse Films
-Danur: I Can See Ghosts,2017,Sandrinna Michelle,True,pemeran,2,Pichouse Films
+Danur: I Can See Ghosts,2017,[di bawah umur],True,pemeran,2,Pichouse Films
 Danur: I Can See Ghosts,2017,Shareefa Daanish,True,pemeran,3,Pichouse Films
 Danur: I Can See Ghosts,2017,Kinaryosih,True,pemeran,4,Pichouse Films
 Danur: I Can See Ghosts,2017,Indra Brotolaras,True,pemeran,5,Pichouse Films
 Danur: I Can See Ghosts,2017,Inggrid Widjanarko,True,pemeran,6,Pichouse Films
 Dear Nathan,2017,Indra Gunawan (sutradara),True,sutradara,1,Rapi Films
-Dear Nathan,2017,Amanda Rawles,True,pemeran,1,Rapi Films
-Dear Nathan,2017,Jefri Nichol,True,pemeran,2,Rapi Films
+Dear Nathan,2017,[di bawah umur],True,pemeran,1,Rapi Films
+Dear Nathan,2017,[di bawah umur],True,pemeran,2,Rapi Films
 Dear Nathan,2017,Surya Saputra,True,pemeran,3,Rapi Films
 Dear Nathan,2017,Rayn Wijaya,True,pemeran,4,Rapi Films
-Dear Nathan,2017,Diandra Agatha,True,pemeran,5,Rapi Films
-Dear Nathan,2017,Beby Tsabina,True,pemeran,6,Rapi Films
-Dear Nathan,2017,Denira Wiraguna,True,pemeran,7,Rapi Films
+Dear Nathan,2017,[di bawah umur],True,pemeran,5,Rapi Films
+Dear Nathan,2017,[di bawah umur],True,pemeran,6,Rapi Films
+Dear Nathan,2017,[di bawah umur],True,pemeran,7,Rapi Films
 Dear Nathan,2017,Adi Virsa Prayudi,True,pemeran,8,Rapi Films
 Demi Cinta (film 2017),2017,Azhar Kinoi Lubis,True,sutradara,1,MNC Pictures
 Demi Cinta (film 2017),2017,Ricky Harun,True,pemeran,1,MNC Pictures
@@ -271,16 +271,16 @@ Interchange,2017,Nadiya Nissa,True,pemeran,5,Apparat
 Interchange,2017,Alvin Wong,True,pemeran,6,Apparat
 Interchange,2017,Chew Kin Wah,True,pemeran,7,Apparat
 Iqro: Petualangan Meraih Bintang,2017,Iqbal Alfajri,True,sutradara,1,Salman Film Academy
-Iqro: Petualangan Meraih Bintang,2017,Aisha Nurra Datau,True,pemeran,1,Salman Film Academy
+Iqro: Petualangan Meraih Bintang,2017,[di bawah umur],True,pemeran,1,Salman Film Academy
 Iqro: Petualangan Meraih Bintang,2017,Mike Lucock,True,pemeran,2,Salman Film Academy
 Iqro: Petualangan Meraih Bintang,2017,Neno Warisman,True,pemeran,3,Salman Film Academy
 Iqro: Petualangan Meraih Bintang,2017,Cok Simbara,True,pemeran,4,Salman Film Academy
-Iqro: Petualangan Meraih Bintang,2017,Raihan Khan,True,pemeran,5,Salman Film Academy
+Iqro: Petualangan Meraih Bintang,2017,[di bawah umur],True,pemeran,5,Salman Film Academy
 Iqro: Petualangan Meraih Bintang,2017,Adhitya Putri,True,pemeran,6,Salman Film Academy
 Jailangkung (film),2017,Jose Poernomo,True,sutradara,1,Screenplay Films
 Jailangkung (film),2017,Rizal Mantovani,True,sutradara,2,Screenplay Films
-Jailangkung (film),2017,Jefri Nichol,True,pemeran,1,Screenplay Films
-Jailangkung (film),2017,Amanda Rawles,True,pemeran,2,Screenplay Films
+Jailangkung (film),2017,[di bawah umur],True,pemeran,1,Screenplay Films
+Jailangkung (film),2017,[di bawah umur],True,pemeran,2,Screenplay Films
 Jailangkung (film),2017,Hannah Al Rashid,True,pemeran,3,Screenplay Films
 Jailangkung (film),2017,Lukman Sardi,True,pemeran,4,Screenplay Films
 Jailangkung (film),2017,Wulan Guritno,True,pemeran,5,Screenplay Films
@@ -305,6 +305,14 @@ Jembatan Pensil,2017,Vickram Priyono,False,pemeran,13,Grahandhika Visual
 Jomblo Ngenes,2017,Sridhar Jetty,False,sutradara,1,
 Jomblo Ngenes,2017,Kevin Julio,True,pemeran,1,
 Jomblo Ngenes,2017,Jessica Mila,True,pemeran,2,
+Jomblo: Sebuah Komedi Cinta,2017,Hanung Bramantyo,True,sutradara,1,Falcon Pictures
+Jomblo: Sebuah Komedi Cinta,2017,Ge Pamungkas,True,pemeran,1,Falcon Pictures
+Jomblo: Sebuah Komedi Cinta,2017,Arie Kriting,True,pemeran,2,Falcon Pictures
+Jomblo: Sebuah Komedi Cinta,2017,Deva Mahenra,True,pemeran,3,Falcon Pictures
+Jomblo: Sebuah Komedi Cinta,2017,Richard Kyle,True,pemeran,4,Falcon Pictures
+Jomblo: Sebuah Komedi Cinta,2017,Aurélie Moeremans,True,pemeran,5,Falcon Pictures
+Jomblo: Sebuah Komedi Cinta,2017,Natasha Rizki,True,pemeran,6,Falcon Pictures
+Jomblo: Sebuah Komedi Cinta,2017,Indah Permatasari,True,pemeran,7,Falcon Pictures
 Kaili: Karena Aku Ingin Kembali,2017,Andi Syahwal Mattuju,True,sutradara,1,
 Kaili: Karena Aku Ingin Kembali,2017,Moh. Dhoby,True,pemeran,1,
 Kaili: Karena Aku Ingin Kembali,2017,Atika Fauziyyah,True,pemeran,2,
@@ -411,11 +419,11 @@ Mereka yang Tak Terlihat,2017,Roweina Umboh,True,pemeran,3,Skylar Pictures
 Mereka yang Tak Terlihat,2017,Dayu Wijanto,True,pemeran,4,Skylar Pictures
 Mereka yang Tak Terlihat,2017,Bianca Hello,True,pemeran,5,Skylar Pictures
 Mereka yang Tak Terlihat,2017,Maria Oentoe,True,pemeran,6,Skylar Pictures
-Mereka yang Tak Terlihat,2017,Frislly Herlind,True,pemeran,7,Skylar Pictures
+Mereka yang Tak Terlihat,2017,[di bawah umur],True,pemeran,7,Skylar Pictures
 Mereka yang Tak Terlihat,2017,Aliyah Faizah,True,pemeran,8,Skylar Pictures
 Mereka yang Tak Terlihat,2017,Yova Gracia,True,pemeran,9,Skylar Pictures
 Mereka yang Tak Terlihat,2017,Rorencia Natassia,True,pemeran,10,Skylar Pictures
-Mereka yang Tak Terlihat,2017,Sharon Sahertian,True,pemeran,11,Skylar Pictures
+Mereka yang Tak Terlihat,2017,[di bawah umur],True,pemeran,11,Skylar Pictures
 Moammar Emka's Jakarta Undercover,2017,Fajar Nugros,True,sutradara,1,Grafent Pictures
 Moammar Emka's Jakarta Undercover,2017,Oka Antara,True,pemeran,1,Grafent Pictures
 Moammar Emka's Jakarta Undercover,2017,Baim Wong,True,pemeran,2,Grafent Pictures
@@ -457,8 +465,8 @@ Musik untuk Cinta,2017,Soimah Pancawati,True,pemeran,4,Prima Binamedia Film
 Musik untuk Cinta,2017,Ferry Ardiansyah,True,pemeran,5,Prima Binamedia Film
 My Generation (film 2017),2017,Upi Avianto,True,sutradara,1,IFI Sinema
 My Generation (film 2017),2017,Alexandra Kosasie,True,pemeran,1,IFI Sinema
-My Generation (film 2017),2017,Arya Vasco,True,pemeran,2,IFI Sinema
-My Generation (film 2017),2017,Bryan Langelo,True,pemeran,3,IFI Sinema
+My Generation (film 2017),2017,[di bawah umur],True,pemeran,2,IFI Sinema
+My Generation (film 2017),2017,[di bawah umur],True,pemeran,3,IFI Sinema
 My Generation (film 2017),2017,Lutesha,True,pemeran,4,IFI Sinema
 My Stupid Boyfriend,2017,Joel Fadly,False,sutradara,1,Go Pictures
 My Stupid Boyfriend,2017,Kemal Palevi,True,pemeran,1,Go Pictures
@@ -473,6 +481,11 @@ My Stupid Boyfriend,2017,Vikri Rasta,True,pemeran,9,Go Pictures
 My Stupid Boyfriend,2017,Gary Iskak,True,pemeran,10,Go Pictures
 My Stupid Boyfriend,2017,Monica Oemardi,True,pemeran,11,Go Pictures
 My Stupid Boyfriend,2017,Ajudan Pribadi,False,pemeran,12,Go Pictures
+Naura & Genk Juara the Movie,2017,Eugene Panji,False,sutradara,1,Kepustakaan Populer Gramedia
+Naura & Genk Juara the Movie,2017,[di bawah umur],True,pemeran,1,Kepustakaan Populer Gramedia
+Naura & Genk Juara the Movie,2017,Joshua Yorie Rundengan,False,pemeran,2,Kepustakaan Populer Gramedia
+Naura & Genk Juara the Movie,2017,Vickram Priyono,False,pemeran,3,Kepustakaan Populer Gramedia
+Naura & Genk Juara the Movie,2017,Andryan Bima,False,pemeran,4,Kepustakaan Populer Gramedia
 Negeri Dongeng,2017,Anggi Frisca,False,sutradara,1,Aksa7art
 Negeri Dongeng,2017,Anggi Frisca,False,pemeran,1,Aksa7art
 Negeri Dongeng,2017,Chandra Sembiring,False,pemeran,2,Aksa7art
@@ -501,17 +514,17 @@ Nyai Ahmad Dahlan (film),2017,Malvino Fajaro,True,pemeran,8,Iras Film
 Ojek Lusi,2017,Winner Wijaya,False,sutradara,1,Universitas Multimedia Nusantara
 One Fine Day (film),2017,Asep Kusdinar,False,sutradara,1,Screenplay Films
 One Fine Day (film),2017,Michelle Ziudith,True,pemeran,1,Screenplay Films
-One Fine Day (film),2017,Jefri Nichol,True,pemeran,2,Screenplay Films
+One Fine Day (film),2017,[di bawah umur],True,pemeran,2,Screenplay Films
 One Fine Day (film),2017,Maxime Bouttier,True,pemeran,3,Screenplay Films
-One Fine Day (film),2017,Amanda Rawles,True,pemeran,4,Screenplay Films
+One Fine Day (film),2017,[di bawah umur],True,pemeran,4,Screenplay Films
 One Fine Day (film),2017,Ibnu Jamil,True,pemeran,5,Screenplay Films
 One Fine Day (film),2017,Dimas Andrean,True,pemeran,6,Screenplay Films
 One Fine Day (film),2017,Surya Saputra,True,pemeran,7,Screenplay Films
 Pengabdi Setan (film 2017),2017,Joko Anwar,True,sutradara,1,Rapi Films
 Pengabdi Setan (film 2017),2017,Tara Basro,True,pemeran,1,Rapi Films
 Pengabdi Setan (film 2017),2017,Bront Palarae,True,pemeran,2,Rapi Films
-Pengabdi Setan (film 2017),2017,Endy Arfian,True,pemeran,3,Rapi Films
-Pengabdi Setan (film 2017),2017,Adhiyat,True,pemeran,4,Rapi Films
+Pengabdi Setan (film 2017),2017,[di bawah umur],True,pemeran,3,Rapi Films
+Pengabdi Setan (film 2017),2017,[di bawah umur],True,pemeran,4,Rapi Films
 Pengabdi Setan (film 2017),2017,Ayu Laksmi,True,pemeran,5,Rapi Films
 Pengabdi Setan (film 2017),2017,Dimas Aditya,True,pemeran,6,Rapi Films
 Pengabdi Setan (film 2017),2017,Elly D. Luthan,True,pemeran,7,Rapi Films
@@ -520,7 +533,7 @@ Perfect Dream,2017,Ferry Salim,True,pemeran,1,Java East Production
 Perfect Dream,2017,Wulan Guritno,True,pemeran,2,Java East Production
 Perfect Dream,2017,Olga Lydia,True,pemeran,3,Java East Production
 Perfect Dream,2017,Baim Wong,True,pemeran,4,Java East Production
-Perfect Dream,2017,Tissa Biani,True,pemeran,5,Java East Production
+Perfect Dream,2017,[di bawah umur],True,pemeran,5,Java East Production
 Perfect Dream,2017,Rara Nawangsih,True,pemeran,6,Java East Production
 Perfect Dream,2017,Nurul Qomar,True,pemeran,7,Java East Production
 Perfect Dream,2017,Hengky Solaiman,True,pemeran,8,Java East Production
@@ -529,11 +542,19 @@ Pertaruhan,2017,Krishto Damar Alam,True,sutradara,1,IFI Sinema
 Pertaruhan,2017,Adipati Dolken,True,pemeran,1,IFI Sinema
 Pertaruhan,2017,Aliando Syarief,True,pemeran,2,IFI Sinema
 Pertaruhan,2017,Tio Pakusadewo,True,pemeran,3,IFI Sinema
-Pertaruhan,2017,Jefri Nichol,True,pemeran,4,IFI Sinema
-Pertaruhan,2017,Giulio Parengkuan,True,pemeran,5,IFI Sinema
+Pertaruhan,2017,[di bawah umur],True,pemeran,4,IFI Sinema
+Pertaruhan,2017,[di bawah umur],True,pemeran,5,IFI Sinema
 Pertaruhan,2017,Widika Sidmore,True,pemeran,6,IFI Sinema
 Pertaruhan,2017,Tarzan (pelawak),True,pemeran,7,IFI Sinema
 Pertaruhan,2017,Silvia Anggraini,True,pemeran,8,IFI Sinema
+Petak Umpet Minako,2017,Billy Christian,True,sutradara,1,Nimpuna Sinema
+Petak Umpet Minako,2017,Miller Khan,True,pemeran,1,Nimpuna Sinema
+Petak Umpet Minako,2017,Nicky Tirta,True,pemeran,2,Nimpuna Sinema
+Petak Umpet Minako,2017,Gandhi Fernando,True,pemeran,3,Nimpuna Sinema
+Petak Umpet Minako,2017,Wendy Wilson,True,pemeran,4,Nimpuna Sinema
+Petak Umpet Minako,2017,Regina Rengganis,True,pemeran,5,Nimpuna Sinema
+Petak Umpet Minako,2017,Natasha Gott,True,pemeran,6,Nimpuna Sinema
+Petak Umpet Minako,2017,"Cindy Valery (pemeran, lahir 1993)",True,pemeran,7,Nimpuna Sinema
 Petualangan Singa Pemberani Atlantos 2,2017,Lee Croudy,True,sutradara,1,The Monk Studios
 Petualangan Singa Pemberani Atlantos 2,2017,Giring Ganesha,True,pemeran,1,The Monk Studios
 Petualangan Singa Pemberani Atlantos 2,2017,Andhika Pratama,True,pemeran,2,The Monk Studios
@@ -542,8 +563,14 @@ Posesif (film),2017,Putri Marino,True,pemeran,1,Palari Films
 Posesif (film),2017,Adipati Dolken,True,pemeran,2,Palari Films
 Posesif (film),2017,Yayu Unru,True,pemeran,3,Palari Films
 Posesif (film),2017,Cut Mini Theo,True,pemeran,4,Palari Films
+Pria (film),2017,Yudho Aditya,False,sutradara,1,Babibutafilm
+Pria (film),2017,Chicco Kurniawan,True,pemeran,1,Babibutafilm
+Pria (film),2017,Karlina Inawati,True,pemeran,2,Babibutafilm
+Pria (film),2017,Jacob McCarthy,False,pemeran,3,Babibutafilm
+Pria (film),2017,Otig Pakis,True,pemeran,4,Babibutafilm
+Pria (film),2017,Gladhys Elliona Syahutari.,False,pemeran,5,Babibutafilm
 Rafathar (film),2017,Bounty Umbara,False,sutradara,1,RNR Movies
-Rafathar (film),2017,Rafathar Malik Ahmad,True,pemeran,1,RNR Movies
+Rafathar (film),2017,[di bawah umur],True,pemeran,1,RNR Movies
 Rafathar (film),2017,Raffi Ahmad,True,pemeran,2,RNR Movies
 Rafathar (film),2017,Babe Cabita,True,pemeran,3,RNR Movies
 Rafathar (film),2017,Nagita Slavina,True,pemeran,4,RNR Movies
@@ -605,8 +632,8 @@ Security Ugal-ugalan,2017,Muhadkly Acho,True,pemeran,9,MD Pictures
 Security Ugal-ugalan,2017,Julia Perez,True,pemeran,10,MD Pictures
 Selebgram (film),2017,Wishnu Kuncoro,True,sutradara,1,K2K Pictures
 Selebgram (film),2017,Ria Ricis,True,pemeran,1,K2K Pictures
-Selebgram (film),2017,Alvaro Maldini Siregar,True,pemeran,2,K2K Pictures
-Selebgram (film),2017,Syifa Hadju,True,pemeran,3,K2K Pictures
+Selebgram (film),2017,[di bawah umur],True,pemeran,2,K2K Pictures
+Selebgram (film),2017,[di bawah umur],True,pemeran,3,K2K Pictures
 Selebgram (film),2017,Billa Barbie,True,pemeran,4,K2K Pictures
 Selebgram (film),2017,Tasman Taher,True,pemeran,5,K2K Pictures
 Selebgram (film),2017,Arief Didu,True,pemeran,6,K2K Pictures
@@ -616,7 +643,7 @@ Selebgram (film),2017,Rudi Sipit,True,pemeran,9,K2K Pictures
 Selebgram (film),2017,Mano Cocock,True,pemeran,10,K2K Pictures
 Seteru (film),2017,Hanung Bramantyo,True,sutradara,1,[https://www.kemhan.go.id/pothan/direktur-bela-negara/ Direktorat Bela Negara] Kemhan
 Seteru (film),2017,Alfian Wahyutama,True,sutradara,2,[https://www.kemhan.go.id/pothan/direktur-bela-negara/ Direktorat Bela Negara] Kemhan
-Seteru (film),2017,Yusuf Mahardika,True,pemeran,1,[https://www.kemhan.go.id/pothan/direktur-bela-negara/ Direktorat Bela Negara] Kemhan
+Seteru (film),2017,[di bawah umur],True,pemeran,1,[https://www.kemhan.go.id/pothan/direktur-bela-negara/ Direktorat Bela Negara] Kemhan
 Seteru (film),2017,Bio One,True,pemeran,2,[https://www.kemhan.go.id/pothan/direktur-bela-negara/ Direktorat Bela Negara] Kemhan
 Seteru (film),2017,Alfie Alfandy,True,pemeran,3,[https://www.kemhan.go.id/pothan/direktur-bela-negara/ Direktorat Bela Negara] Kemhan
 Seteru (film),2017,Mathias Muchus,True,pemeran,4,[https://www.kemhan.go.id/pothan/direktur-bela-negara/ Direktorat Bela Negara] Kemhan
@@ -645,11 +672,11 @@ Suami untuk Mak,2017,Yosua Rocky,True,sutradara,1,CMI Production
 Suami untuk Mak,2017,Rano Karno,True,pemeran,1,CMI Production
 Suami untuk Mak,2017,Lydia Kandou,True,pemeran,2,CMI Production
 Surat Cinta untuk Starla,2017,Rudi Aryanto,False,sutradara,1,Screenplay Films
-Surat Cinta untuk Starla,2017,Jefri Nichol,True,pemeran,1,Screenplay Films
-Surat Cinta untuk Starla,2017,Caitlin Halderman,True,pemeran,2,Screenplay Films
+Surat Cinta untuk Starla,2017,[di bawah umur],True,pemeran,1,Screenplay Films
+Surat Cinta untuk Starla,2017,[di bawah umur],True,pemeran,2,Screenplay Films
 Surat Cinta untuk Starla,2017,Kevin Royano,True,pemeran,3,Screenplay Films
-Surat Cinta untuk Starla,2017,Salshabilla Adriani,True,pemeran,4,Screenplay Films
-Surat Cinta untuk Starla,2017,Amanda Manopo,True,pemeran,5,Screenplay Films
+Surat Cinta untuk Starla,2017,[di bawah umur],True,pemeran,4,Screenplay Films
+Surat Cinta untuk Starla,2017,[di bawah umur],True,pemeran,5,Screenplay Films
 Surat Cinta untuk Starla,2017,Meriam Bellina,True,pemeran,6,Screenplay Films
 Surat Cinta untuk Starla,2017,Yayu Unru,True,pemeran,7,Screenplay Films
 Surat Cinta untuk Starla,2017,Teuku Ryzki,True,pemeran,8,Screenplay Films
@@ -684,10 +711,10 @@ Surga yang Tak Dirindukan 2,2017,Nora Danish,True,pemeran,5,MD Pictures
 Susah Sinyal,2017,Ernest Prakasa,True,sutradara,1,Starvision Plus
 Susah Sinyal,2017,Adinia Wirasti,True,pemeran,1,Starvision Plus
 Susah Sinyal,2017,Ernest Prakasa,True,pemeran,2,Starvision Plus
-Susah Sinyal,2017,Aurora Ribero,True,pemeran,3,Starvision Plus
+Susah Sinyal,2017,[di bawah umur],True,pemeran,3,Starvision Plus
 Susah Sinyal,2017,Refal Hady,True,pemeran,4,Starvision Plus
-Susah Sinyal,2017,Valerie Thomas,True,pemeran,5,Starvision Plus
-Susah Sinyal,2017,Beby Tsabina,True,pemeran,6,Starvision Plus
+Susah Sinyal,2017,[di bawah umur],True,pemeran,5,Starvision Plus
+Susah Sinyal,2017,[di bawah umur],True,pemeran,6,Starvision Plus
 Susah Sinyal,2017,Niniek L. Karim,True,pemeran,7,Starvision Plus
 Susah Sinyal,2017,Chew Kin Wah,True,pemeran,8,Starvision Plus
 Susah Sinyal,2017,Asri Welas,True,pemeran,9,Starvision Plus
@@ -746,6 +773,17 @@ The Curse,2017,Jeffry Winata,False,pemeran,12,Triple A Films
 The Curse,2017,Hayden Curry,False,pemeran,13,Triple A Films
 The Curse,2017,Motty Lino,False,pemeran,14,Triple A Films
 The Curse,2017,Warathip Lovell,False,pemeran,15,Triple A Films
+The Doll 2,2017,Rocky Soraya,False,sutradara,1,Hitmaker Studios
+The Doll 2,2017,Herjunot Ali,True,pemeran,1,Hitmaker Studios
+The Doll 2,2017,Luna Maya,True,pemeran,2,Hitmaker Studios
+The Doll 2,2017,Sara Wijayanto,True,pemeran,3,Hitmaker Studios
+The Doll 2,2017,Maria Sabta,False,pemeran,4,Hitmaker Studios
+The Doll 2,2017,Rydhen Afexi,False,pemeran,5,Hitmaker Studios
+The Doll 2,2017,Ira Ilva Sari,False,pemeran,6,Hitmaker Studios
+The Doll 2,2017,Mega Carefansa,True,pemeran,7,Hitmaker Studios
+The Doll 2,2017,Shofia Shireen,False,pemeran,8,Hitmaker Studios
+The Doll 2,2017,Wati Sudiyono,False,pemeran,9,Hitmaker Studios
+The Doll 2,2017,Princess Martinez,False,pemeran,10,Hitmaker Studios
 The Gift (film 2018),2017,Hanung Bramantyo,True,sutradara,1,
 The Gift (film 2018),2017,Reza Rahadian,True,pemeran,1,
 The Gift (film 2018),2017,Ayushita,True,pemeran,2,
@@ -758,7 +796,7 @@ The Guys,2017,Tarzan (pelawak),True,pemeran,3,Soraya Intercine Films
 The Guys,2017,Marthino Lio,True,pemeran,4,Soraya Intercine Films
 The Guys,2017,Pongsiri Bunluewong,True,pemeran,5,Soraya Intercine Films
 The Guys,2017,Pimchanok Luevisadpaibul,True,pemeran,6,Soraya Intercine Films
-The Guys,2017,Caitlin Halderman,True,pemeran,7,Soraya Intercine Films
+The Guys,2017,[di bawah umur],True,pemeran,7,Soraya Intercine Films
 The Guys,2017,Indra Jegel,True,pemeran,8,Soraya Intercine Films
 The Guys,2017,Widyawati,True,pemeran,9,Soraya Intercine Films
 The Last Barongsai,2017,Ario Rubbik,True,sutradara,1,Karnos Film
@@ -806,7 +844,7 @@ Total Chaos,2017,Ricky Harun,True,pemeran,1,Sentra Mega Kreasi
 Total Chaos,2017,Nikita Willy,True,pemeran,2,Sentra Mega Kreasi
 Total Chaos,2017,Ciccio Manassero,True,pemeran,3,Sentra Mega Kreasi
 Total Chaos,2017,Babe Cabita,True,pemeran,4,Sentra Mega Kreasi
-Total Chaos,2017,Lula Lahfah,True,pemeran,5,Sentra Mega Kreasi
+Total Chaos,2017,[di bawah umur],True,pemeran,5,Sentra Mega Kreasi
 Total Chaos,2017,Yurike Prastika,True,pemeran,6,Sentra Mega Kreasi
 Total Chaos,2017,Ridwan Kamil,True,pemeran,7,Sentra Mega Kreasi
 Total Chaos,2017,Dio Joans,True,pemeran,8,Sentra Mega Kreasi

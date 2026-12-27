@@ -18,11 +18,11 @@ Status: **selesai**. Semua berkas bisa dijalankan langsung, misalnya `python 2_a
 |---|---|
 | `uji_small_world.csv`, `.png` | *clustering* dan panjang lintasan dibandingkan tiga jenis graf acak |
 | `uji_power_law.csv`, `distribusi_derajat.png` | uji *power law* dan plot distribusi derajat |
-| `sentralitas.csv` | empat ukuran dan peringkatnya untuk 2.128 tokoh |
+| `sentralitas.csv` | empat ukuran dan peringkatnya untuk 2.134 tokoh |
 | `top10_sentralitas.csv` | 10 tokoh teratas tiap ukuran |
 | `korelasi_spearman.csv` | korelasi peringkat antarukuran (komponen terbesar) |
 | `figur_jembatan.csv`, `degree_vs_betweenness.png` | 10 figur jembatan beserta jenisnya, dan plotnya |
-| `ukuran_komunitas.csv`, `.png` | ukuran komunitas Louvain (K1 = terbesar; `id_louvain` = `komunitas_id` di bagian D) |
+| `ukuran_komunitas.csv`, `.png` | ukuran komunitas Louvain (K1 = terbesar; nama yang sama dipakai di bagian D) |
 | `uji_seed_louvain.csv` | *modularity* dan NMI pada 10 *seed* |
 | `girvan_newman_vs_louvain.csv`, `.png` | perbandingan pada jaringan 2019, 2020, dan 2025 |
 | `pembentuk_komunitas.csv` | studio dan sutradara terbanyak pada 10 komunitas terbesar |

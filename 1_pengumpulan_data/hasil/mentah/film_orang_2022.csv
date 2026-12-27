@@ -88,8 +88,8 @@ Bukan Cinderella (film),2022,Rafael Adwel,True,pemeran,2,Super Media Pictures
 Bus Om Bebek,2022,Aditya Gumay,True,sutradara,1,Smaradhana Pro
 Bus Om Bebek,2022,Ozan Ruzz,False,sutradara,2,Smaradhana Pro
 Bus Om Bebek,2022,Aziz Gagap,True,pemeran,1,Smaradhana Pro
-Bus Om Bebek,2022,Zara Leola,True,pemeran,2,Smaradhana Pro
-Bus Om Bebek,2022,Muhammad Adhiyat,True,pemeran,3,Smaradhana Pro
+Bus Om Bebek,2022,[di bawah umur],True,pemeran,2,Smaradhana Pro
+Bus Om Bebek,2022,[di bawah umur],True,pemeran,3,Smaradhana Pro
 Bus Om Bebek,2022,Sarwendah Tan,True,pemeran,4,Smaradhana Pro
 Bus Om Bebek,2022,Ricky Cuaca,True,pemeran,5,Smaradhana Pro
 Cek Ombak (Melulu),2022,Suroso M.Y.S.,False,sutradara,1,KlikFilm Productions
@@ -104,7 +104,7 @@ Cek Toko Sebelah 2,2022,Dion Wiyoko,True,pemeran,3,Starvision Plus
 Cek Toko Sebelah 2,2022,Adinia Wirasti,True,pemeran,4,Starvision Plus
 Cek Toko Sebelah 2,2022,Chew Kin Wah,True,pemeran,5,Starvision Plus
 Cek Toko Sebelah 2,2022,Maya Hasan,True,pemeran,6,Starvision Plus
-Cek Toko Sebelah 2,2022,Widuri Puteri,True,pemeran,7,Starvision Plus
+Cek Toko Sebelah 2,2022,[di bawah umur],True,pemeran,7,Starvision Plus
 Cinta Subuh,2022,Indra Gunawan (sutradara),True,sutradara,1,Falcon Pictures
 Cinta Subuh,2022,Dinda Hauw,True,pemeran,1,Falcon Pictures
 Cinta Subuh,2022,Roger Danuarta,True,pemeran,2,Falcon Pictures
@@ -147,8 +147,8 @@ Dear Nathan: Thank You Salma,2022,Ardhito Pramono,True,pemeran,3,Rapi Films
 Dear Nathan: Thank You Salma,2022,Indah Permatasari,True,pemeran,4,Rapi Films
 Dear Nathan: Thank You Salma,2022,Susan Sameh,True,pemeran,5,Rapi Films
 DJS the Movie: Biarkan Aku Menari,2022,Indrayanto Kurniawan,True,sutradara,1,SinemArt
-DJS the Movie: Biarkan Aku Menari,2022,Sandrinna Michelle,True,pemeran,1,SinemArt
-DJS the Movie: Biarkan Aku Menari,2022,Rey Bong,True,pemeran,2,SinemArt
+DJS the Movie: Biarkan Aku Menari,2022,[di bawah umur],True,pemeran,1,SinemArt
+DJS the Movie: Biarkan Aku Menari,2022,[di bawah umur],True,pemeran,2,SinemArt
 Eksil (film),2022,Lola Amaria,True,sutradara,1,Lola Amaria Production
 Enam Batang,2022,Eman Pradipta,False,sutradara,1,KlikFilm Productions
 Enam Batang,2022,Angela Gilsha,True,pemeran,1,KlikFilm Productions
@@ -205,7 +205,7 @@ Ghost Writer 2,2022,Moh. Iqbal Sulaiman,True,pemeran,5,Kharisma Starvision Plus
 "Hayya 2: Hope, Dream & Reality",2022,Aquino Umar,False,pemeran,14,Warna Pictures
 "Hayya 2: Hope, Dream & Reality",2022,Oki Setiana Dewi,True,pemeran,15,Warna Pictures
 "Hayya 2: Hope, Dream & Reality",2022,Cholidi Asadil Alam,True,pemeran,16,Warna Pictures
-"Hayya 2: Hope, Dream & Reality",2022,Hadijah Shahab,True,pemeran,17,Warna Pictures
+"Hayya 2: Hope, Dream & Reality",2022,[di bawah umur],True,pemeran,17,Warna Pictures
 "Hayya 2: Hope, Dream & Reality",2022,Fajar Lubis,False,pemeran,18,Warna Pictures
 "How Are You, Really?",2022,Hanny R. Saputra,True,sutradara,1,KlikFilm Productions
 "How Are You, Really?",2022,Jeff Smith,True,pemeran,1,KlikFilm Productions
@@ -221,7 +221,7 @@ Iblis dalam Kandungan,2022,Adhe Dharmastriya,False,sutradara,1,Darihati Films
 Iblis dalam Kandungan,2022,Nafa Urbach,True,pemeran,1,Darihati Films
 Iblis dalam Kandungan,2022,Ali Syakieb,True,pemeran,2,Darihati Films
 Iblis dalam Kandungan,2022,Denira Wiraguna,True,pemeran,3,Darihati Films
-Iblis dalam Kandungan,2022,Adhiyat,True,pemeran,4,Darihati Films
+Iblis dalam Kandungan,2022,[di bawah umur],True,pemeran,4,Darihati Films
 Inang (film),2022,Fajar Nugros,True,sutradara,1,IDN Pictures
 Inang (film),2022,Naysilla Mirdad,True,pemeran,1,IDN Pictures
 Inang (film),2022,Dimas Anggara,True,pemeran,2,IDN Pictures
@@ -233,7 +233,7 @@ Inang (film),2022,Nungki Kusumastuti,True,pemeran,7,IDN Pictures
 Inang (film),2022,Totos Rasiti,True,pemeran,8,IDN Pictures
 Ivanna,2022,Kimo Stamboel,True,sutradara,1,MD Pictures
 Ivanna,2022,Caitlin Halderman,True,pemeran,1,MD Pictures
-Ivanna,2022,Jovarel Callum,True,pemeran,2,MD Pictures
+Ivanna,2022,[di bawah umur],True,pemeran,2,MD Pictures
 Ivanna,2022,Junior Roberts,True,pemeran,3,MD Pictures
 Ivanna,2022,Shandy William,True,pemeran,4,MD Pictures
 Ivanna,2022,Sonia Alyssa,True,pemeran,5,MD Pictures
@@ -249,7 +249,7 @@ Jagat Arwah,2022,Cinta Laura,True,pemeran,3,Visinema Pictures
 Jailangkung: Sandekala,2022,Kimo Stamboel,True,sutradara,1,Screenplay Films
 Jailangkung: Sandekala,2022,Titi Kamal,True,pemeran,1,Screenplay Films
 Jailangkung: Sandekala,2022,Syifa Hadju,True,pemeran,2,Screenplay Films
-Jailangkung: Sandekala,2022,Muzakki Ramdhan,True,pemeran,3,Screenplay Films
+Jailangkung: Sandekala,2022,[di bawah umur],True,pemeran,3,Screenplay Films
 Jailangkung: Sandekala,2022,Giulio Parengkuan,True,pemeran,4,Screenplay Films
 Jailangkung: Sandekala,2022,Dwi Sasono,True,pemeran,5,Screenplay Films
 Jo Sahabat Sejati,2022,Alex Latief,False,sutradara,1,Alamanda Production
@@ -265,22 +265,22 @@ Jo Sahabat Sejati,2022,Romandha Edwin,False,pemeran,9,Alamanda Production
 Jo Sahabat Sejati,2022,Aniek,False,pemeran,10,Alamanda Production
 Kalian Pantas Mati,2022,Ginanti Rona,True,sutradara,1,Ideosource Entertainment
 Kalian Pantas Mati,2022,Emir Mahira,True,pemeran,1,Ideosource Entertainment
-Kalian Pantas Mati,2022,Zee Asadel,True,pemeran,2,Ideosource Entertainment
+Kalian Pantas Mati,2022,[di bawah umur],True,pemeran,2,Ideosource Entertainment
 Kambodja,2022,Rako Prijanto,True,sutradara,1,Falcon Pictures
 Kambodja,2022,Adipati Dolken,True,pemeran,1,Falcon Pictures
 Kambodja,2022,Della Dartyan,True,pemeran,2,Falcon Pictures
 Kau & Dia 2,2022,Ivan Bandhito,True,sutradara,1,Trinity Optima Production
-Kau & Dia 2,2022,Anneth Delliecia,True,pemeran,1,Trinity Optima Production
+Kau & Dia 2,2022,[di bawah umur],True,pemeran,1,Trinity Optima Production
 Kau & Dia 2,2022,Ari Irham,True,pemeran,2,Trinity Optima Production
 Kau & Dia 2,2022,Gabriel Prince,True,pemeran,3,Trinity Optima Production
-Kau & Dia 2,2022,Zara Leola,True,pemeran,4,Trinity Optima Production
-Kau & Dia 2,2022,Bima Azriel,True,pemeran,5,Trinity Optima Production
+Kau & Dia 2,2022,[di bawah umur],True,pemeran,4,Trinity Optima Production
+Kau & Dia 2,2022,[di bawah umur],True,pemeran,5,Trinity Optima Production
 Kau & Dia 2,2022,Azela Putri,False,pemeran,6,Trinity Optima Production
 Keluarga Cemara 2,2022,Ismail Basbeth,True,sutradara,1,Visinema Pictures
 Keluarga Cemara 2,2022,Ringgo Agus Rahman,True,pemeran,1,Visinema Pictures
 Keluarga Cemara 2,2022,Nirina Zubir,True,pemeran,2,Visinema Pictures
 Keluarga Cemara 2,2022,Adhisty Zara,True,pemeran,3,Visinema Pictures
-Keluarga Cemara 2,2022,Widuri Putri Sasono,True,pemeran,4,Visinema Pictures
+Keluarga Cemara 2,2022,[di bawah umur],True,pemeran,4,Visinema Pictures
 Keluarga Cemara 2,2022,Niloufer Bahalwan,False,pemeran,5,Visinema Pictures
 Keramat 2: Caruban Larang,2022,Monty Tiwa,True,sutradara,1,Starvision Plus
 Keramat 2: Caruban Larang,2022,Umay Shahab,True,pemeran,1,Starvision Plus
@@ -301,17 +301,17 @@ Kopi Pahit,2022,Herwin Novianto,True,sutradara,1,KlikFilm Productions
 Kopi Pahit,2022,Mahalini Raharja,True,pemeran,1,KlikFilm Productions
 Kopi Pahit,2022,Raja Giannuca,True,pemeran,2,KlikFilm Productions
 Kuntilanak 3 (film 2022),2022,Rizal Mantovani,True,sutradara,1,Tripar MVP
-Kuntilanak 3 (film 2022),2022,Nicole Rossi,True,pemeran,1,Tripar MVP
-Kuntilanak 3 (film 2022),2022,Andryan Bima,True,pemeran,2,Tripar MVP
-Kuntilanak 3 (film 2022),2022,Ali Fikry,True,pemeran,3,Tripar MVP
+Kuntilanak 3 (film 2022),2022,[di bawah umur],True,pemeran,1,Tripar MVP
+Kuntilanak 3 (film 2022),2022,[di bawah umur],True,pemeran,2,Tripar MVP
+Kuntilanak 3 (film 2022),2022,[di bawah umur],True,pemeran,3,Tripar MVP
 Kuntilanak 3 (film 2022),2022,Adlu Fahrezy,True,pemeran,4,Tripar MVP
-Kuntilanak 3 (film 2022),2022,Ciara Brosnan,True,pemeran,5,Tripar MVP
+Kuntilanak 3 (film 2022),2022,[di bawah umur],True,pemeran,5,Tripar MVP
 Kuntilanak 3 (film 2022),2022,Sara Wijayanto,True,pemeran,6,Tripar MVP
 Kuntilanak 3 (film 2022),2022,Nafa Urbach,True,pemeran,7,Tripar MVP
 Kuntilanak 3 (film 2022),2022,Amink,True,pemeran,8,Tripar MVP
 Kuntilanak 3 (film 2022),2022,Wafda Saifan,True,pemeran,9,Tripar MVP
 Kuntilanak 3 (film 2022),2022,Nena Rosier,True,pemeran,10,Tripar MVP
-Kuntilanak 3 (film 2022),2022,Romaria Simbolon,True,pemeran,11,Tripar MVP
+Kuntilanak 3 (film 2022),2022,[di bawah umur],True,pemeran,11,Tripar MVP
 Kuntilanak 3 (film 2022),2022,Clarice Cutie,False,pemeran,12,Tripar MVP
 Kuntilanak 3 (film 2022),2022,Irish Ise,True,pemeran,13,Tripar MVP
 Kuntilanak 3 (film 2022),2022,Emmie Lemu,True,pemeran,14,Tripar MVP
@@ -325,7 +325,7 @@ Lara Ati (film),2022,Ciccio Manassero,True,pemeran,6,Skak Studios
 Lara Ati (film),2022,Benidictus Siregar,True,pemeran,7,Skak Studios
 Lara Ati (film),2022,Indra Pramujito,False,pemeran,8,Skak Studios
 Like & Share,2022,Gina S. Noer,True,sutradara,1,Starvision Plus
-Like & Share,2022,Aurora Ribero,True,pemeran,1,Starvision Plus
+Like & Share,2022,[di bawah umur],True,pemeran,1,Starvision Plus
 Like & Share,2022,Arawinda Kirana,True,pemeran,2,Starvision Plus
 Like & Share,2022,Aulia Sarah,True,pemeran,3,Starvision Plus
 Like & Share,2022,Jerome Kurnia,True,pemeran,4,Starvision Plus
@@ -383,10 +383,10 @@ Mertua vs Menantu,2022,Pritagita Arianegara,True,sutradara,1,MVP Pictures
 Mertua vs Menantu,2022,Velove Vexia,True,pemeran,1,MVP Pictures
 Mertua vs Menantu,2022,Morgan Oey,True,pemeran,2,MVP Pictures
 Mertua vs Menantu,2022,Ira Maya Sopha,True,pemeran,3,MVP Pictures
-Mertua vs Menantu,2022,Abiyyu Barakbah,True,pemeran,4,MVP Pictures
+Mertua vs Menantu,2022,[di bawah umur],True,pemeran,4,MVP Pictures
 Miracle in Cell No. 7 (film 2022),2022,Hanung Bramantyo,True,sutradara,1,Falcon Pictures
 Miracle in Cell No. 7 (film 2022),2022,Vino Bastian,True,pemeran,1,Falcon Pictures
-Miracle in Cell No. 7 (film 2022),2022,Graciella Abigail,True,pemeran,2,Falcon Pictures
+Miracle in Cell No. 7 (film 2022),2022,[di bawah umur],True,pemeran,2,Falcon Pictures
 Miracle in Cell No. 7 (film 2022),2022,Indro (pelawak),True,pemeran,3,Falcon Pictures
 Miracle in Cell No. 7 (film 2022),2022,Tora Sudiro,True,pemeran,4,Falcon Pictures
 Miracle in Cell No. 7 (film 2022),2022,Rigen Rakelna,True,pemeran,5,Falcon Pictures
@@ -421,7 +421,7 @@ Nagih Janji Cinta,2022,Rizki Balki,False,sutradara,1,PIM Pictures
 Nagih Janji Cinta,2022,Irzan Faiq,True,pemeran,1,PIM Pictures
 Nagih Janji Cinta,2022,Marsha Aruan,True,pemeran,2,PIM Pictures
 Nagih Janji Cinta,2022,Ady Sky,False,pemeran,3,PIM Pictures
-Nagih Janji Cinta,2022,Deven Christiandi Putra,True,pemeran,4,PIM Pictures
+Nagih Janji Cinta,2022,[di bawah umur],True,pemeran,4,PIM Pictures
 Nagih Janji Cinta,2022,Frislly Herlind,True,pemeran,5,PIM Pictures
 Nagih Janji Cinta,2022,Ghea Indrawari,True,pemeran,6,PIM Pictures
 Nana (film 2022),2022,Kamila Andini,True,sutradara,1,Fourcolours Films
@@ -482,13 +482,13 @@ Pelangi tanpa Warna,2022,Ratna Riantiarno,True,pemeran,4,Falcon Pictures
 Pengabdi Setan 2: Communion,2022,Joko Anwar,True,sutradara,1,Rapi Films
 Pengabdi Setan 2: Communion,2022,Tara Basro,True,pemeran,1,Rapi Films
 Pengabdi Setan 2: Communion,2022,Endy Arfian,True,pemeran,2,Rapi Films
-Pengabdi Setan 2: Communion,2022,Nasar Anuz,True,pemeran,3,Rapi Films
+Pengabdi Setan 2: Communion,2022,[di bawah umur],True,pemeran,3,Rapi Films
 Pengabdi Setan 2: Communion,2022,Bront Palarae,True,pemeran,4,Rapi Films
-Pengabdi Setan 2: Communion,2022,Muhammad Adhiyat,True,pemeran,5,Rapi Films
+Pengabdi Setan 2: Communion,2022,[di bawah umur],True,pemeran,5,Rapi Films
 Pengabdi Setan 2: Communion,2022,Ratu Felisha,True,pemeran,6,Rapi Films
 Pengabdi Setan 2: Communion,2022,Jourdy Pranata,True,pemeran,7,Rapi Films
-Pengabdi Setan 2: Communion,2022,Muzakki Ramdhan,True,pemeran,8,Rapi Films
-Pengabdi Setan 2: Communion,2022,Fatih Unru,True,pemeran,9,Rapi Films
+Pengabdi Setan 2: Communion,2022,[di bawah umur],True,pemeran,8,Rapi Films
+Pengabdi Setan 2: Communion,2022,[di bawah umur],True,pemeran,9,Rapi Films
 Pengabdi Setan 2: Communion,2022,Nafiza Fatia Rani,False,pemeran,10,Rapi Films
 Pengabdi Setan 2: Communion,2022,Moh. Iqbal Sulaiman,True,pemeran,11,Rapi Films
 Pengabdi Setan 2: Communion,2022,Kiki Narendra,True,pemeran,12,Rapi Films
@@ -524,7 +524,7 @@ Qorin (film),2022,Omar Daniel,True,pemeran,2,IDN Pictures
 Qorin (film),2022,Aghniny Haque,True,pemeran,3,IDN Pictures
 "Rasyah, The Wonder Kid",2022,Kemal Fathur,False,sutradara,1,MAXstream
 "Rasyah, The Wonder Kid",2022,Rasyah Rasyid,False,pemeran,1,MAXstream
-"Rasyah, The Wonder Kid",2022,Aqila Herby,True,pemeran,2,MAXstream
+"Rasyah, The Wonder Kid",2022,[di bawah umur],True,pemeran,2,MAXstream
 "Rasyah, The Wonder Kid",2022,Ayez Kassar,False,pemeran,3,MAXstream
 "Rasyah, The Wonder Kid",2022,Cut Fitria,False,pemeran,4,MAXstream
 "Rasyah, The Wonder Kid",2022,Lukman Nulhakim,False,pemeran,5,MAXstream
@@ -573,7 +573,7 @@ Satria Dewa: Gatotkaca,2022,Hanung Bramantyo,True,sutradara,1,Satria Dewa Studio
 Satria Dewa: Gatotkaca,2022,Rizky Nazar,True,pemeran,1,Satria Dewa Studio
 Satria Dewa: Gatotkaca,2022,Yasmin Napper,True,pemeran,2,Satria Dewa Studio
 Satria Dewa: Gatotkaca,2022,Omar Daniel,True,pemeran,3,Satria Dewa Studio
-Satria Dewa: Gatotkaca,2022,Ali Fikry,True,pemeran,4,Satria Dewa Studio
+Satria Dewa: Gatotkaca,2022,[di bawah umur],True,pemeran,4,Satria Dewa Studio
 Satria Dewa: Gatotkaca,2022,Yayan Ruhian,True,pemeran,5,Satria Dewa Studio
 Satria Dewa: Gatotkaca,2022,Cecep Arif Rahman,True,pemeran,6,Satria Dewa Studio
 Satria Dewa: Gatotkaca,2022,Sigi Wimala,True,pemeran,7,Satria Dewa Studio
@@ -688,7 +688,7 @@ Trah 7,2022,Chantiq Schagerl,True,pemeran,2,DLK Production
 Trah 7,2022,Surya R. Kusumah,False,pemeran,3,DLK Production
 Trah 7,2022,Gary Iskak,True,pemeran,4,DLK Production
 Tuhan Minta Duit,2022,Azhar Kinoi Lubis,True,sutradara,1,KlikFilm Productions
-Tuhan Minta Duit,2022,Anantya Kirana,True,pemeran,1,KlikFilm Productions
+Tuhan Minta Duit,2022,[di bawah umur],True,pemeran,1,KlikFilm Productions
 Tuhan Minta Duit,2022,Asrul Dahlan,True,pemeran,2,KlikFilm Productions
 Tuhan Minta Duit,2022,Putri Ayudya,True,pemeran,3,KlikFilm Productions
 Tuhan Minta Duit,2022,Rendi Khrisna,True,pemeran,4,KlikFilm Productions
